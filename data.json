@@ -1,196 +1,355 @@
 {
-  "generated_at": "2027-01-01T18:27:11Z",
+  "generated_at": "2027-01-01T19:17:11Z",
   "status": "資料更新完成；成功 9 項，異常 0 項",
   "market": {
     "watchlist": [
       {
         "code": "2454",
         "name": "聯發科",
-        "close": 3740,
-        "change": 20
+        "close": 3740.0,
+        "change": 20.0
       },
       {
         "code": "2317",
         "name": "鴻海",
         "close": 224.5,
-        "change": -1
+        "change": -1.0
       },
       {
         "code": "2308",
         "name": "台達電",
-        "close": 1115,
-        "change": 25
+        "close": 1115.0,
+        "change": 25.0
       },
       {
         "code": "3711",
         "name": "日月光投控",
-        "close": 511,
-        "change": -3
+        "close": 511.0,
+        "change": -3.0
       }
     ],
     "stock": {
-      "close": 2150,
-      "change": -25,
+      "close": 2150.0,
+      "change": -25.0,
       "name": "台積電"
     },
     "date": "2026-12-31",
     "history": {
-      "2308": {
-        "name": "台達電",
+      "2330": {
+        "name": "台積電",
         "data": [
           {
             "date": "2026-12-01",
-            "open": 1155,
-            "high": 1210,
-            "low": 1155,
-            "close": 1165
+            "open": 2270.0,
+            "high": 2335.0,
+            "low": 2270.0,
+            "close": 2280.0
           },
           {
             "date": "2026-12-02",
-            "open": 1210,
-            "high": 1225,
-            "low": 1110,
-            "close": 1125
+            "open": 2340.0,
+            "high": 2350.0,
+            "low": 2280.0,
+            "close": 2310.0
           },
           {
             "date": "2026-12-03",
-            "open": 1155,
-            "high": 1235,
-            "low": 1145,
-            "close": 1235
+            "open": 2300.0,
+            "high": 2330.0,
+            "low": 2280.0,
+            "close": 2315.0
           },
           {
             "date": "2026-12-04",
-            "open": 1300,
-            "high": 1305,
-            "low": 1190,
-            "close": 1200
+            "open": 2330.0,
+            "high": 2335.0,
+            "low": 2255.0,
+            "close": 2260.0
           },
           {
             "date": "2026-12-07",
-            "open": 1160,
-            "high": 1165,
-            "low": 1080,
-            "close": 1080
+            "open": 2215.0,
+            "high": 2235.0,
+            "low": 2140.0,
+            "close": 2140.0
           },
           {
             "date": "2026-12-08",
-            "open": 1050,
-            "high": 1080,
-            "low": 1030,
-            "close": 1075
+            "open": 2125.0,
+            "high": 2150.0,
+            "low": 2105.0,
+            "close": 2130.0
           },
           {
             "date": "2026-12-09",
-            "open": 1065,
-            "high": 1080,
-            "low": 1025,
-            "close": 1040
+            "open": 2110.0,
+            "high": 2135.0,
+            "low": 2100.0,
+            "close": 2120.0
           },
           {
             "date": "2026-12-10",
-            "open": 1085,
-            "high": 1090,
-            "low": 1040,
-            "close": 1045
+            "open": 2160.0,
+            "high": 2160.0,
+            "low": 2110.0,
+            "close": 2110.0
           },
           {
             "date": "2026-12-11",
-            "open": 983,
-            "high": 989,
-            "low": 941,
-            "close": 955
+            "open": 2010.0,
+            "high": 2035.0,
+            "low": 2000.0,
+            "close": 2010.0
           },
           {
             "date": "2026-12-14",
-            "open": 979,
-            "high": 999,
-            "low": 931,
-            "close": 940
+            "open": 2045.0,
+            "high": 2080.0,
+            "low": 2030.0,
+            "close": 2050.0
           },
           {
             "date": "2026-12-15",
-            "open": 916,
-            "high": 939,
-            "low": 900,
-            "close": 919
+            "open": 2000.0,
+            "high": 2015.0,
+            "low": 1995.0,
+            "close": 2000.0
           },
           {
             "date": "2026-12-16",
-            "open": 916,
-            "high": 980,
-            "low": 870,
-            "close": 971
+            "open": 1980.0,
+            "high": 2025.0,
+            "low": 1960.0,
+            "close": 2020.0
           },
           {
             "date": "2026-12-17",
-            "open": 999,
-            "high": 1040,
-            "low": 998,
-            "close": 1035
+            "open": 2080.0,
+            "high": 2105.0,
+            "low": 2060.0,
+            "close": 2090.0
           },
           {
             "date": "2026-12-18",
-            "open": 1080,
-            "high": 1100,
-            "low": 1035,
-            "close": 1050
+            "open": 2155.0,
+            "high": 2165.0,
+            "low": 2105.0,
+            "close": 2125.0
           },
           {
             "date": "2026-12-21",
-            "open": 1090,
-            "high": 1125,
-            "low": 1065,
-            "close": 1110
+            "open": 2160.0,
+            "high": 2200.0,
+            "low": 2145.0,
+            "close": 2195.0
           },
           {
             "date": "2026-12-22",
-            "open": 1100,
-            "high": 1115,
-            "low": 1045,
-            "close": 1060
+            "open": 2165.0,
+            "high": 2180.0,
+            "low": 2135.0,
+            "close": 2145.0
           },
           {
             "date": "2026-12-23",
-            "open": 1080,
-            "high": 1085,
-            "low": 990,
-            "close": 990
+            "open": 2125.0,
+            "high": 2135.0,
+            "low": 2060.0,
+            "close": 2065.0
           },
           {
             "date": "2026-12-24",
-            "open": 1035,
-            "high": 1070,
-            "low": 1005,
-            "close": 1035
+            "open": 2100.0,
+            "high": 2140.0,
+            "low": 2095.0,
+            "close": 2120.0
           },
           {
             "date": "2026-12-28",
-            "open": 1020,
-            "high": 1060,
-            "low": 1005,
-            "close": 1045
+            "open": 2100.0,
+            "high": 2135.0,
+            "low": 2090.0,
+            "close": 2120.0
           },
           {
             "date": "2026-12-29",
-            "open": 1080,
-            "high": 1115,
-            "low": 1065,
-            "close": 1100
+            "open": 2150.0,
+            "high": 2155.0,
+            "low": 2125.0,
+            "close": 2140.0
           },
           {
             "date": "2026-12-30",
-            "open": 1085,
-            "high": 1105,
-            "low": 1060,
-            "close": 1090
+            "open": 2135.0,
+            "high": 2180.0,
+            "low": 2130.0,
+            "close": 2175.0
           },
           {
             "date": "2026-12-31",
-            "open": 1080,
-            "high": 1125,
-            "low": 1075,
-            "close": 1115
+            "open": 2140.0,
+            "high": 2165.0,
+            "low": 2135.0,
+            "close": 2150.0
+          }
+        ]
+      },
+      "2454": {
+        "name": "聯發科",
+        "data": [
+          {
+            "date": "2026-12-01",
+            "open": 4070.0,
+            "high": 4200.0,
+            "low": 4025.0,
+            "close": 4160.0
+          },
+          {
+            "date": "2026-12-02",
+            "open": 4300.0,
+            "high": 4300.0,
+            "low": 3890.0,
+            "close": 3925.0
+          },
+          {
+            "date": "2026-12-03",
+            "open": 3910.0,
+            "high": 4045.0,
+            "low": 3890.0,
+            "close": 3995.0
+          },
+          {
+            "date": "2026-12-04",
+            "open": 4120.0,
+            "high": 4195.0,
+            "low": 3850.0,
+            "close": 3850.0
+          },
+          {
+            "date": "2026-12-07",
+            "open": 3775.0,
+            "high": 3840.0,
+            "low": 3580.0,
+            "close": 3725.0
+          },
+          {
+            "date": "2026-12-08",
+            "open": 3705.0,
+            "high": 3865.0,
+            "low": 3660.0,
+            "close": 3775.0
+          },
+          {
+            "date": "2026-12-09",
+            "open": 3750.0,
+            "high": 3790.0,
+            "low": 3605.0,
+            "close": 3605.0
+          },
+          {
+            "date": "2026-12-10",
+            "open": 3790.0,
+            "high": 3830.0,
+            "low": 3710.0,
+            "close": 3795.0
+          },
+          {
+            "date": "2026-12-11",
+            "open": 3690.0,
+            "high": 3695.0,
+            "low": 3485.0,
+            "close": 3485.0
+          },
+          {
+            "date": "2026-12-14",
+            "open": 3560.0,
+            "high": 3635.0,
+            "low": 3450.0,
+            "close": 3450.0
+          },
+          {
+            "date": "2026-12-15",
+            "open": 3395.0,
+            "high": 3485.0,
+            "low": 3330.0,
+            "close": 3355.0
+          },
+          {
+            "date": "2026-12-16",
+            "open": 3310.0,
+            "high": 3590.0,
+            "low": 3165.0,
+            "close": 3510.0
+          },
+          {
+            "date": "2026-12-17",
+            "open": 3600.0,
+            "high": 3655.0,
+            "low": 3570.0,
+            "close": 3610.0
+          },
+          {
+            "date": "2026-12-18",
+            "open": 3735.0,
+            "high": 3790.0,
+            "low": 3570.0,
+            "close": 3630.0
+          },
+          {
+            "date": "2026-12-21",
+            "open": 3670.0,
+            "high": 3865.0,
+            "low": 3630.0,
+            "close": 3830.0
+          },
+          {
+            "date": "2026-12-22",
+            "open": 3830.0,
+            "high": 3900.0,
+            "low": 3720.0,
+            "close": 3730.0
+          },
+          {
+            "date": "2026-12-23",
+            "open": 3730.0,
+            "high": 3760.0,
+            "low": 3505.0,
+            "close": 3510.0
+          },
+          {
+            "date": "2026-12-24",
+            "open": 3600.0,
+            "high": 3645.0,
+            "low": 3510.0,
+            "close": 3515.0
+          },
+          {
+            "date": "2026-12-28",
+            "open": 3560.0,
+            "high": 3595.0,
+            "low": 3400.0,
+            "close": 3475.0
+          },
+          {
+            "date": "2026-12-29",
+            "open": 3610.0,
+            "high": 3695.0,
+            "low": 3555.0,
+            "close": 3675.0
+          },
+          {
+            "date": "2026-12-30",
+            "open": 3655.0,
+            "high": 3720.0,
+            "low": 3620.0,
+            "close": 3720.0
+          },
+          {
+            "date": "2026-12-31",
+            "open": 3665.0,
+            "high": 3765.0,
+            "low": 3640.0,
+            "close": 3740.0
           }
         ]
       },
@@ -199,94 +358,94 @@
         "data": [
           {
             "date": "2026-12-01",
-            "open": 226,
+            "open": 226.0,
             "high": 228.5,
-            "low": 224,
+            "low": 224.0,
             "close": 226.5
           },
           {
             "date": "2026-12-02",
-            "open": 230,
-            "high": 235,
-            "low": 223,
-            "close": 224
+            "open": 230.0,
+            "high": 235.0,
+            "low": 223.0,
+            "close": 224.0
           },
           {
             "date": "2026-12-03",
-            "open": 223,
-            "high": 229,
-            "low": 223,
-            "close": 228
+            "open": 223.0,
+            "high": 229.0,
+            "low": 223.0,
+            "close": 228.0
           },
           {
             "date": "2026-12-04",
-            "open": 229,
+            "open": 229.0,
             "high": 229.5,
-            "low": 223,
-            "close": 223
+            "low": 223.0,
+            "close": 223.0
           },
           {
             "date": "2026-12-07",
-            "open": 220,
-            "high": 220,
-            "low": 213,
-            "close": 214
+            "open": 220.0,
+            "high": 220.0,
+            "low": 213.0,
+            "close": 214.0
           },
           {
             "date": "2026-12-08",
-            "open": 212,
-            "high": 218,
-            "low": 211,
-            "close": 217
+            "open": 212.0,
+            "high": 218.0,
+            "low": 211.0,
+            "close": 217.0
           },
           {
             "date": "2026-12-09",
             "open": 214.5,
             "high": 218.5,
-            "low": 213,
+            "low": 213.0,
             "close": 215.5
           },
           {
             "date": "2026-12-10",
-            "open": 218,
+            "open": 218.0,
             "high": 219.5,
-            "low": 213,
-            "close": 213
+            "low": 213.0,
+            "close": 213.0
           },
           {
             "date": "2026-12-11",
             "open": 209.5,
-            "high": 211,
-            "low": 206,
-            "close": 206
+            "high": 211.0,
+            "low": 206.0,
+            "close": 206.0
           },
           {
             "date": "2026-12-14",
-            "open": 209,
-            "high": 211,
+            "open": 209.0,
+            "high": 211.0,
             "low": 206.5,
-            "close": 209
+            "close": 209.0
           },
           {
             "date": "2026-12-15",
-            "open": 206,
+            "open": 206.0,
             "high": 209.5,
-            "low": 205,
-            "close": 206
+            "low": 205.0,
+            "close": 206.0
           },
           {
             "date": "2026-12-16",
-            "open": 202,
-            "high": 212,
-            "low": 201,
-            "close": 212
+            "open": 202.0,
+            "high": 212.0,
+            "low": 201.0,
+            "close": 212.0
           },
           {
             "date": "2026-12-17",
-            "open": 215,
-            "high": 218,
+            "open": 215.0,
+            "high": 218.0,
             "low": 213.5,
-            "close": 216
+            "close": 216.0
           },
           {
             "date": "2026-12-18",
@@ -297,377 +456,218 @@
           },
           {
             "date": "2026-12-21",
-            "open": 222,
-            "high": 228,
-            "low": 220,
-            "close": 228
+            "open": 222.0,
+            "high": 228.0,
+            "low": 220.0,
+            "close": 228.0
           },
           {
             "date": "2026-12-22",
-            "open": 227,
-            "high": 228,
-            "low": 223,
+            "open": 227.0,
+            "high": 228.0,
+            "low": 223.0,
             "close": 225.5
           },
           {
             "date": "2026-12-23",
             "open": 224.5,
             "high": 225.5,
-            "low": 218,
+            "low": 218.0,
             "close": 219.5
           },
           {
             "date": "2026-12-24",
-            "open": 221,
-            "high": 225,
-            "low": 219,
-            "close": 225
+            "open": 221.0,
+            "high": 225.0,
+            "low": 219.0,
+            "close": 225.0
           },
           {
             "date": "2026-12-28",
-            "open": 224,
-            "high": 225,
-            "low": 221,
-            "close": 223
+            "open": 224.0,
+            "high": 225.0,
+            "low": 221.0,
+            "close": 223.0
           },
           {
             "date": "2026-12-29",
-            "open": 226,
-            "high": 229,
-            "low": 223,
-            "close": 229
+            "open": 226.0,
+            "high": 229.0,
+            "low": 223.0,
+            "close": 229.0
           },
           {
             "date": "2026-12-30",
-            "open": 227,
+            "open": 227.0,
             "high": 227.5,
-            "low": 224,
+            "low": 224.0,
             "close": 225.5
           },
           {
             "date": "2026-12-31",
-            "open": 224,
-            "high": 225,
+            "open": 224.0,
+            "high": 225.0,
             "low": 222.5,
             "close": 224.5
           }
         ]
       },
-      "2330": {
-        "name": "台積電",
+      "2308": {
+        "name": "台達電",
         "data": [
           {
             "date": "2026-12-01",
-            "open": 2270,
-            "high": 2335,
-            "low": 2270,
-            "close": 2280
+            "open": 1155.0,
+            "high": 1210.0,
+            "low": 1155.0,
+            "close": 1165.0
           },
           {
             "date": "2026-12-02",
-            "open": 2340,
-            "high": 2350,
-            "low": 2280,
-            "close": 2310
+            "open": 1210.0,
+            "high": 1225.0,
+            "low": 1110.0,
+            "close": 1125.0
           },
           {
             "date": "2026-12-03",
-            "open": 2300,
-            "high": 2330,
-            "low": 2280,
-            "close": 2315
+            "open": 1155.0,
+            "high": 1235.0,
+            "low": 1145.0,
+            "close": 1235.0
           },
           {
             "date": "2026-12-04",
-            "open": 2330,
-            "high": 2335,
-            "low": 2255,
-            "close": 2260
+            "open": 1300.0,
+            "high": 1305.0,
+            "low": 1190.0,
+            "close": 1200.0
           },
           {
             "date": "2026-12-07",
-            "open": 2215,
-            "high": 2235,
-            "low": 2140,
-            "close": 2140
+            "open": 1160.0,
+            "high": 1165.0,
+            "low": 1080.0,
+            "close": 1080.0
           },
           {
             "date": "2026-12-08",
-            "open": 2125,
-            "high": 2150,
-            "low": 2105,
-            "close": 2130
+            "open": 1050.0,
+            "high": 1080.0,
+            "low": 1030.0,
+            "close": 1075.0
           },
           {
             "date": "2026-12-09",
-            "open": 2110,
-            "high": 2135,
-            "low": 2100,
-            "close": 2120
+            "open": 1065.0,
+            "high": 1080.0,
+            "low": 1025.0,
+            "close": 1040.0
           },
           {
             "date": "2026-12-10",
-            "open": 2160,
-            "high": 2160,
-            "low": 2110,
-            "close": 2110
+            "open": 1085.0,
+            "high": 1090.0,
+            "low": 1040.0,
+            "close": 1045.0
           },
           {
             "date": "2026-12-11",
-            "open": 2010,
-            "high": 2035,
-            "low": 2000,
-            "close": 2010
+            "open": 983.0,
+            "high": 989.0,
+            "low": 941.0,
+            "close": 955.0
           },
           {
             "date": "2026-12-14",
-            "open": 2045,
-            "high": 2080,
-            "low": 2030,
-            "close": 2050
+            "open": 979.0,
+            "high": 999.0,
+            "low": 931.0,
+            "close": 940.0
           },
           {
             "date": "2026-12-15",
-            "open": 2000,
-            "high": 2015,
-            "low": 1995,
-            "close": 2000
+            "open": 916.0,
+            "high": 939.0,
+            "low": 900.0,
+            "close": 919.0
           },
           {
             "date": "2026-12-16",
-            "open": 1980,
-            "high": 2025,
-            "low": 1960,
-            "close": 2020
+            "open": 916.0,
+            "high": 980.0,
+            "low": 870.0,
+            "close": 971.0
           },
           {
             "date": "2026-12-17",
-            "open": 2080,
-            "high": 2105,
-            "low": 2060,
-            "close": 2090
+            "open": 999.0,
+            "high": 1040.0,
+            "low": 998.0,
+            "close": 1035.0
           },
           {
             "date": "2026-12-18",
-            "open": 2155,
-            "high": 2165,
-            "low": 2105,
-            "close": 2125
+            "open": 1080.0,
+            "high": 1100.0,
+            "low": 1035.0,
+            "close": 1050.0
           },
           {
             "date": "2026-12-21",
-            "open": 2160,
-            "high": 2200,
-            "low": 2145,
-            "close": 2195
+            "open": 1090.0,
+            "high": 1125.0,
+            "low": 1065.0,
+            "close": 1110.0
           },
           {
             "date": "2026-12-22",
-            "open": 2165,
-            "high": 2180,
-            "low": 2135,
-            "close": 2145
+            "open": 1100.0,
+            "high": 1115.0,
+            "low": 1045.0,
+            "close": 1060.0
           },
           {
             "date": "2026-12-23",
-            "open": 2125,
-            "high": 2135,
-            "low": 2060,
-            "close": 2065
+            "open": 1080.0,
+            "high": 1085.0,
+            "low": 990.0,
+            "close": 990.0
           },
           {
             "date": "2026-12-24",
-            "open": 2100,
-            "high": 2140,
-            "low": 2095,
-            "close": 2120
+            "open": 1035.0,
+            "high": 1070.0,
+            "low": 1005.0,
+            "close": 1035.0
           },
           {
             "date": "2026-12-28",
-            "open": 2100,
-            "high": 2135,
-            "low": 2090,
-            "close": 2120
+            "open": 1020.0,
+            "high": 1060.0,
+            "low": 1005.0,
+            "close": 1045.0
           },
           {
             "date": "2026-12-29",
-            "open": 2150,
-            "high": 2155,
-            "low": 2125,
-            "close": 2140
+            "open": 1080.0,
+            "high": 1115.0,
+            "low": 1065.0,
+            "close": 1100.0
           },
           {
             "date": "2026-12-30",
-            "open": 2135,
-            "high": 2180,
-            "low": 2130,
-            "close": 2175
+            "open": 1085.0,
+            "high": 1105.0,
+            "low": 1060.0,
+            "close": 1090.0
           },
           {
             "date": "2026-12-31",
-            "open": 2140,
-            "high": 2165,
-            "low": 2135,
-            "close": 2150
-          }
-        ]
-      },
-      "2454": {
-        "name": "聯發科",
-        "data": [
-          {
-            "date": "2026-12-01",
-            "open": 4070,
-            "high": 4200,
-            "low": 4025,
-            "close": 4160
-          },
-          {
-            "date": "2026-12-02",
-            "open": 4300,
-            "high": 4300,
-            "low": 3890,
-            "close": 3925
-          },
-          {
-            "date": "2026-12-03",
-            "open": 3910,
-            "high": 4045,
-            "low": 3890,
-            "close": 3995
-          },
-          {
-            "date": "2026-12-04",
-            "open": 4120,
-            "high": 4195,
-            "low": 3850,
-            "close": 3850
-          },
-          {
-            "date": "2026-12-07",
-            "open": 3775,
-            "high": 3840,
-            "low": 3580,
-            "close": 3725
-          },
-          {
-            "date": "2026-12-08",
-            "open": 3705,
-            "high": 3865,
-            "low": 3660,
-            "close": 3775
-          },
-          {
-            "date": "2026-12-09",
-            "open": 3750,
-            "high": 3790,
-            "low": 3605,
-            "close": 3605
-          },
-          {
-            "date": "2026-12-10",
-            "open": 3790,
-            "high": 3830,
-            "low": 3710,
-            "close": 3795
-          },
-          {
-            "date": "2026-12-11",
-            "open": 3690,
-            "high": 3695,
-            "low": 3485,
-            "close": 3485
-          },
-          {
-            "date": "2026-12-14",
-            "open": 3560,
-            "high": 3635,
-            "low": 3450,
-            "close": 3450
-          },
-          {
-            "date": "2026-12-15",
-            "open": 3395,
-            "high": 3485,
-            "low": 3330,
-            "close": 3355
-          },
-          {
-            "date": "2026-12-16",
-            "open": 3310,
-            "high": 3590,
-            "low": 3165,
-            "close": 3510
-          },
-          {
-            "date": "2026-12-17",
-            "open": 3600,
-            "high": 3655,
-            "low": 3570,
-            "close": 3610
-          },
-          {
-            "date": "2026-12-18",
-            "open": 3735,
-            "high": 3790,
-            "low": 3570,
-            "close": 3630
-          },
-          {
-            "date": "2026-12-21",
-            "open": 3670,
-            "high": 3865,
-            "low": 3630,
-            "close": 3830
-          },
-          {
-            "date": "2026-12-22",
-            "open": 3830,
-            "high": 3900,
-            "low": 3720,
-            "close": 3730
-          },
-          {
-            "date": "2026-12-23",
-            "open": 3730,
-            "high": 3760,
-            "low": 3505,
-            "close": 3510
-          },
-          {
-            "date": "2026-12-24",
-            "open": 3600,
-            "high": 3645,
-            "low": 3510,
-            "close": 3515
-          },
-          {
-            "date": "2026-12-28",
-            "open": 3560,
-            "high": 3595,
-            "low": 3400,
-            "close": 3475
-          },
-          {
-            "date": "2026-12-29",
-            "open": 3610,
-            "high": 3695,
-            "low": 3555,
-            "close": 3675
-          },
-          {
-            "date": "2026-12-30",
-            "open": 3655,
-            "high": 3720,
-            "low": 3620,
-            "close": 3720
-          },
-          {
-            "date": "2026-12-31",
-            "open": 3665,
-            "high": 3765,
-            "low": 3640,
-            "close": 3740
+            "open": 1080.0,
+            "high": 1125.0,
+            "low": 1075.0,
+            "close": 1115.0
           }
         ]
       },
@@ -676,157 +676,157 @@
         "data": [
           {
             "date": "2026-12-01",
-            "open": 565,
-            "high": 595,
-            "low": 561,
-            "close": 571
+            "open": 565.0,
+            "high": 595.0,
+            "low": 561.0,
+            "close": 571.0
           },
           {
             "date": "2026-12-02",
-            "open": 585,
-            "high": 593,
-            "low": 558,
-            "close": 564
+            "open": 585.0,
+            "high": 593.0,
+            "low": 558.0,
+            "close": 564.0
           },
           {
             "date": "2026-12-03",
-            "open": 571,
-            "high": 593,
-            "low": 561,
-            "close": 588
+            "open": 571.0,
+            "high": 593.0,
+            "low": 561.0,
+            "close": 588.0
           },
           {
             "date": "2026-12-04",
-            "open": 617,
-            "high": 619,
-            "low": 579,
-            "close": 579
+            "open": 617.0,
+            "high": 619.0,
+            "low": 579.0,
+            "close": 579.0
           },
           {
             "date": "2026-12-07",
-            "open": 554,
-            "high": 560,
-            "low": 527,
-            "close": 542
+            "open": 554.0,
+            "high": 560.0,
+            "low": 527.0,
+            "close": 542.0
           },
           {
             "date": "2026-12-08",
-            "open": 524,
-            "high": 541,
-            "low": 520,
-            "close": 538
+            "open": 524.0,
+            "high": 541.0,
+            "low": 520.0,
+            "close": 538.0
           },
           {
             "date": "2026-12-09",
-            "open": 525,
-            "high": 536,
-            "low": 522,
-            "close": 527
+            "open": 525.0,
+            "high": 536.0,
+            "low": 522.0,
+            "close": 527.0
           },
           {
             "date": "2026-12-10",
-            "open": 549,
-            "high": 555,
-            "low": 533,
-            "close": 536
+            "open": 549.0,
+            "high": 555.0,
+            "low": 533.0,
+            "close": 536.0
           },
           {
             "date": "2026-12-11",
-            "open": 516,
-            "high": 517,
-            "low": 487,
-            "close": 490
+            "open": 516.0,
+            "high": 517.0,
+            "low": 487.0,
+            "close": 490.0
           },
           {
             "date": "2026-12-14",
-            "open": 513,
-            "high": 520,
+            "open": 513.0,
+            "high": 520.0,
             "low": 499.5,
-            "close": 504
+            "close": 504.0
           },
           {
             "date": "2026-12-15",
-            "open": 496,
-            "high": 507,
-            "low": 478,
+            "open": 496.0,
+            "high": 507.0,
+            "low": 478.0,
             "close": 482.5
           },
           {
             "date": "2026-12-16",
             "open": 472.5,
-            "high": 502,
-            "low": 446,
-            "close": 492
+            "high": 502.0,
+            "low": 446.0,
+            "close": 492.0
           },
           {
             "date": "2026-12-17",
-            "open": 516,
-            "high": 539,
-            "low": 516,
-            "close": 534
+            "open": 516.0,
+            "high": 539.0,
+            "low": 516.0,
+            "close": 534.0
           },
           {
             "date": "2026-12-18",
-            "open": 555,
-            "high": 560,
-            "low": 525,
-            "close": 526
+            "open": 555.0,
+            "high": 560.0,
+            "low": 525.0,
+            "close": 526.0
           },
           {
             "date": "2026-12-21",
-            "open": 547,
-            "high": 555,
-            "low": 536,
-            "close": 548
+            "open": 547.0,
+            "high": 555.0,
+            "low": 536.0,
+            "close": 548.0
           },
           {
             "date": "2026-12-22",
-            "open": 537,
-            "high": 554,
-            "low": 528,
-            "close": 530
+            "open": 537.0,
+            "high": 554.0,
+            "low": 528.0,
+            "close": 530.0
           },
           {
             "date": "2026-12-23",
-            "open": 526,
-            "high": 530,
-            "low": 496,
+            "open": 526.0,
+            "high": 530.0,
+            "low": 496.0,
             "close": 496.5
           },
           {
             "date": "2026-12-24",
-            "open": 523,
-            "high": 529,
-            "low": 504,
-            "close": 508
+            "open": 523.0,
+            "high": 529.0,
+            "low": 504.0,
+            "close": 508.0
           },
           {
             "date": "2026-12-28",
-            "open": 501,
-            "high": 509,
-            "low": 483,
-            "close": 498
+            "open": 501.0,
+            "high": 509.0,
+            "low": 483.0,
+            "close": 498.0
           },
           {
             "date": "2026-12-29",
-            "open": 515,
-            "high": 525,
-            "low": 507,
-            "close": 520
+            "open": 515.0,
+            "high": 525.0,
+            "low": 507.0,
+            "close": 520.0
           },
           {
             "date": "2026-12-30",
-            "open": 512,
-            "high": 516,
-            "low": 503,
-            "close": 514
+            "open": 512.0,
+            "high": 516.0,
+            "low": 503.0,
+            "close": 514.0
           },
           {
             "date": "2026-12-31",
-            "open": 504,
-            "high": 519,
-            "low": 500,
-            "close": 511
+            "open": 504.0,
+            "high": 519.0,
+            "low": 500.0,
+            "close": 511.0
           }
         ]
       }
@@ -835,17 +835,17 @@
       "close": 38835.27,
       "change": -240.64
     },
-    "updated_at": "2027-01-01T18:27:11Z",
-    "history_updated_at": "2027-01-01T18:27:11Z",
-    "index_updated_at": "2027-01-01T18:27:11Z"
+    "updated_at": "2027-01-01T19:17:11Z",
+    "history_updated_at": "2027-01-01T19:17:11Z",
+    "index_updated_at": "2027-01-01T19:17:11Z"
   },
   "gold": {
     "usd_oz": 3577.629883,
     "usd_twd": 33.169023,
     "twd_g": 3815.2161778491054,
-    "updated_at": "2027-01-01T18:27:00Z",
+    "updated_at": "2027-01-01T19:17:00Z",
     "fx_updated_at": "Fri, 01 Jan 2027 00:02:31 +0000",
-    "fx_next_update_at": "Sat, 02 Jan 2027 00:29:01 +0000",
+    "fx_next_update_at": "Sat, 02 Jan 2027 00:30:21 +0000",
     "fx_provider": "https://www.exchangerate-api.com",
     "history": [
       {
@@ -870,7 +870,7 @@
       },
       {
         "date": "2026-10-08",
-        "price": 4157
+        "price": 4157.0
       },
       {
         "date": "2026-10-09",
@@ -906,7 +906,7 @@
       },
       {
         "date": "2026-10-21",
-        "price": 4150
+        "price": 4150.0
       },
       {
         "date": "2026-10-22",
@@ -946,7 +946,7 @@
       },
       {
         "date": "2026-11-04",
-        "price": 4073
+        "price": 4073.0
       },
       {
         "date": "2026-11-05",
@@ -978,7 +978,7 @@
       },
       {
         "date": "2026-11-16",
-        "price": 3853
+        "price": 3853.0
       },
       {
         "date": "2026-11-17",
@@ -1106,7 +1106,7 @@
       }
     ],
     "history_label": "COMEX 黃金期貨近 3 個月（非現貨）",
-    "history_updated_at": "2027-01-01T18:27:11Z"
+    "history_updated_at": "2027-01-01T19:17:11Z"
   },
   "news": {
     "world": [
@@ -1129,19 +1129,19 @@
         "published": "2026-12-31 08:39 UTC"
       },
       {
-        "title": "美國對加拿大汽車關稅加碼至35% 引擎等零組件也納入課稅 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HMmc0WWpKQTJNa1gwaGQ3Wm42WDZaYkxXazVLcXRfMV9zQVpfWF93Yl9sUUVrZTRIR3FvYkNyOGJ3dXJRd01UQzNQamVRNWhyN2R2bm5Eb2QzZ9IBX0FVX3lxTE11eXVtelFkX0NNNkVNV2s3eTR2QV9GbW1BZk1RUUdmWnFiMDIwZnZVS3d3OGFNdTN5MEN4OWZGclhaTmw4SE80OUJzLTUydVlwS0FGc3NTUXdEWVhESkRv?oc=5",
-        "source": "經濟日報",
-        "published": "2027-01-01 18:04 UTC"
+        "title": "全球多地新年慶祝活動發生意外：美國多地槍擊致人死傷，法國篝火爆炸致23人受傷 - RFI",
+        "link": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPMTJUWmZEZFZ6bC1NNkhia29mU3N6b0ZlSTE5VkZSSHlrQ3NKeDFVU2hoTjNDemZDQi1rZ0stdXhwVVNuSnJXY3c0Zm13MU9Ld0FQWUFydFVDNHdnQmpDYVdNaFZ4c0NsOTY0OGRVV0V0WUJOVEN0RUQ1VWR0VGgzTjFzdVc2MndPVUFZcGFmanFXbms3MnByTlhIa3c0UkFMd3ZQZ0M4M3ZxX2VWSG9UVFQwOUpXQndlWWJ1X2hLR1RiTUttV0lwWndYUzdTU2hVOWtBdVF0RWNuRG1tZ2RMbk1QSjNxVTVQYnNwSm9uWlhKbTBrZWVEeEhxeTJ3cmlTSjU4dS1FcEdPN1FZcTdBV1ZnUU5XeVZ0ajVHTVpPaWZiQmdsSG1QdEVsUGVDTUxlY1V1NTlVWFhWbG1zODFkY0hXMjUwMVpzSXluMDRBUHFNYXh4b3cyVzJGSWIzNy0yNjBpY3kyLVlDMXhNWlp0UnJvMElSNXE5UHE5Q2I3Wk1UcWJnMmFtUHlJY01SbVNfbTdONzBSUWc0ZENQMnNWY3h2ci00VkZ1LVFlM1NkZEhHZ0w5czdVX1JlUmN5YW5UUGpmSm1uUDljN2xjUEM5T2F1bW9LTmZmR3hCdVVGNGtnekl5ZjVScHg3UFF0YkRpY09wLUJRb1Z6WERxZndYWWNCUmpNbE0?oc=5",
+        "source": "RFI",
+        "published": "2027-01-01 19:14 UTC"
       },
       {
-        "title": "日本失落35年關鍵在哪？學者新書直指通膨論與過度省錢成惡性循環 - Yahoo股市",
-        "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxPZEIxXzVvQjU0UU56WmM2ZHdIR2YwYmZHOTc0Y1lubzFFVVpxUnV0aW5jT1VTOG5UQmQtZjV3c2xYbFV1aXlTNG9jU29tTTJ4V2Y3RFJTWENVczNscjR1cmc0R1NDbkR1NUZZRE5HUG5Qcl9uYlVCR1lCTlV1SWFvZkVPX1ZYbHZaamVOcUl1azU4aE85YjB3NWhRdUtFNWhsQ0RaUGVkb1VHYm9jXzhiejZXLWJTNGc1Nm9HM21xb2RuLXo5Z2VFbW5fdjRlVTRIbk1iS2NoWXhzWDh3bUF4QUw2N1RWRk9FQmFSS0FiTldRYXlGand1M1ZKb0ZUanlIbVV0YlVzeFVZMHN4OFBFTHdVLU84UVBFbHkyYTExelBUVm5iNmJ6TFhYNVl1VkR5eURULUhMbTkwekpNQmFXZkt2elBpRVNaTzRNTlRsQ2pRbXBmODk5U3BRNDdvc1JDT2JDQWFPdWZlc1I5QngtRmtyaV9ONTIySVFlYWtQc0JqRXBDazZCTnVCLW1xR3UwRjEtZnhVUDZ2NnBBaWVIMzNzNmJENGVycUNlekQ4WQ?oc=5",
-        "source": "Yahoo股市",
-        "published": "2027-01-01 18:01 UTC"
+        "title": "歐洲推10秒即時到帳新規 美國多數企業轉帳為何仍依賴ACH？ - 商傳媒 - SUN MEDIA",
+        "link": "https://news.google.com/rss/articles/CBMiigNBVV95cUxNLS1UNFJ0MWIyWHRfZl9KRnVreEZMZDg4eEFwS3ZPXzN4dUVxZk5Pa0JGQzdQcnJNTWtLMGhJM1lhM0JmYjJONVZlTzV6Y0hkekU4ZWtGMVl0S3VxMzZyOW1USTR2UWR4OTZnYzd4TUNPakxmRk4tR3IzWkxBZjNMYTlPd2d4QlhKOXU3aDJLUDl2UmRZdlF0OFZybDFPelZySHU2RnlLOXdTQmoxMXI2YTVBXzQ5WkNGNVUyRUR6U0g0Rmt1SHZ4dlk0QTM5SDlGMnp5ZHpGc0VicDRtRW1mUVRnZUZrMXdQbnQ0MXQxOTJqeFpMclBGMzVGU2hzdjZMOUI2SzdkV3dlclpISFlKeTJIVTd6UU9ibWhGY1NIdndlV053eGh5ZjRiRGl2VkV3Z2IzSXNPa1otWmVxci15dS1BWGU4dkxiaWhrNXRldDN2cW4xYUZhaFFMX2ZQVl9WQ3g4YVZoazBDS0hoME05end5UXVpOEVTZzBod213Z2JvR1hTNkRSdWRn?oc=5",
+        "source": "商傳媒 - SUN MEDIA",
+        "published": "2027-01-01 19:11 UTC"
       }
     ],
-    "world_updated_at": "2027-01-01T18:27:11Z",
+    "world_updated_at": "2027-01-01T19:17:11Z",
     "taiwan": [
       {
         "title": "習近平新年賀詞 冀台灣同胞參與「兩岸和平發展」學者：對台論述轉趨「懷柔」 - BBC",
@@ -1156,6 +1156,12 @@
         "published": "2026-12-29 00:31 UTC"
       },
       {
+        "title": "【跨年趴被問「台灣是否屬於中國」 川普：我跟中國關係很好】\n（#大表哥） - Facebook",
+        "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNUDJwZmhCV1hmbGZwd09ZLWdWNW5FNS1VNjdTT1MxLVBnR0swT01OYUxrUVRzUVNveHhxeUlaZ20tRko1T2VXNWk1c2hlTjJ4dGNrdnpnLTczbTBqN1ktMnVHVXc3bmdOalBFclM2cml2dU5qWGhQdG43NmlsZmgyeTk1NF9yUjEzYXV0Zlc5bGtsejEzeHI5cGRoSTE2eGlhd054MjJHM0tqQ2ZYaHhZTWlFNlZDZ0pTcjJZVExJLXZFaXlHVGVHR1RoLUZhM0g1RDZQRjVDeWVTa0hoM3pMa0x1OTRaeUU0YVhWMlBuUEhlU2hxOUg4S1ZiUjMtNlRscXc3LTJIYVdJUTZMV2Z3SEN2cjFuaHlTdkpkODdndlRxZTNfVG0zOGlJVHQtel9BZ2d3OVJDbWZ6UU1qc05wdW1SODVaUDB3c1MteElQdXNFNUFKN1VudlUwWWV1ZG5yd0ZWQmFHYUFmd21Ka252OFZveTdRVnhMUVhYdFRNSEFBanFzMzRkX2s2Rm1YSm0xVDN2bHcwOXRid1VuZ2dTVVhFaw?oc=5",
+        "source": "Facebook",
+        "published": "2027-01-01 18:24 UTC"
+      },
+      {
         "title": "台股震盪資金大搬移！這7強受益單位數 今年來好猛皆大增二位數 - Yahoo新聞",
         "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPTkRMcUw0UFZpanVjOEcyTXFWaTd5QktRSjBaRnVsdlloV0dYcDNXVzB6WHJpeDdhZ1RWQnpCSUh4bDBKVENUZ28wNnRPdnVZYkk2OWFQYXpOaV9RYjJ6OTUyc2Uyc193MHRlOEtUTVVkbVhKd0pQOFlfVWZ3ZXl1VU92ajRtZGpWWm85ODliSEZBeEdZUV9reWJQRmdhNEU5NlpBRUxsV0RaLXc5ejBqaWJFZENlaU0wVm55emQ4MFVTencyb3FIM3p0MDRhTFJHcXVRdkYyVzRpeDk5d2RpOGlnek1XTmFDa2thaWlCX3RlZFVCUDZMY1B0NXFveHRZRkNhSm1wN3NEVWZhdzc2RC1ydHpnOU5tYllZWUJOWk5mQlRPUi1ldXRFMWhGeFBlMThPZ1pMcHlwRW1KZFhwbmplbmVQZ19Ya1l5YmJwTmxsZkRkZ0hSU1FmTzdNdmFJNTdXT0dqemFRV2hqbFlCb1BXSG56SkVVbW1CUHItY01wUWNqbzhHM3NjU1hqR1ZTNkFmQThlOV9TdTA?oc=5",
         "source": "Yahoo新聞",
@@ -1166,16 +1172,22 @@
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pdjh5WWoxWWttZDBmRHF3Y0tPdnRQa2x1bE9oZ3phTXNIVVl6ZXJfcWJPRWlsTGptVzl6Y1NPVjFTUnFrd1BheWJlNkFNVFVh0gFWQVVfeXFMTXk0RE53endwWGdLN056OVJHb2JTdWNNc1BqdTNxN2RIU1BTRy0yRzJ3bEdwOHQ2Q1BhSUFydGdpeWw0TXVOY1VZLWEtM2U3ODFZZ2hBV3c?oc=5",
         "source": "udn",
         "published": "2027-01-01 16:01 UTC"
-      },
-      {
-        "title": "【陳沂支持台灣開放代理孕母：還是很多人會偷偷做】\n（#大表哥） - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMiigNBVV95cUxObFBLc3dpQnFSNjdBMExlWDMwWXUzYVZjQnRBeVdoaG05NllsWnlQZkpja2dHSXRrbWpBcVo0SVJoQzN1R3lLTWJtR2dJOXB1RlFiNHRfS0sxMTJMbWlQU1UwVWJRZUpUS2wxQ0tPX0ZOUW81OGJiWmJBNVREdmVQQ08tdVBhUGxSU3Z5UVhtTWdlVk9xWDN2ZlpTNGJ3VllEUmRMdmJMUHF3ZXVrZU85RkFjeWJmTXE5VHFBOFk4ZW9WcUplWUEtLXpRX2RTSTFlZWpFWi12cVp2bVFrQTlrYkRKX01WOFZZdm9ROUNKZVdhV1hCbXA1VVBrZF9CNFFlWFJ6Q29ia0RKSGM1MUszN245T2ZHTEZ0SC03UFdKNTdFNHhyNHFFekRRQlpNS25MRU9rTEVqd2l2YWYxNEUzaTZReGlNZXpxVFN6S1RQWEpleVl5NmpMQjg5RzNScW9wSmpsRi1LSmVfakE5NTRtODVIaVpjeHhWQ25zWXJIaVRQU2tZQWlEdWxn?oc=5",
-        "source": "Facebook",
-        "published": "2027-01-01 16:00 UTC"
       }
     ],
-    "taiwan_updated_at": "2027-01-01T18:27:11Z",
+    "taiwan_updated_at": "2027-01-01T19:17:11Z",
     "technology": [
+      {
+        "title": "AI迎價值驗收期外資續按讚- 日報 - 工商時報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDeEZQTVR5VVh4TG5FalR6bUI3TlN5TXpwZ2tzTWdQWU8tQUs0LU9COV9zNFJMWXVNaXpqZWRMdGhxNjBIZVhZekE4S2RqRmFvRzNsRHNqVlhJR1JaVzJZ?oc=5",
+        "source": "工商時報",
+        "published": "2027-01-01 19:00 UTC"
+      },
+      {
+        "title": "美國準眾院議長籲暫停先進AI模型開發 2月9日五大科技業執行長赴國會 - 優分析 UAnalyze",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXcHJRR09QdTdmZXhvdlNYWUNpYXpYcklOa016RzAtX01wRlYySUhFeHUwU1Vza3diSUhLdGR5eVpnUUJnRGVnblNpQlhTTlNoVFZMTzRn?oc=5",
+        "source": "優分析 UAnalyze",
+        "published": "2027-01-01 18:45 UTC"
+      },
       {
         "title": "回顧 2026 年矽谷科技動盪 AI 飛速進展伴隨監管風暴與治理爭議 - Yahoo股市",
         "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxNanJlNmtjczdub3I5MFpFZmFobjBxR2h2SU1kT1g2d3JjcDBBczJBbDNHX2R1R01XZ1FHTUp3N25sOUNtTHhaNnNUT2FMZk9XTWNJcTVnRTJUaWQ0OWQySERjaWstV0lzNmZtOVh0R2pQaXZfX0d1TUJ2Wi1LYkdkZ1JCbV9MYmJpOGwzNWh6UWhWSldKUlYzelUtcjlWcGlQT3ZjWEFtbFB3MURNLW5Xd0RaeU5DQ3RaZUdlMDRmbnliQTdWY2lISHZiVWhKMHhkZEVMUW16OFowLUFUM0ZOQnFSMDFtMXN2OWtkLXc5RlFRdjl4ci1oX181ZWFhR29ock0zY240NDFVQmpSNkJzUEMwUDNEUEtGd3kzeUVvYm9feDAzYXhzNWF3dlpNSDBfSUI4TzRyZnpIWDVQTkFJMnBoNFkwTGdZRGt6OTVDT29UMUo5dDJ2MkpyREJnUndob2tYTU9PbDl3WFpCekI0OHlWRzRHdWg1d0ctNmtZOWR6S0VscnNQcQ?oc=5",
@@ -1193,21 +1205,9 @@
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jemRIQnRUamttTHZBSE8xWFBpN2VLTXNsYUtsRmltemswc0Fza29UOWdUV1M0SDZWcDBnZklvR2xGVVpybVEyLWZDaU9SVno50gFWQVVfeXFMTUVadXFtOW9FSnVYYl92TzlIazJTeE5oZlItaVI3LVgxZFFUR3ZTNHRmc21EZ19Hbjl6dHlRNFNmeG1rUFNPaE4zLUowbXFrMWRER0U1THc?oc=5",
         "source": "udn",
         "published": "2027-01-01 18:00 UTC"
-      },
-      {
-        "title": "AI熱錢點燃舊金山與機器人大躍進：從豪宅搶房到SPAC上市，資本版圖大洗牌 - CMoney投資網誌",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdncxUjIwenpXME5kb0pEcFdXQXA3T0E3dllsWlk2c2hoVTJxbllYcUc2SzhrcGVSdnY1aW84SHdVYXJDVlhrRGtrVW45QWdaRVp2bU9LUGNTVmdPcWRxbkRmTzk4QVJoREFPd0RGT1lrMmROSFVsLXJDTEtzNlpHWVk3YkhuLU1kSC1JRGt3?oc=5",
-        "source": "CMoney投資網誌",
-        "published": "2027-01-01 18:00 UTC"
-      },
-      {
-        "title": "外媒看好歐股2027年回報超越華爾街 AI投資增速恐放緩 - Yahoo股市",
-        "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYmxnU1JzdnE2dzlSVWxja0ZfQ084dU5LODJaRm9wUTZUQVlrMENIZ3RrUElQODZKRzdPRDdnRWh4VXpCQVBfZFEyQVg5b3BHbDZjNEFwUmlxTUEtdmkwQTZLcWtZblNCWm1DR053ZF9yWTkwMzFOTFczSFd6ZWxQSnE0SVMzcEtpM3lTSXNFWFFQRThPMm12MURpUlVLaFpYemJpVE1pUW16bk4weTdKSlhNbjNOeEkxdklHX25PSlZpRFRvbHhRWEt3c1ExNWVvVUNMVkRhenAwTFJrTTFpOTloYWlWOV82aHRoZENTSGdlcXVrVHk1ak1PRGdoVE02VHEwdTBXZHltVzduZWRhMmRpVnFfZjhqYjBSTU1QejBhcF9mM2ZmNFlNX0pOcExVcm96a18wRUFEeFg0aGdHU3pvX2xQUXZKYmtKSjZTc2hYSFo1T3Y0V20zMm1iT1hy?oc=5",
-        "source": "Yahoo股市",
-        "published": "2027-01-01 17:34 UTC"
       }
     ],
-    "technology_updated_at": "2027-01-01T18:27:11Z"
+    "technology_updated_at": "2027-01-01T19:17:11Z"
   },
   "ai_summaries": {
     "market": {
@@ -1388,7 +1388,7 @@
   },
   "schema_version": 2,
   "source_health": {
-    "checked_at": "2027-01-01T18:27:11Z",
+    "checked_at": "2027-01-01T19:17:11Z",
     "successful": [
       "TWSE daily prices",
       "TWSE OHLC history",
