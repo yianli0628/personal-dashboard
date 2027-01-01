@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:17:11Z",
+  "generated_at": "2027-01-01T20:04:33Z",
   "status": "資料更新完成；成功 9 項，異常 0 項",
   "market": {
     "watchlist": [
@@ -835,17 +835,17 @@
       "close": 38835.27,
       "change": -240.64
     },
-    "updated_at": "2027-01-01T19:17:11Z",
-    "history_updated_at": "2027-01-01T19:17:11Z",
-    "index_updated_at": "2027-01-01T19:17:11Z"
+    "updated_at": "2027-01-01T20:04:33Z",
+    "history_updated_at": "2027-01-01T20:04:33Z",
+    "index_updated_at": "2027-01-01T20:04:33Z"
   },
   "gold": {
     "usd_oz": 3577.629883,
     "usd_twd": 33.169023,
     "twd_g": 3815.2161778491054,
-    "updated_at": "2027-01-01T19:17:00Z",
+    "updated_at": "2027-01-01T20:04:30Z",
     "fx_updated_at": "Fri, 01 Jan 2027 00:02:31 +0000",
-    "fx_next_update_at": "Sat, 02 Jan 2027 00:30:21 +0000",
+    "fx_next_update_at": "Sat, 02 Jan 2027 00:31:41 +0000",
     "fx_provider": "https://www.exchangerate-api.com",
     "history": [
       {
@@ -1106,16 +1106,10 @@
       }
     ],
     "history_label": "COMEX 黃金期貨近 3 個月（非現貨）",
-    "history_updated_at": "2027-01-01T19:17:11Z"
+    "history_updated_at": "2027-01-01T20:04:33Z"
   },
   "news": {
     "world": [
-      {
-        "title": "北京誓言反制美國汽車禁令，川普却說中美關係「非常好」 - DW.com",
-        "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNSTM5WTItYzZVcjZJUHo0c3lZVUhkZ2R1Z1VramY4QktxaVVpaFFyeDlJcnhZbHY0SUR6bm14TnpWMDB3b3c4RU5mXzQ3T2NRcTlJcU5jYzJocTFGLWVBaEY1aWZzQWU3YmpvR25aWXo5dUFLYjNFaWNIVFlicXdiT1FfTWFHcE1SNGRLbnY3MnM0NFh5UDhrSTFBQmhVSHlQc1BaUHhnYmxYTF9ESVBkZUh1WWluUm5ocWhNOGJ1ZFA3VHl4UHVYdWhqVURjclVUcGpZOHVobG45VU1fTnNFbjl2TzBqeFVZSURBdUE4MURhN0ttWlVrMGR0UXV4cHJmTFU4dGtTcnVYTE1rR0dWeUowWGZuaGJ6U09NdkFJMGxOYWFnclpZZdIBqAJBVV95cUxOSkpkdGxmSkNRSXN6ZnVKYUtKeUZoMW9SQU1YYmpZejFpeGRWallpZ0NPZmlrTzhjYVBjaFF4OWpaNW55UXF5dnlDRzY5Zk1zaVJ5N1ZaSDZaRDE0WktUS3F4YzA5UlRXSGc1M0tiZVk4eG01OGFyM3NRREpiNjExdmZFU1hSdEwtRXZMRkJGTWtOaHE1S2t5bHZrRGNSMnhEUTkxeFpmblJiQU45M0ZDQzlxX2pqUk5kaV9WbVdkUFFORW9XTjJ0cUJjZjNqSFlLeGhBYVdBSE43OGtBWVlhc2RqQ2gwVmppT05Bc2F4VzdOYU1JS2FsQWFqdjJQOEFRcnBOTGtfeTlTTi1YLXdhd0NtemIzdkJBdDV5RzNnX3pqTVZ3ZzMxSA?oc=5",
-        "source": "DW.com",
-        "published": "2027-01-01 15:02 UTC"
-      },
       {
         "title": "美國為何禁止銷售中國汽車？ - BBC",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZTG9tTmQzYmVuSVVxT1BhWXFJaExQUmVoOE5NVUxiY0NmR3ZYc1djekVISF9vUkhXc2ZQYS0wei1XS2dwTURGQk9uREZEYlluM3ZpVTgzWHMweXhuQnZua2wyZElMZ1XSAWxBVV95cUxNQkwyU2FzSC0yVkZKeFhESnpPNjZ2VVZTV09reDJna0p2N1lGY3N6RXVPekZObFdmb19OOG9FLTh3WEt0R0Nick1xaWJqRExvUHdhYV9JMDd2eUhhQmc1LWZFQmZCZER4dFg3aHA?oc=5",
@@ -1129,19 +1123,25 @@
         "published": "2026-12-31 08:39 UTC"
       },
       {
-        "title": "全球多地新年慶祝活動發生意外：美國多地槍擊致人死傷，法國篝火爆炸致23人受傷 - RFI",
-        "link": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPMTJUWmZEZFZ6bC1NNkhia29mU3N6b0ZlSTE5VkZSSHlrQ3NKeDFVU2hoTjNDemZDQi1rZ0stdXhwVVNuSnJXY3c0Zm13MU9Ld0FQWUFydFVDNHdnQmpDYVdNaFZ4c0NsOTY0OGRVV0V0WUJOVEN0RUQ1VWR0VGgzTjFzdVc2MndPVUFZcGFmanFXbms3MnByTlhIa3c0UkFMd3ZQZ0M4M3ZxX2VWSG9UVFQwOUpXQndlWWJ1X2hLR1RiTUttV0lwWndYUzdTU2hVOWtBdVF0RWNuRG1tZ2RMbk1QSjNxVTVQYnNwSm9uWlhKbTBrZWVEeEhxeTJ3cmlTSjU4dS1FcEdPN1FZcTdBV1ZnUU5XeVZ0ajVHTVpPaWZiQmdsSG1QdEVsUGVDTUxlY1V1NTlVWFhWbG1zODFkY0hXMjUwMVpzSXluMDRBUHFNYXh4b3cyVzJGSWIzNy0yNjBpY3kyLVlDMXhNWlp0UnJvMElSNXE5UHE5Q2I3Wk1UcWJnMmFtUHlJY01SbVNfbTdONzBSUWc0ZENQMnNWY3h2ci00VkZ1LVFlM1NkZEhHZ0w5czdVX1JlUmN5YW5UUGpmSm1uUDljN2xjUEM5T2F1bW9LTmZmR3hCdVVGNGtnekl5ZjVScHg3UFF0YkRpY09wLUJRb1Z6WERxZndYWWNCUmpNbE0?oc=5",
-        "source": "RFI",
-        "published": "2027-01-01 19:14 UTC"
+        "title": "高福利難支撐成長放緩 歐洲三國債務衝破 GDP 百分之百 - 商傳媒 - SUN MEDIA",
+        "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQSFNmaGZmbjhoM2R0QnBYUkppb2FkYmtjUDBtVnRJMFl0bE9KZ2NSY3lLd3Y4d1RLWkRpZVFPcnZBZTdmbzgwNDltdEFZV3ByUG5qVV9lMW43Vlc4Rk80ZkNRNzMyci02cml1LVl1bEU3S0FQQm9WYVFrZzE0eDNZd2FKRWVqOEM3cVFuU1lsdW1LdlFJUl9NSk96OThXdFlEODBMbGdXb0hFVkRtZFVDdUZwbENwaFRRQVdjeE9JdGQ2dFVfUXp2ajVyeEVzWlBSRXNZYVZHNlI1clo3TFgzQ1JXU3ZJWHZaclpZNG1hdjFLQU1odGVycUY1TXkxTVBGRVpHRkNqVGJHRjNmcFF1S2lZR2xNMFFoNW50U29xaUMxMkFpZmpWSHE1UWppQnZxUEkzRmNJVHItaHdkbklOenNDeGlfanNEcnpZd0I1X2RVTmRDc3psejFWYmFVaE1sY0tkNk5XelFYUjZQcGFuZWxoU3FBczQ?oc=5",
+        "source": "商傳媒 - SUN MEDIA",
+        "published": "2027-01-01 19:57 UTC"
       },
       {
-        "title": "歐洲推10秒即時到帳新規 美國多數企業轉帳為何仍依賴ACH？ - 商傳媒 - SUN MEDIA",
-        "link": "https://news.google.com/rss/articles/CBMiigNBVV95cUxNLS1UNFJ0MWIyWHRfZl9KRnVreEZMZDg4eEFwS3ZPXzN4dUVxZk5Pa0JGQzdQcnJNTWtLMGhJM1lhM0JmYjJONVZlTzV6Y0hkekU4ZWtGMVl0S3VxMzZyOW1USTR2UWR4OTZnYzd4TUNPakxmRk4tR3IzWkxBZjNMYTlPd2d4QlhKOXU3aDJLUDl2UmRZdlF0OFZybDFPelZySHU2RnlLOXdTQmoxMXI2YTVBXzQ5WkNGNVUyRUR6U0g0Rmt1SHZ4dlk0QTM5SDlGMnp5ZHpGc0VicDRtRW1mUVRnZUZrMXdQbnQ0MXQxOTJqeFpMclBGMzVGU2hzdjZMOUI2SzdkV3dlclpISFlKeTJIVTd6UU9ibWhGY1NIdndlV053eGh5ZjRiRGl2VkV3Z2IzSXNPa1otWmVxci15dS1BWGU4dkxiaWhrNXRldDN2cW4xYUZhaFFMX2ZQVl9WQ3g4YVZoazBDS0hoME05end5UXVpOEVTZzBod213Z2JvR1hTNkRSdWRn?oc=5",
-        "source": "商傳媒 - SUN MEDIA",
-        "published": "2027-01-01 19:11 UTC"
+        "title": "華爾街喊美股今年藏六風險點名AI融資與資安問題、中國可能封鎖台灣| 全球財經| 全球 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKb3p0ajZodV8xY0RRRlV6bTZhS2NSLUhqUWxXTEdUSkl5RnNJR2xsaXRubVk3UHFZMU5Id2lYT09XdkVIdUpvSU40ZU1lR09q?oc=5",
+        "source": "UDN",
+        "published": "2027-01-01 19:45 UTC"
+      },
+      {
+        "title": "黃仁勳身家大縮水至1,145億美元 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DMUdtV0tZZ2RTVXhjNmhvS2RpUkVCcHJNa0laVnVMRENjYVBoQ1lVU19CV2NzZ0JRN1U4YnVlc1psOG5ORnhXWnp6TUxJSlRYNlJfWGRvWFpHaDNG0gFiQVVfeXFMTVBDX1hYR3ZNcGtOXzlNOHZOc3VfanBOMDhGaDZ5QVFoYUM0MXJfREZkbzhtdTZBbWpBc1M3MFhWRklsa1BRZHJFMS1JcEItY3hqZHZqbFZEM0ZtUVNodmN1MVE?oc=5",
+        "source": "經濟日報",
+        "published": "2027-01-01 19:21 UTC"
       }
     ],
-    "world_updated_at": "2027-01-01T19:17:11Z",
+    "world_updated_at": "2027-01-01T20:04:33Z",
     "taiwan": [
       {
         "title": "習近平新年賀詞 冀台灣同胞參與「兩岸和平發展」學者：對台論述轉趨「懷柔」 - BBC",
@@ -1156,26 +1156,44 @@
         "published": "2026-12-29 00:31 UTC"
       },
       {
+        "title": "華爾街喊美股今年藏六風險點名AI融資與資安問題、中國可能封鎖台灣| 全球財經| 全球 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKb3p0ajZodV8xY0RRRlV6bTZhS2NSLUhqUWxXTEdUSkl5RnNJR2xsaXRubVk3UHFZMU5Id2lYT09XdkVIdUpvSU40ZU1lR09q?oc=5",
+        "source": "UDN",
+        "published": "2027-01-01 19:45 UTC"
+      },
+      {
+        "title": "台積法說會法人推演三情境 台股最佳攻44K、最差恐下探35K - udn",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE95Rnl6Snc1VkZLaGh6YmdvTnpuWHRMazJCdUZYSk9TdWF6d09Jazhva20wUUtvNUF0N19WOWNjUjgzbXFBX213bGw0bWZ4cDA40gFWQVVfeXFMTlhTQ3JLQklvV1lWTjJJamRVX1hGQUthX0hvX0o1anltZFN0Zmc1MVp2Y2tLMDVSSjNCSEc1aVhqUnNuN1NjLWhUa19SdW83aTZwOTlFSnc?oc=5",
+        "source": "udn",
+        "published": "2027-01-01 19:29 UTC"
+      },
+      {
         "title": "【跨年趴被問「台灣是否屬於中國」 川普：我跟中國關係很好】\n（#大表哥） - Facebook",
         "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNUDJwZmhCV1hmbGZwd09ZLWdWNW5FNS1VNjdTT1MxLVBnR0swT01OYUxrUVRzUVNveHhxeUlaZ20tRko1T2VXNWk1c2hlTjJ4dGNrdnpnLTczbTBqN1ktMnVHVXc3bmdOalBFclM2cml2dU5qWGhQdG43NmlsZmgyeTk1NF9yUjEzYXV0Zlc5bGtsejEzeHI5cGRoSTE2eGlhd054MjJHM0tqQ2ZYaHhZTWlFNlZDZ0pTcjJZVExJLXZFaXlHVGVHR1RoLUZhM0g1RDZQRjVDeWVTa0hoM3pMa0x1OTRaeUU0YVhWMlBuUEhlU2hxOUg4S1ZiUjMtNlRscXc3LTJIYVdJUTZMV2Z3SEN2cjFuaHlTdkpkODdndlRxZTNfVG0zOGlJVHQtel9BZ2d3OVJDbWZ6UU1qc05wdW1SODVaUDB3c1MteElQdXNFNUFKN1VudlUwWWV1ZG5yd0ZWQmFHYUFmd21Ka252OFZveTdRVnhMUVhYdFRNSEFBanFzMzRkX2s2Rm1YSm0xVDN2bHcwOXRid1VuZ2dTVVhFaw?oc=5",
         "source": "Facebook",
         "published": "2027-01-01 18:24 UTC"
-      },
-      {
-        "title": "台股震盪資金大搬移！這7強受益單位數 今年來好猛皆大增二位數 - Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPTkRMcUw0UFZpanVjOEcyTXFWaTd5QktRSjBaRnVsdlloV0dYcDNXVzB6WHJpeDdhZ1RWQnpCSUh4bDBKVENUZ28wNnRPdnVZYkk2OWFQYXpOaV9RYjJ6OTUyc2Uyc193MHRlOEtUTVVkbVhKd0pQOFlfVWZ3ZXl1VU92ajRtZGpWWm85ODliSEZBeEdZUV9reWJQRmdhNEU5NlpBRUxsV0RaLXc5ejBqaWJFZENlaU0wVm55emQ4MFVTencyb3FIM3p0MDRhTFJHcXVRdkYyVzRpeDk5d2RpOGlnek1XTmFDa2thaWlCX3RlZFVCUDZMY1B0NXFveHRZRkNhSm1wN3NEVWZhdzc2RC1ydHpnOU5tYllZWUJOWk5mQlRPUi1ldXRFMWhGeFBlMThPZ1pMcHlwRW1KZFhwbmplbmVQZ19Ya1l5YmJwTmxsZkRkZ0hSU1FmTzdNdmFJNTdXT0dqemFRV2hqbFlCb1BXSG56SkVVbW1CUHItY01wUWNqbzhHM3NjU1hqR1ZTNkFmQThlOV9TdTA?oc=5",
-        "source": "Yahoo新聞",
-        "published": "2027-01-01 17:06 UTC"
-      },
-      {
-        "title": "指川普涉台說法非事實 賴總統：台灣就是台灣 - udn",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pdjh5WWoxWWttZDBmRHF3Y0tPdnRQa2x1bE9oZ3phTXNIVVl6ZXJfcWJPRWlsTGptVzl6Y1NPVjFTUnFrd1BheWJlNkFNVFVh0gFWQVVfeXFMTXk0RE53endwWGdLN056OVJHb2JTdWNNc1BqdTNxN2RIU1BTRy0yRzJ3bEdwOHQ2Q1BhSUFydGdpeWw0TXVOY1VZLWEtM2U3ODFZZ2hBV3c?oc=5",
-        "source": "udn",
-        "published": "2027-01-01 16:01 UTC"
       }
     ],
-    "taiwan_updated_at": "2027-01-01T19:17:11Z",
+    "taiwan_updated_at": "2027-01-01T20:04:33Z",
     "technology": [
+      {
+        "title": "澎湖推毛孩生活故事卡　AI打造數位認養卡 - ETtoday寵物雲",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MLW1QV1hmb09Qb28tYjlna3hjZGdTWWVrTU85eU54T0hjTENNWmJKZW9nckdVX1U2UDdDazRQVVpWVEYwVm1JLVl2Sm1QZ9IBTEFVX3lxTE9fTFFVa0lVMHd6ajIwaWRzSTM3YUF0emU0S20wMlV6NG9RMUpHVEFsY3Q5YTVIRERGamo0dG82UXB4Q0ltcUlfUWRPQmc?oc=5",
+        "source": "ETtoday寵物雲",
+        "published": "2027-01-01 19:26 UTC"
+      },
+      {
+        "title": "AI 代理攻擊三小時攻破防線 資安機構發布 2027 年七大威脅預測 - 商傳媒 - SUN MEDIA",
+        "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQdk41NmdseHUycTRVT05vS19zQjhUbVVITnRSOEh1dWdyNHdvSi1GYkM3N3MtdzVxaUQtWVE2R0RUQmtfdXFVeS1YRW9fd0VnZ0xoUHk3N0VjU1ZIMkJpbnFzcTBRTzFBem1pZFNMWlVSVGI5cUtaanR4OGZ5VWE2ZlZHbGlRYW9kR1JjNGRmaGtvTHBORDVYdEFzVlpTSGlKT0FwcW1vb29QeTFGWlRHdGVyUmNoT3VqTXppSDJmT29aNmdhM1Z5czN1MEE5NUVJYjVZRUprWFpzVUZraGE0d3YzM1BRZEJ4YTJfLTVjUVZoTGZKeldYVWVLQTdPemtRZmZPbllsRnBKOUZUSUhvRlBwYjBOd1JwcFVKUFcxcDdmcnNacVVoOEc0MExFZ2tmbGpzZkNBUFJBcThtRWFjMkkycEFrRmltWEVjaklMTzlfS0JfbkVoeC01WlpiX2RRanE4OHpKWnRORHlXcFZsMmpzaHo1X2JHWGdhRHUzZktZdUwyWWk0bWJybnk3bWllZEZRM2xLWXdZQUU?oc=5",
+        "source": "商傳媒 - SUN MEDIA",
+        "published": "2027-01-01 19:23 UTC"
+      },
+      {
+        "title": "不畏AI前景雜音 PCB大廠照樣火力全開拚擴廠 - udn",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE10Ny0wUnZ0YzdWbzJQclp2dDNlY0RzTVBSeGdMS1V5bnVUTDBFdlJvak1PNXUwZzlVSUxUUV9fdkRtWnE3NC1QTVVsVkFsME5IOURqMlFRdjVESjFJbkpsZ1BvWkU2VE43clpIbTFHbUN3UdIBVkFVX3lxTE4xTkdVT2tweUtMOTk0X3V5dXFrdEZtZXBCQk5RZVNyaXctQWFnbGZVRDVJMHJ5N1FTWEdNYmlRcDU1a1BHMndJM2lIbndBdHJ5ai1ZRi1n?oc=5",
+        "source": "udn",
+        "published": "2027-01-01 19:15 UTC"
+      },
       {
         "title": "AI迎價值驗收期外資續按讚- 日報 - 工商時報",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDeEZQTVR5VVh4TG5FalR6bUI3TlN5TXpwZ2tzTWdQWU8tQUs0LU9COV9zNFJMWXVNaXpqZWRMdGhxNjBIZVhZekE4S2RqRmFvRzNsRHNqVlhJR1JaVzJZ?oc=5",
@@ -1187,27 +1205,9 @@
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXcHJRR09QdTdmZXhvdlNYWUNpYXpYcklOa016RzAtX01wRlYySUhFeHUwU1Vza3diSUhLdGR5eVpnUUJnRGVnblNpQlhTTlNoVFZMTzRn?oc=5",
         "source": "優分析 UAnalyze",
         "published": "2027-01-01 18:45 UTC"
-      },
-      {
-        "title": "回顧 2026 年矽谷科技動盪 AI 飛速進展伴隨監管風暴與治理爭議 - Yahoo股市",
-        "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxNanJlNmtjczdub3I5MFpFZmFobjBxR2h2SU1kT1g2d3JjcDBBczJBbDNHX2R1R01XZ1FHTUp3N25sOUNtTHhaNnNUT2FMZk9XTWNJcTVnRTJUaWQ0OWQySERjaWstV0lzNmZtOVh0R2pQaXZfX0d1TUJ2Wi1LYkdkZ1JCbV9MYmJpOGwzNWh6UWhWSldKUlYzelUtcjlWcGlQT3ZjWEFtbFB3MURNLW5Xd0RaeU5DQ3RaZUdlMDRmbnliQTdWY2lISHZiVWhKMHhkZEVMUW16OFowLUFUM0ZOQnFSMDFtMXN2OWtkLXc5RlFRdjl4ci1oX181ZWFhR29ock0zY240NDFVQmpSNkJzUEMwUDNEUEtGd3kzeUVvYm9feDAzYXhzNWF3dlpNSDBfSUI4TzRyZnpIWDVQTkFJMnBoNFkwTGdZRGt6OTVDT29UMUo5dDJ2MkpyREJnUndob2tYTU9PbDl3WFpCekI0OHlWRzRHdWg1d0ctNmtZOWR6S0VscnNQcQ?oc=5",
-        "source": "Yahoo股市",
-        "published": "2027-01-01 18:22 UTC"
-      },
-      {
-        "title": "聯準會升息至4.25% AI基建熱潮引發全球金融穩定疑慮 - 商傳媒 - SUN MEDIA",
-        "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQQ28zWU9aVWFDemlDZWtUNGhhc3RxcFM5QkF1ZUNKOEZ1WjY2WnpQa1RXOXRSUXlOSjJySWpHUDlvNGNoLXNFRmVoZDBiYVpBUjF1bnVDc1dtX3BaSjgtRENyaUFzUmxUcGwyMjZTdzl5ZWxtXzQ2VGtKWVRodEdmUnFKQ2x3ZWVlYVA3ZnE2bU1TVHhnNFpDa1Z3WHgxcUxyVWRnR0Y5QnJiUXhrLUxoZzJSaTg4TmNSUDRRM081c3o0NURBbTVvUGpQTmM3R3VXMktVaVhDNFZoZ25Fc2pKSmxZZ0N0OG14S2haZ0dLcE1sN3R6YVNxMDNqOWc2WjBSUG5qc3BVMlhvZkpQQzdYZTNva05pdDJuNk9SY05ydWFyVmVEU1ZhcEhsU3VrcW1QenZPWDZ0SC0tRC00MzUyaGVIVE5SaUg2aC1Fb296TlBRVE44ZHVLbmxORlNOaEU?oc=5",
-        "source": "商傳媒 - SUN MEDIA",
-        "published": "2027-01-01 18:11 UTC"
-      },
-      {
-        "title": "AI上太空 大摩點名鍺恐供不應求 - udn",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jemRIQnRUamttTHZBSE8xWFBpN2VLTXNsYUtsRmltemswc0Fza29UOWdUV1M0SDZWcDBnZklvR2xGVVpybVEyLWZDaU9SVno50gFWQVVfeXFMTUVadXFtOW9FSnVYYl92TzlIazJTeE5oZlItaVI3LVgxZFFUR3ZTNHRmc21EZ19Hbjl6dHlRNFNmeG1rUFNPaE4zLUowbXFrMWRER0U1THc?oc=5",
-        "source": "udn",
-        "published": "2027-01-01 18:00 UTC"
       }
     ],
-    "technology_updated_at": "2027-01-01T19:17:11Z"
+    "technology_updated_at": "2027-01-01T20:04:33Z"
   },
   "ai_summaries": {
     "market": {
@@ -1388,7 +1388,7 @@
   },
   "schema_version": 2,
   "source_health": {
-    "checked_at": "2027-01-01T19:17:11Z",
+    "checked_at": "2027-01-01T20:04:33Z",
     "successful": [
       "TWSE daily prices",
       "TWSE OHLC history",
