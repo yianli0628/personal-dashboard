@@ -97,7 +97,7 @@ footer{color:#99958b}
 <body>
 <header><h1>承晏金融資訊網</h1><p>股市・黃金・國際焦點・台灣焦點</p><div class="meta"><span id="status">正在讀取最新資料…</span>　｜　頁面時間：<span id="clock">--</span></div></header>
 <main><div class="grid">
-<section class="card wide"><div class="bar"><h2>股市行情 <span class="tag">台股・科技・AI</span></h2><button class="btn" onclick="loadData()">重新整理</button></div>
+<section class="card wide"><div class="bar"><h2>股市行情 <span class="tag">台股・科技・AI</span></h2><button class="btn" id="refreshBtn" type="button" onclick="loadData(true)">↻ 重新讀取</button></div>
 <div class="market-hero"><div class="market-main"><div class="label">台積電（2330）</div><div class="value" id="stock">—</div><div class="change neutral" id="stockChange">等待資料</div><div class="market-sub"><span class="label">台股核心權值</span><span class="label">半導體龍頭</span></div></div><div class="market-main"><div class="label">台灣加權指數</div><div class="value" id="index">—</div><div class="change neutral" id="indexChange">等待資料</div><div class="market-sub"><span class="label">上市市場</span><span class="label">大盤指數</span></div></div></div><div class="market-section-title"><strong>科技與半導體觀察清單</strong><span class="label">最新可取得收盤資料</span></div><div id="watchlist" class="market-cards"><div class="stock-tile muted">等待資料</div></div><div class="market-foot"><span>半導體</span><span>AI 供應鏈</span><span>電子權值</span><span>台股核心</span></div><p class="note" id="marketNote">追蹤台積電、半導體供應鏈、AI 與台股大盤。行情以可取得的最新官方／公開報價為準。</p></section>
 <section class="card"><h2>黃金行情 <span class="tag">國際現貨</span></h2>
 <div class="metric"><div class="label">國際現貨金價（USD／盎司）</div><div class="value" id="goldUsd">—</div><div class="muted" id="goldTime">等待資料</div></div>
@@ -123,7 +123,11 @@ function drawGold(points){
  points.forEach((p,i)=>{const x=pad+i*(w-2*pad)/(points.length-1);const y=h-pad-(Number(p.price)-min)/(max-min||1)*(h-2*pad);if(i===0)c.moveTo(x,y);else c.lineTo(x,y);});c.stroke();
  c.fillStyle="#9aabc2";c.font="10px sans-serif";c.fillText(fmt(min,0),pad+3,h-18);c.fillText(fmt(max,0),pad+3,12);
 }
-async function loadData(){try{const r=await fetch('./data.json?ts='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('data.json 尚未產生');const d=await r.json();
+async function loadData(manual=false){
+const btn=document.getElementById('refreshBtn');
+if(manual&&btn){btn.disabled=true;btn.textContent='讀取中…';}
+if(manual)document.getElementById('status').textContent='正在重新讀取資料…';
+try{const r=await fetch('./data.json?ts='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('data.json 尚未產生');const d=await r.json();
 document.getElementById('stock').textContent=d.market?.stock?.close?fmt(d.market.stock.close):'—';setChange(document.getElementById('stockChange'),d.market?.stock?.change);
 document.getElementById('index').textContent=d.market?.index?.close?fmt(d.market.index.close,2):'—';setChange(document.getElementById('indexChange'),d.market?.index?.change);
 document.getElementById('marketNote').textContent='行情日期：'+(d.market?.date||'資料日期待確認')+'；資料來源：臺灣證券交易所公開資料。';
@@ -142,7 +146,10 @@ if(!wl.children.length)wl.innerHTML='<div class="stock-tile muted">觀察清單�
 document.getElementById('goldHistoryLabel').textContent=d.gold?.history_label||'黃金歷史走勢資料暫缺';
 drawGold(d.gold?.history||[]);
 document.getElementById('updated').textContent='資料檔更新時間：'+(d.generated_at||'未知')+'；'+(d.status||'');
-document.getElementById('status').textContent='資料讀取成功';
-}catch(e){document.getElementById('status').textContent='尚未取得自動更新資料：'+e.message;document.getElementById('updated').textContent='請確認 GitHub Actions 已成功執行第一次更新。';}}
+document.getElementById('status').textContent=manual?'重新讀取完成':'資料讀取成功';
+if(manual){document.getElementById('updated').textContent+='；本次手動讀取：'+new Date().toLocaleString('zh-TW',{hour12:false});}
+}catch(e){document.getElementById('status').textContent='資料讀取失敗：'+e.message;document.getElementById('updated').textContent='請稍後再試，或確認資料檔是否可讀取。';}
+finally{if(manual&&btn){btn.disabled=false;btn.textContent='↻ 重新讀取';}}
+}
 function clock(){document.getElementById('clock').textContent=new Date().toLocaleString('zh-TW',{hour12:false});}clock();setInterval(clock,1000);loadData();setInterval(loadData,5*60*1000);
 </script></body></html>
