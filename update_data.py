@@ -16,6 +16,11 @@ def first(d, keys):
     for k in keys:
         if k in d and d[k] not in ("",None,"--"): return d[k]
     return None
+def normalize_twse_date(value):
+    s=str(value or "").strip()
+    if len(s)==7 and s.isdigit():
+        return f"{int(s[:3])+1911:04d}-{s[3:5]}-{s[5:7]}"
+    return s or datetime.now(timezone.utc).strftime("%Y-%m-%d")
 def parse_rss(url, limit=5, preferred_sources=None):
     try:
         response=S.get(url,timeout=25)
@@ -64,7 +69,7 @@ try:
           "close":num(first(stock,["ClosingPrice","收盤價"])),
           "change":num(first(stock,["Change","漲跌價差"])),
           "name":first(stock,["Name","證券名稱"]) or "台積電"}
-        data["market"]["date"]=first(stock,["Date","資料日期"]) or datetime.now().strftime("%Y-%m-%d")
+        data["market"]["date"]=normalize_twse_date(first(stock,["Date","資料日期"]))
 except Exception as e: print("TWSE stock error:",e)
 
 # Additional Taiwan semiconductor / AI watchlist from the same official daily dataset
@@ -100,7 +105,10 @@ try:
     price=num(g.get("price")); rate=num(fx.get("rates",{}).get("TWD"))
     if price and rate:
         data["gold"]={"usd_oz":price,"usd_twd":rate,"twd_g":price*rate/31.1034768,
-                      "updated_at":g.get("updatedAt","")}
+                      "updated_at":g.get("updatedAt",""),
+                      "fx_updated_at":fx.get("time_last_update_utc",""),
+                      "fx_next_update_at":fx.get("time_next_update_utc",""),
+                      "fx_provider":fx.get("provider","ExchangeRate-API")}
 except Exception as e: print("Gold/FX error:",e)
 
 # 3-month historical COMEX gold futures series (Yahoo chart endpoint).
