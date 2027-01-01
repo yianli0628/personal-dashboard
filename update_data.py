@@ -49,18 +49,21 @@ try:
         data["market"]["date"]=first(stock,["Date","資料日期"]) or datetime.now().strftime("%Y-%m-%d")
 except Exception as e: print("TWSE stock error:",e)
 
-# TWSE index endpoint; keep the returned value only when a plausible index row is found.
+# TWSE weighted index: use the documented field names, never positional numeric guessing.
 try:
     payload=get_json("https://openapi.twse.com.tw/v1/exchangeReport/MI_INDEX")
     rows=payload if isinstance(payload,list) else []
-    for row in rows:
-        text=" ".join(str(v) for v in row.values())
-        if "發行量加權股價指數" in text or "加權股價指數" in text:
-            vals=list(row.values())
-            nums=[num(v) for v in vals if num(v) is not None]
-            if nums:
-                data["market"]["index"]={"close":nums[-2] if len(nums)>1 else nums[-1],"change":None}
-                break
+    row=next((x for x in rows if str(x.get("指數","")).strip() in ("發行量加權股價指數","發行量加權股價指數(臺灣證券交易所)")),None)
+    if row:
+        close=num(row.get("收盤指數"))
+        points=num(row.get("漲跌點數"))
+        sign=str(row.get("漲跌","")).strip()
+        change=(-points if sign=="-" else points if sign=="+" else None) if points is not None else None
+        # Guard against malformed or mismatched index rows.
+        if close is not None and close >= 5000:
+            data["market"]["index"]={"close":close,"change":change}
+        else:
+            print("TWSE index row rejected as implausible:",row)
 except Exception as e: print("TWSE index error:",e)
 
 # Gold spot and USD/TWD exchange rate
