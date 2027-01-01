@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01 16:09:00 UTC",
+  "generated_at": "2027-01-01 16:09:51 UTC",
   "status": "排程自動更新；台股休市時以最近交易日資料為準。",
   "market": {
+    "watchlist": [
+      {
+        "code": "2454",
+        "name": "聯發科",
+        "close": 3740.0,
+        "change": 20.0
+      },
+      {
+        "code": "2317",
+        "name": "鴻海",
+        "close": 224.5,
+        "change": -1.0
+      },
+      {
+        "code": "2308",
+        "name": "台達電",
+        "close": 1115.0,
+        "change": 25.0
+      },
+      {
+        "code": "3711",
+        "name": "日月光投控",
+        "close": 511.0,
+        "change": -3.0
+      }
+    ],
     "stock": {
       "close": 2150.0,
       "change": -25.0,
@@ -17,7 +43,266 @@
     "usd_oz": 3577.629883,
     "usd_twd": 33.169023,
     "twd_g": 3815.2161778491054,
-    "updated_at": "2027-01-01T16:08:59Z"
+    "updated_at": "2027-01-01T16:09:29Z",
+    "history": [
+      {
+        "date": "10-01",
+        "price": 4202.3
+      },
+      {
+        "date": "10-02",
+        "price": 4162.3
+      },
+      {
+        "date": "10-05",
+        "price": 4156.8
+      },
+      {
+        "date": "10-06",
+        "price": 4187.1
+      },
+      {
+        "date": "10-07",
+        "price": 4140.7
+      },
+      {
+        "date": "10-08",
+        "price": 4157.0
+      },
+      {
+        "date": "10-09",
+        "price": 4216.3
+      },
+      {
+        "date": "10-12",
+        "price": 4190.6
+      },
+      {
+        "date": "10-13",
+        "price": 4177.3
+      },
+      {
+        "date": "10-14",
+        "price": 4107.9
+      },
+      {
+        "date": "10-15",
+        "price": 4170.1
+      },
+      {
+        "date": "10-16",
+        "price": 4181.1
+      },
+      {
+        "date": "10-19",
+        "price": 4160.1
+      },
+      {
+        "date": "10-20",
+        "price": 4142.6
+      },
+      {
+        "date": "10-21",
+        "price": 4150.0
+      },
+      {
+        "date": "10-22",
+        "price": 4060.4
+      },
+      {
+        "date": "10-23",
+        "price": 4007.9
+      },
+      {
+        "date": "10-26",
+        "price": 4038.4
+      },
+      {
+        "date": "10-27",
+        "price": 4074.6
+      },
+      {
+        "date": "10-28",
+        "price": 4051.6
+      },
+      {
+        "date": "10-29",
+        "price": 4031.4
+      },
+      {
+        "date": "10-30",
+        "price": 3898.9
+      },
+      {
+        "date": "11-02",
+        "price": 3969.6
+      },
+      {
+        "date": "11-03",
+        "price": 3940.4
+      },
+      {
+        "date": "11-04",
+        "price": 4073.0
+      },
+      {
+        "date": "11-05",
+        "price": 4113.5
+      },
+      {
+        "date": "11-06",
+        "price": 4074.9
+      },
+      {
+        "date": "11-09",
+        "price": 4114.5
+      },
+      {
+        "date": "11-10",
+        "price": 4030.2
+      },
+      {
+        "date": "11-11",
+        "price": 4000.5
+      },
+      {
+        "date": "11-12",
+        "price": 3885.3
+      },
+      {
+        "date": "11-13",
+        "price": 3886.3
+      },
+      {
+        "date": "11-16",
+        "price": 3853.0
+      },
+      {
+        "date": "11-17",
+        "price": 3864.2
+      },
+      {
+        "date": "11-18",
+        "price": 3741.9
+      },
+      {
+        "date": "11-19",
+        "price": 3685.5
+      },
+      {
+        "date": "11-20",
+        "price": 3515.4
+      },
+      {
+        "date": "11-23",
+        "price": 3651.4
+      },
+      {
+        "date": "11-24",
+        "price": 3561.9
+      },
+      {
+        "date": "11-25",
+        "price": 3535.8
+      },
+      {
+        "date": "11-27",
+        "price": 3639.6
+      },
+      {
+        "date": "11-30",
+        "price": 3665.8
+      },
+      {
+        "date": "12-01",
+        "price": 3627.7
+      },
+      {
+        "date": "12-02",
+        "price": 3679.5
+      },
+      {
+        "date": "12-03",
+        "price": 3770.9
+      },
+      {
+        "date": "12-04",
+        "price": 3783.3
+      },
+      {
+        "date": "12-07",
+        "price": 3784.8
+      },
+      {
+        "date": "12-08",
+        "price": 3797.1
+      },
+      {
+        "date": "12-09",
+        "price": 3801.8
+      },
+      {
+        "date": "12-10",
+        "price": 3745.8
+      },
+      {
+        "date": "12-11",
+        "price": 3743.7
+      },
+      {
+        "date": "12-14",
+        "price": 3689.6
+      },
+      {
+        "date": "12-15",
+        "price": 3738.1
+      },
+      {
+        "date": "12-16",
+        "price": 3638.8
+      },
+      {
+        "date": "12-17",
+        "price": 3734.6
+      },
+      {
+        "date": "12-18",
+        "price": 3677.9
+      },
+      {
+        "date": "12-21",
+        "price": 3635.9
+      },
+      {
+        "date": "12-22",
+        "price": 3607.3
+      },
+      {
+        "date": "12-23",
+        "price": 3618.6
+      },
+      {
+        "date": "12-24",
+        "price": 3646.7
+      },
+      {
+        "date": "12-28",
+        "price": 3603.1
+      },
+      {
+        "date": "12-29",
+        "price": 3564.2
+      },
+      {
+        "date": "12-30",
+        "price": 3533.6
+      },
+      {
+        "date": "12-31",
+        "price": 3596.7
+      }
+    ],
+    "history_label": "COMEX 黃金期貨近 3 個月（非現貨）"
   },
   "news": {
     "world": [
@@ -60,16 +345,16 @@
         "published": "01-01 09:23 UTC"
       },
       {
-        "title": "元旦越晚越冷！下波更猛「急凍9度」　全台3天降雨熱區曝光 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBEay1vSHFGNUQzaWhHbjZfRVh1YXF5OVp6elVOZS1pQjJfV05IZVBJdFJCTnVXeDVxVHFyMW1MeWUwNVJCaXV6etIBTEFVX3lxTE5sTEdGS0lNTmRlM04zVUJMVXZ6N0NKYkJVSnVnTjItUTRZTmdDRWUwNU1SLUt4VlRfemtETVhPR2tOTkNGSFJuSG9DekE?oc=5",
-        "source": "三立新聞",
-        "published": "01-01 01:24 UTC"
-      },
-      {
         "title": "專家認川普在台灣議題上玩火：真正動搖台海嚇阻的，不是空襲古巴，而是白宮的退讓訊號 - Yahoo新聞",
         "link": "https://news.google.com/rss/articles/CBMikwRBVV95cUxON3E0aDE3ekgwb1Q2N2J1aE5TRTVEelFKM1NVaVY1dEEwNlBfNjRPZHRXN0dIRHIzSVd4cmR1QXMwb25OQWRfa3B1RTVMSXZqRkdSSzhqcVFKdWxEZWRKbkp1Ykdab0JIa1lYcThvWUZ5ckJqUFJ5cTlOTnZxd2JZVVY3TEVFcHlzc29OWEwtdUdSSDNpNFVqQk90Tm1sd0w5VnFUejg4bkpVQmdRLW1DaWszOFFxcnZINjVIMnhlRUwxQzRRZVBFR0tpWFNKNEVFRFpZR3pVV1A2R0xRU0FHMlRHMDlZTWdqeEFOeDJCVUxOWFBUT2xYRXBxVEd2Q3VxY0Q2NG1rVVFfMHlDNjdzM1dRd1FXV0V0SDROZXhfYTNqZTdRNVNuNnJtMW1HWHpQbEU1T3RTOE9GRWVpell0cmVVVm9jLXRISkVWYXpld1pGNkVKYzE3Tzd0c0x2dTVPanlVSmJLajBUWWMxMVV1Tmh3MlBWV1Q4QUhRTVI1WlVIb3lBWWZTSHpQOFM3MjUwNUhUSFB6UUo3M0tPaFFKQm5qY0stMGw3dnlOWW1yeGRZTnBDdzlmZEkzRER4M2hHSkJOQTR6ZXoyQzAzLVFSYi1UdHo2bGRJSEtkM19ZaldXVVBQSEdjWDRKM0NrYXlMOG1rcWZlSm8zajRXTnFBeGczSjlPLVlmOXZZSDVfNUtsUFU?oc=5",
         "source": "Yahoo新聞",
         "published": "01-01 12:59 UTC"
+      },
+      {
+        "title": "市長卸任7天！黃敏惠被點名出戰嘉市立委補選　本人發聲：有需要我都在 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHcFh0Y0FqOV96RXBKcFVHZl9Cc1d2VjJ6U05jUmFpdjhzU2FnVDg0S3dXc3NQUVRuOHBGU0R2cDlySGxfX1p6Z9IBTEFVX3lxTE14Q1F5ZVktYXdlN1lzZkoxRGtNcEtPaU91eVFFY2xIOG5nMjg5WkxOVGw0d1BEeDEyby1ROW5KdFVQT0N1VFRHUDdxVkc?oc=5",
+        "source": "三立新聞",
+        "published": "01-01 12:33 UTC"
       },
       {
         "title": "A-Lin也救不了！台北跨年晚會3大災難 YENA被晾在台上粉絲氣炸 | 音樂 | 娛樂 - NOWnews今日新聞",
@@ -82,6 +367,38 @@
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1adGdDX2VzRWcxbGhfOTNoYWNfWXdNc1RIOVZvd2NxaUk2cWJ3OExKcjR6RFp2QkVoLVBUZTlFN3FtUDFadTgwbEd3bDA4NlBw0gFWQVVfeXFMUF8zTEoyQ0RNQV9YVnc4TEgzREdlbmFXam00ZDdWNEdwZTFoT3ZUUFBlUGV0VGpEeXVTT1VfcWF6ZFdjYm92X19GTW5pVXhGbzh4OFFRdlE?oc=5",
         "source": "UDN",
         "published": "01-01 11:49 UTC"
+      }
+    ],
+    "technology": [
+      {
+        "title": "盧特尼克聽證掀波、擬推 AI 晶片停用機制！Anthropic 傳洽 170 億美元融資激勵輝達飆 11.75%｜美股觀察 - 永豐金證券",
+        "link": "https://news.google.com/rss/articles/CBMiowRBVV95cUxOQU1admxXTndQeS02VFhsNTZvTjJxbXc1aDhUMlI5VWFQeVRiZlktZkJhdXFrNjFSOERaMk9ZZXlCR0xyUU5WeDF1YUVsdTBHenV0NDJGR3BhU0RVdHFVb29xWGpIdUtEM0YtWTZaLXBHSUZRUGVsLThYRnh0bmZ4STl2dm51a05CNXdFVnQ3b3VMbFlRcDRabUI4eVJ4ckZDRUZQQ1ZKRUtmRWNsRk9TclQyWkpXOHRMT05FZFlWaEZWZlFCT0t0N29LeTVwZnJpcVJNUW80eFlRaVVpZGlTYnBJM3U3U1dzV19EUHdOdkVXOTRhcXpjZXM0YWxvRkhuRWNjX20wTkpJejFWUWRPTkZ4X2IzajBwVUxJZFRuYVg1RXl0WHRqMlloMGRyaXhXaEFDc2pQMjlscHkzaWRJRDNadDlwWXhMNGFfcXlsUXlZV3hZS1B5UU9OYTk1U2VHZGdJcVUwcVFZcUVKUnEwUmF0NEtpOTUxZkZCOHRNS0d3NUF1aHhZSjVfb3RUek1hUm94T090blZISWtrcnlUYUNkRHZJc1VyUWlzTVZVVlRGb1ZjQjY3eGJ4VnVDZ25fV052WmtDaUV0WlVUdE5sNXZGcks1M2lMaklMZzllQjZjQUZXSVJzeGpjY2NtNTRBZ1dEYXRUOFdJUENHRXdUMWNZLVJXNm5NZ1hCb3Z3OVotSHFzY285RVRwU1pvYXBHY3BN?oc=5",
+        "source": "永豐金證券",
+        "published": "01-01 11:59 UTC"
+      },
+      {
+        "title": "以色列砸逾億設光子晶片中心 仍難解AI產業對台積電依賴 - Yahoo股市",
+        "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxONWIxbC1ROFVUcHdSVy1GbWszU0dHUkNDVDB2X2VqOGZpQ2V4TGZIeWpRNU84OE9kTXF3OWc1R3Y0VUFCWllIS3pjaWhSSzhkNHExekVLcmVMV2owN0ZWSU9xdXdibFF2aDJPRmx1aU9GZU9WUXpvVVNNQ1RLbVFDNHRUT1Y5WFNORFhlbEtDTG81bUpORW91dXRENjNXenlPWkFyWTBrWmY0Y2lueUdqYXZuc2dFVWRlMWZIenp1SGRNUGVUNExUUUtFazJleWgtTEZ5LXlfQWRZUkxLV3lqVWZHdXY0TFV6bmVHVWFWTWdNc3duMS0tcWRpN1hPU3VYMm9tcUZmTVZmX19VTnN3Q1FxV0hQNDYxcTBnMm0xOXhBUlBrbWFhaGc4dlhzRVU5Y3ZNbXh3TlJOck1reGloM1U0MzlJVzI3bWpnQTNFRWtja2RYdzBSaHl4LUEzWEVpUTRWd3Y3U3I4Y29HbXMzc1l4bTNaejkyVFdlcHRnbw?oc=5",
+        "source": "Yahoo股市",
+        "published": "01-01 15:31 UTC"
+      },
+      {
+        "title": "台積電注意！「這大廠」鬆口不排除自建晶圓廠 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sdFl1VGlOQW1pMUxsRXUzRzE1YkdfMG5JQ2ZZeHBsVGZTZXdCR0tHWWE0a3pDb1JjcmpPcGNVdW9oYlFWUWZNN3FELS1fbi1Mc2Z1NnhHZHZTXzhGSV9B0gFkQVVfeXFMT2NBdGlsNkgxUTE2dlhCLWV1NktYVDFQZHV0QlNtclNkanlqRFB5S1NWemVMQm5UQ2hfWkd1YVhsM29zYnZqV1VxSXZXVExtMHQwemV1ZXIzNmVaYWxtT1ZKSGpBQw?oc=5",
+        "source": "自由財經",
+        "published": "01-01 03:37 UTC"
+      },
+      {
+        "title": "美中晶片戰升溫！美國新法強鎖AI晶片出口 恐重塑全球半導體版圖 - CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVUlqYXNzUTd6ZFBOb3JtRXlBMTlST2s3T3lEdjBKZTQ1Nm5ZWkQ0LTJuajQtamdESVNqdWE2UXQycXQ0WnJGYVhuM0xhaTE5WDB1S1h6YlYzTmt2X194MGxYVE5mREd6eFY5R2NOaWJyNGpHZThYYmtlS3JWYU5NdUdvWEo0bTJuMmZzVlBB?oc=5",
+        "source": "CMoney投資網誌",
+        "published": "01-01 15:00 UTC"
+      },
+      {
+        "title": "美國FAA以AI輔助逾千架次航班改道，旅客平均節省12分鐘 - iThome",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrQndBRGxoX0hsd2hsOW4wc1R2cExqWmxzR0pRc3JCRks1bXNCb196b05hN0RsTURjWllWNDBVVXNLSnNBWWZRV0FvVkpjUQ?oc=5",
+        "source": "iThome",
+        "published": "01-01 06:52 UTC"
       }
     ]
   }
