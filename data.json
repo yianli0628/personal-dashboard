@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:30:05Z",
+  "generated_at": "2027-01-01T23:04:55Z",
   "status": "資料更新完成；成功 9 項，異常 0 項",
   "market": {
     "watchlist": [
@@ -835,17 +835,17 @@
       "close": 38835.27,
       "change": -240.64
     },
-    "updated_at": "2027-01-01T22:30:05Z",
-    "history_updated_at": "2027-01-01T22:30:05Z",
-    "index_updated_at": "2027-01-01T22:30:05Z"
+    "updated_at": "2027-01-01T23:04:55Z",
+    "history_updated_at": "2027-01-01T23:04:55Z",
+    "index_updated_at": "2027-01-01T23:04:55Z"
   },
   "gold": {
     "usd_oz": 3577.629883,
     "usd_twd": 33.169023,
     "twd_g": 3815.2161778491054,
-    "updated_at": "2027-01-01T22:30:00Z",
+    "updated_at": "2027-01-01T23:05:00Z",
     "fx_updated_at": "Fri, 01 Jan 2027 00:02:31 +0000",
-    "fx_next_update_at": "Sat, 02 Jan 2027 00:34:21 +0000",
+    "fx_next_update_at": "Sat, 02 Jan 2027 00:35:41 +0000",
     "fx_provider": "https://www.exchangerate-api.com",
     "history": [
       {
@@ -1106,7 +1106,7 @@
       }
     ],
     "history_label": "COMEX 黃金期貨近 3 個月（非現貨）",
-    "history_updated_at": "2027-01-01T22:30:05Z"
+    "history_updated_at": "2027-01-01T23:04:55Z"
   },
   "news": {
     "world": [
@@ -1123,25 +1123,25 @@
         "published": "2026-12-31 08:39 UTC"
       },
       {
-        "title": "波斯灣油輪連兩日遇襲 國際油價週二徘徊90美元 - Yahoo股市",
-        "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQTGpReWtkZnRFUlg3VHdEUkpqMzg3bjZNRlFHU0NPUGdsUXMtTkQyRGJlRkpnNnNNUDlJMV9paEEteWF6WW9ZZVdiYVdqRmk2R19GcVNlaFVZZUR5aDd6Y2Z2LXlFMVI0WEpjZ3RJVWNRZ2FBNzF1eURmNEF1VnExNDhqZHhpdTZHYjlRVklyeWZrbUE3WWdZZHpiVThGOTM3U29mUmJGcjJtZkJuZHA0V1g3UlBObUlGUmlxd0s5WExkVGVtSXl1R2R6SWUwalppYUlEdE0wNVkxSGhLVW00clJfeHBZS2RFc1NYOVlFLWpTUmlBODRESUI1ZmVuNVoxTDgyVmhyN21paVpSbUZqTTZnbzlITGx6SkRfNWM5bzFxc0lMbUxQbDJsbHdHU3pTbkk0YUdtMkM1MzdldzJ5WEtiaW04NTB0WVh1NEswRQ?oc=5",
-        "source": "Yahoo股市",
-        "published": "2027-01-01 22:27 UTC"
+        "title": "法國世界報 - 中國電動飛機取得的突破，震動了全球航空業 - RFI",
+        "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOMFdBQVJPM0JZS1gwQVVVbWtLdk43UGZwZF9udGQ1UmZYUXVxWDdNZjcwWHJ5OW0yb0l4YXQ0WXFBQXdNZWFDVTF0U1lKS05pVTN5NjQyY3VCeGZTZkpPSmNHdU1TQ2h1ZlpjdGE4Ym43NHNhYU1lbEc0YmxpdXQ5RGFSNjNaang2VUV1Tm5mWUhFLVEtYUc2S0tuMl9DX1VNS1RlekNuYjBQZ1VlU0FGRUNKY2VDaUxGUUhWMEhvbkExbDVLVE5PU2tPeGlzeEVEUVUzY1BfSGJNNVlHdUgzX1RjbndhNWQ5bTdtcmhKZzB3Y0gxRUpzNlNTSDYwYTBzaC1HYWVLM0ZlNUFpblJoRVE0QTNfd0o0dUwxcU9LaVJRZDhWXzAxNTRqU2ZlYWFGZ2VjWEJHWEp6SjFrQmlCeTFDa2Q4WTdSR00xNzVYeGNxRFpvWk94STU2Y1RYbVByX1BUVl9GbW95N1YzRUU4akR6WVR6RUQ4V2NYR1lINGJSVEpfdUVyYmI1NlBoWjNxX0RRUGkyTU5PX3RHMDRCNFVybk9SZkdtNkRYZlNYcnByLTg?oc=5",
+        "source": "RFI",
+        "published": "2027-01-01 23:01 UTC"
       },
       {
-        "title": "睽違13年大改款！Nissan新Skyline日本亮相，V6後驅配6速手排，台灣引進仍在評估 - Yahoo - 汽機車",
-        "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNLU1NN25ZbWV1RWhlYW1yRjhBQVBEWFhLcWYxbENfYnhHR2tDdW1ON1BjZkgxZnFoa1JsVjBGX0Z6d2RrUU5zczhkRFBtUHFUXzFwS3RxUnVyXzBxdlpLcUs2WTZCS0dXeU1sUDM5cGFCSTVqV1N1R0dxOXg4U1lRb2c0ZmpwRV9xVlBEN1NIamY1ZFJJVzNrX1U3Mkl2aWhydFVpVlI2NzVRMnRIcWI3Zndrb0lZMW1PR1NoZENpckQ3VVktbW1zNXNvVkotTGRDNVJ1TXFrT3Z4NndEWmxZU0M1Z3V2TU5KdmdBaUhXWWk5MVFCTi14Qm5qaHh3WUtsaU14UG56dXM2NWlCbk1sbnlYSXZRU3o0SzNabHF4WEJ5Sm5SalZVS0ZzclF5dEVoREQ2LXdDN2Y2UFdZSHZpRDMzWlFrczdPYlN3MDFxVTZkbWdpSEIyVkdlTWc1dlRPN1lnMDdTOXNrRzE5WGF4bjgxRS1tZ3hOY0o3dnVzaDJ3NlRxeVRRTVN2R29CMUpBYUNieUp4cTF0TWJmQjZ1aDdLNA?oc=5",
-        "source": "Yahoo - 汽機車",
-        "published": "2027-01-01 22:10 UTC"
-      },
-      {
-        "title": "觀點投書：1949─誰丟掉中國？2027─誰丟掉台灣？ | 謝東森 | 評論 - 風傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ZSHVDVnAtaHFqclhTaDRFLWpPaWxLaU9mRExhbVBtQ21KNTN3b21aLUxQZm5uczgwdFNNN3UxQXR1TTFIekY4WXBIZDhfdw?oc=5",
+        "title": "快訊／美國再度大規模空襲伊朗！川普下令重啟戰事，德黑蘭至少傳出21聲爆炸 | 江勳紘 | 新聞 - 風傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UU200RzhLc3h2WUwzMW11VHlOUFdiSGZibzVSd0xoanQ0VDVFeFZVbTZOVDh0R3BTUjB4T28tdGNaTXVXX2VaSk1nUHNWUQ?oc=5",
         "source": "風傳媒",
-        "published": "2027-01-01 22:00 UTC"
+        "published": "2027-01-01 22:51 UTC"
+      },
+      {
+        "title": "韋安觀點：二次AI革命─美國離不開黃仁勳？ | 韋安 | 評論 - 風傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56UHFrOXVZLTlXMmNROWt3aEdqRHRGS0EzcHVfYm53eFZVMnZ3UjREa0UyMXYyb3JpOWVEdzZXam9HcUtDcGdwdjdWU0dtUQ?oc=5",
+        "source": "風傳媒",
+        "published": "2027-01-01 22:50 UTC"
       }
     ],
-    "world_updated_at": "2027-01-01T22:30:05Z",
+    "world_updated_at": "2027-01-01T23:04:55Z",
     "taiwan": [
       {
         "title": "習近平新年賀詞 冀台灣同胞參與「兩岸和平發展」學者：對台論述轉趨「懷柔」 - BBC",
@@ -1156,58 +1156,58 @@
         "published": "2026-12-29 00:31 UTC"
       },
       {
-        "title": "睽違13年大改款！Nissan新Skyline日本亮相，V6後驅配6速手排，台灣引進仍在評估 - Yahoo - 汽機車",
-        "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNLU1NN25ZbWV1RWhlYW1yRjhBQVBEWFhLcWYxbENfYnhHR2tDdW1ON1BjZkgxZnFoa1JsVjBGX0Z6d2RrUU5zczhkRFBtUHFUXzFwS3RxUnVyXzBxdlpLcUs2WTZCS0dXeU1sUDM5cGFCSTVqV1N1R0dxOXg4U1lRb2c0ZmpwRV9xVlBEN1NIamY1ZFJJVzNrX1U3Mkl2aWhydFVpVlI2NzVRMnRIcWI3Zndrb0lZMW1PR1NoZENpckQ3VVktbW1zNXNvVkotTGRDNVJ1TXFrT3Z4NndEWmxZU0M1Z3V2TU5KdmdBaUhXWWk5MVFCTi14Qm5qaHh3WUtsaU14UG56dXM2NWlCbk1sbnlYSXZRU3o0SzNabHF4WEJ5Sm5SalZVS0ZzclF5dEVoREQ2LXdDN2Y2UFdZSHZpRDMzWlFrczdPYlN3MDFxVTZkbWdpSEIyVkdlTWc1dlRPN1lnMDdTOXNrRzE5WGF4bjgxRS1tZ3hOY0o3dnVzaDJ3NlRxeVRRTVN2R29CMUpBYUNieUp4cTF0TWJmQjZ1aDdLNA?oc=5",
-        "source": "Yahoo - 汽機車",
-        "published": "2027-01-01 22:10 UTC"
+        "title": "點靈：2027台股資金悄悄流出 3族群逆勢搬家 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vTkQ1a25yejRCV1FWY3ZPVzlaUkw5OXpqanVrdDd4dVJWc3ZfcEtfV1NGQThXZnVFUXlPNHhYSXF2T3Rad0VONTRYZw?oc=5",
+        "source": "三立新聞",
+        "published": "2027-01-01 23:02 UTC"
       },
       {
-        "title": "台灣東部海域04:49發生規模4.9地震 花蓮、雲林最大震度2級 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qWC1oeVJYSmQ0eWVaTDE3NjRqWHJCcGFwZkhGNXpFbjFEQnJ6OGF4cWRLTGRZWkRpdExOdzN2Z1ZVTm9fV3NGazkwTDd0dlMxOWkyeWo5V1Q2bkM3aXNJR2tNZnfSAWpBVV95cUxPcnk1VG5Ebi00bnJaV2Ezdk1jcVlIczhMSXo5dldzYWJkOW1YY0V5VnRyTGI3V2VhSVpmUFVEWDl0blRVazhtbTF3TzNubnVheEEybEt0M1dJUEkxZmtRUzVZOGsyZFhPQ093?oc=5",
+        "title": "台灣房產誰最愛》1年掃走2.23萬坪土地 這個群島最大外國買家 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lYTJSOWgyUzhYQmhtZ0prRjdUWVJNMlUxSkx5bk5XeGhvZC1PZ2I4OHdNSXdqUUZHTXZiT1l5elBoX052emxyUU1GakNxTGkwQjJpcjNidk4?oc=5",
         "source": "自由時報",
-        "published": "2027-01-01 22:08 UTC"
+        "published": "2027-01-01 23:00 UTC"
       },
       {
-        "title": "股民ETF持有率升至31%　台灣居26國首位 - ETtoday財經雲",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wTjd4eEFUeWR3NGY3OTZXdHJxMEFuYVItanpYY3hHazktSzFPYzIwYUVxNC1ocmVGRUJfUTEteFJjd1NsTEVlb2lxU2hOeWZTQXfSAVBBVV95cUxQV3VDQTNHMTF3N0tRN0RRQ1J6bXhRanVRSEVXM0h6eDU2NlowY1NXQ3BYZUZ1VWFRX1VMcDlmUEgxbXVBTUNIeTFtcWU0b1BCeQ?oc=5",
-        "source": "ETtoday財經雲",
-        "published": "2027-01-01 22:05 UTC"
+        "title": "【台股震撼教育2-1】從FOMO到人踩人！ 投顧董座揭3堂投資課跨年持股健檢一次看| 財經焦點 - 太報 TaiSounds",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GWEI5UnhHbC11X3VuWTRES29LRW5uME8ydGJDR2xqQ1NZRGVFTU13X1d4TkU1M25FbEZSSnRXZUlMam9QZ2h4LWExanBXVFVLVG5NSVVtcWppY1BC?oc=5",
+        "source": "太報 TaiSounds",
+        "published": "2027-01-01 23:00 UTC"
       }
     ],
-    "taiwan_updated_at": "2027-01-01T22:30:05Z",
+    "taiwan_updated_at": "2027-01-01T23:04:55Z",
     "technology": [
       {
-        "title": "LG Onspire 將在CES 2027 亮相！聯手 NVIDIA、Qualcomm、Google，單一晶片整合車載娛樂與駕駛輔助 - 三嘻行動哇 Yipee!",
-        "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPRXZyQkpxdFdfdXhvcFhZTVdReDFsemk1VE1yVDdhTFVBMUFIQkVRQ3ZBb095eHNBdUxqMnNSdEQxaWU2OTd6TVR0QjQtSDVxR3Q4YTREV0FkVVRHdkdiMlhMNmVrUm1BMG43ekpJZUEtM0xkbUlxYWh1SnQxLXY1NDFFTUZtS3hTTWxJNmJ6N0ROYkFETXpwTy1laGhjYS1JWEdWcjV0X1BZX1hhbWYzYkxDWmhLaDFOVE5RVkZPNTRGU2dUV3dib2xmRlg4UWRCUzFYd0l0SmUzN1lEelZkQUhhUFJGVWdPS3cxaGlkcnRNVk0yZ185X0ZKUF9xMzZDQnJhdmJVek5jZEp0WHpGT3Z6WEU2eS1lb2pUS0FWM19HbG1MUHRTV052c2RjR0I3TVEtOXJRWXVFX3QyV1dVV1FPQ2tnZw?oc=5",
-        "source": "三嘻行動哇 Yipee!",
-        "published": "2027-01-01 22:22 UTC"
+        "title": "中國微短劇專項治理：從業者自述，AI短劇為何越拍越像 - 端傳媒Initium Media",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBycGQtNTdoeVFEbHpnRHdnMUtZcVFqVDRjZjNtU2c3UnBIUUhMOE9FUkR0Sm1SaEF3U1lGN2x0UU9xTGozOEh4V0dsd3dBeVJ2X3JST2tIZFN5X1Y5cG9LT2VRcmt1cExLZXJxSzlYbmR5QQ?oc=5",
+        "source": "端傳媒Initium Media",
+        "published": "2027-01-01 23:00 UTC"
       },
       {
-        "title": "GCSA 以 DeepSeek 打造資安 AI 模型 MANTA！自家評測以 1.2 分領先 GPT-6.2 Cyber - 三嘻行動哇 Yipee!",
-        "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNamtzaGJVVDZOMTdDTm84U2NmdFBwU0xoV0c4S3FlUHQ3aXgtbTJ0bGswZ3JIYWcxSmxZR2pPeEE4Umg4cmEtdVN0NXIyM3BkQ05xREQ2YnlvYWZYaVIydHptdjY0RWNGVzhWay1pa0g0SkVFVXljWGdna3hsQzdMNjI4bjlrVTZYREJZZ2JKaHBUa0pHLUtqSFF3Q1hCUnRXQVhYWTgwZ0JZZ2NKWmJUa09JVzR2dS1KZ0Z6MFc5SWVDa19JNUZtNDRfbGtLcDRpd2M2WEZWTnpRTHo5Sm9LcGRCSHJnVU5OVFZFanhTSV9NZWlCRkM3U0FNNWtkTUttOFpZaGk3UlBpY0lTMmlvRFpQZm41cjJDR2N1aFAyLUFveDlrdGdLcHZ0SHNwZDNoUGVRTGdhaWh0RnJI?oc=5",
-        "source": "三嘻行動哇 Yipee!",
-        "published": "2027-01-01 22:13 UTC"
+        "title": "2027年AI股怎麼選？晨星欽點12檔「估值偏低」名單 台積電、輝達全上榜 - 知新聞",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05RkNoVWtIclJrdkR0RElEVjNlb0pYREg2ZWdqMDAtMk5hc2F5aEVJX0w1WkJXcktjTTJuR1lOc2lkemI0OUo3WUJNSk5FTnBwQ1N4dExxbmg0R3FzaHhVbkYwZkNtcThVV21zR1dISQ?oc=5",
+        "source": "知新聞",
+        "published": "2027-01-01 23:00 UTC"
       },
       {
-        "title": "台積電用305種製程技術滿足客戶 美媒：股價跌3成後更具吸引力 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vVjVlV0dwVGhIVE01cWVPVkxpSVF6UzJlWFB4T1pHUzI1c0lIQTVxV0h6STI2a2ktNXdqTHR2RkZoUmFsOV9JYTVveDNTa255dmFMNm5UUTFSeTlMemx30gFkQVVfeXFMUDNSbGd0TXNzbGdPeEcxdVhYWGZ2Q2p6d1ZKb09aY3c4aE9CMEU2YmhTOHlUS3hKMDNkNGIwOXF4UEZ2LXlpS1ZTOE51RXZ2bTI2R0FVNldfSGhEUDhNYjV3NE5mWA?oc=5",
-        "source": "自由財經",
-        "published": "2027-01-01 22:12 UTC"
+        "title": "【即時新聞】昇陽半導體受惠矽晶圓漲價！中港新廠規劃2027年底投產 - CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVXloU3BHakRNOS1uLU1VeEl4OEJjSjVGTEtxY1pMcVpWcEhyNGtfMHJpNDFGUHg5TmcwVElaSkxuNk5FV0RPQzJhNzI5eWZZOUJqRzlyZ2Q5YU9ZVkNZTUFHZ01lc0l5Y0h0TG1nMllfbVZ6a0h2ZzJkMVdPNUVBWnFMS2FOaUF2VGdPaTYzNXE?oc=5",
+        "source": "CMoney投資網誌",
+        "published": "2027-01-01 22:44 UTC"
       },
       {
-        "title": "AI 日報｜2027-01-02 關掉分享，它還是傳出去了 - vocus",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nc3dCQVhCVjFNQURVcnNBdkY4Rzk2VFFjS3JENGp6MF9YT2UyZkFSOG1tSzE0aElFRUhKQWo1QUJscTBCZXFuUUlRN08teVh2RzlxbFVfMmFHMXV1c0HSAWNBVV95cUxNNWFxVC12UjhjeW5ocm1RbXU1aXdLU0Y5SzJPU29rUXNmXzNnai1WMWI2M1lsdS1hWm9HaXhQLXQyWGNPY1VIWjFJR19CYWdMU1ItYnhDdjhzUVVXUjZCeC1ONG8?oc=5",
-        "source": "vocus",
-        "published": "2027-01-01 22:07 UTC"
+        "title": "【即時新聞】台積電法說會推演三情境，資本支出若逾850億美元將振奮市場！ - CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNkpCaGFrODVESVZyc1RfS0xCNHA4eXdJbmVzcHNHLXZXLVE5a3h5ZFQwYi0yUk9FWVlTUXJnTUtVWXNpT0pPV3pXd1BpZUNvaDNwbWNwTXJJdDRCMFFzV3NkTkY0aGlVRjRObWF1OHNTeThzdWQyb3ZpYzVacG43RXFkb0VnYnhrTmFmdXhUQkg?oc=5",
+        "source": "CMoney投資網誌",
+        "published": "2027-01-01 22:43 UTC"
       },
       {
-        "title": "瑞昱前進CES 2027！展示 Wi-Fi 8、AI 筆電與後量子密碼技術，應用橫跨車用、機器人與AI 資料中心 - 三嘻行動哇 Yipee!",
-        "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOc0k5YkU3LVdScXdZSWU3WTF6a2NVbVlnYzVtc1FTQVhFelJfNWJLZDhiMUtiUllTOU9JM0k1bU9EUjFhV19GdlkwY25PV3J4VVRFN3o3SkRUX0t2bGpza0RhSHVHZ1NBNTBkTHNsR0JMY3RrOHJOeUUtUDFVVjJVVHdnc2ZlWE93YXJzbl91V1dtYVZ3RlFyZVpyZHFvR2VDZzlSUmJWUFAwTk1kMldvVnV1Zk1pdW5jOXMzT0wyU2QwdkVsUzc1Ukc3aDBKNHVVSElEdWRqenNvTDZBUllnZ0NFNlFlVzJWQlVUaXNUN1lwQ3o1cnNtNGduQ1NwOU9aV1NscDhabkRUbF9RcEc2Q0JqV29WaEJJcTlseXFhZlZMSDVaMTFkUlVlWTJ6TXM2NUdEUUZBNzVkQ3Q5ME9JdmtKMU5BaVM5RncwQw?oc=5",
-        "source": "三嘻行動哇 Yipee!",
-        "published": "2027-01-01 22:03 UTC"
+        "title": "AI寫出數學證明，還沒人能解釋也算研究成果嗎？ - maygoddejia.com.tw",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53V1p5TUlqSl96VjlSX1pqeW84enFVOWhJc3N4MWZjVDlxcUY5YjRSclFsalZuOGhZWndnN3hZT21VRnpfeHZOR2VPOEtlbzFrT2dvRm9nNnVhYV9HRzd2aGdHRzZwUQ?oc=5",
+        "source": "maygoddejia.com.tw",
+        "published": "2027-01-01 22:42 UTC"
       }
     ],
-    "technology_updated_at": "2027-01-01T22:30:05Z"
+    "technology_updated_at": "2027-01-01T23:04:55Z"
   },
   "ai_summaries": {
     "market": {
@@ -1398,7 +1398,7 @@
   },
   "schema_version": 2,
   "source_health": {
-    "checked_at": "2027-01-01T22:30:05Z",
+    "checked_at": "2027-01-01T23:04:55Z",
     "successful": [
       "TWSE daily prices",
       "TWSE OHLC history",
