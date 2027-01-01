@@ -107,8 +107,36 @@ jobs:
           print("final data validation passed")
           PY
 
-      - name: Save updated data
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: "Auto update dashboard data"
-          file_pattern: data.json
+      - name: Commit and push with concurrency recovery
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git add data.json
+            git commit -m "Auto update dashboard data" || true
+            if git push origin HEAD:main; then
+              echo "Data update pushed successfully on attempt $attempt."
+              exit 0
+            fi
+            echo "Remote changed during push; refreshing from latest main (attempt $attempt)."
+            git fetch origin main
+            if git rebase origin/main; then
+              continue
+            fi
+            echo "Concurrent data.json edit detected; rebuild from latest committed state."
+            git rebase --abort || true
+            git reset --hard origin/main
+            python update_data.py
+            python -m py_compile update_data.py
+            python - <<'PY'
+            import json
+            from pathlib import Path
+            data = json.loads(Path("data.json").read_text(encoding="utf-8"))
+            assert data.get("generated_at")
+            assert isinstance(data.get("source_health"), dict)
+            assert isinstance(data.get("news"), dict)
+            print("rebuilt data validation passed")
+            PY
+          done
+          echo "Could not push data after 5 attempts."
+          exit 1
