@@ -68,7 +68,7 @@ def valid_history(history):
             return False
     return True
 
-def parse_rss(url, limit=5):
+def parse_rss(url, limit=5, required_any=None):
     response = S.get(url, timeout=25)
     response.raise_for_status()
     root = ET.fromstring(response.content)
@@ -81,6 +81,8 @@ def parse_rss(url, limit=5):
         source_node = item.find("source")
         source = (source_node.text or "").strip() if source_node is not None else "Google News"
         if not title or not link or not link.startswith("https://"):
+            continue
+        if required_any and not any(term.casefold() in title.casefold() for term in required_any):
             continue
         clean = re.sub(r"\s+[-–—|]\s+[^-–—|]{2,50}$", "", title).strip()
         key = re.sub(r"[^a-z0-9\u4e00-\u9fff]", "", clean.lower())
@@ -287,13 +289,22 @@ data["gold"] = gold
 
 # News is sorted by publication time, newest first. Keep previous items on feed failure.
 feeds = {
-    "world": "https://news.google.com/rss/search?q=%E5%9C%8B%E9%9A%9B+OR+%E7%BE%8E%E5%9C%8B+OR+%E6%AD%90%E6%B4%B2+OR+%E4%B8%AD%E6%9D%B1+OR+%E6%97%A5%E6%9C%AC+OR+%E4%B8%AD%E5%9C%8B&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-    "taiwan": "https://news.google.com/rss?hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-    "technology": "https://news.google.com/rss/search?q=AI+OR+%E5%8D%8A%E5%B0%8E%E9%AB%94+OR+NVIDIA+OR+%E5%8F%B0%E7%A9%8D%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    "world": {
+        "url": "https://news.google.com/rss/search?q=%E5%9C%8B%E9%9A%9B+OR+%E7%BE%8E%E5%9C%8B+OR+%E6%AD%90%E6%B4%B2+OR+%E4%B8%AD%E6%9D%B1+OR+%E6%97%A5%E6%9C%AC+OR+%E4%B8%AD%E5%9C%8B+OR+%E7%B6%93%E6%BF%9F+OR+%E8%83%BD%E6%BA%90&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+        "terms": ["國際", "美國", "中國", "歐洲", "中東", "日本", "經濟", "央行", "能源", "原油", "油價", "貿易", "制裁", "關稅", "外交", "地緣", "戰爭", "選舉", "晶片"]
+    },
+    "taiwan": {
+        "url": "https://news.google.com/rss/search?q=%E5%8F%B0%E7%81%A3+OR+%E5%8F%B0%E8%82%A1+OR+%E5%8F%B0%E7%81%A3%E7%B6%93%E6%BF%9F+OR+%E5%8F%B0%E7%81%A3%E7%94%A2%E6%A5%AD&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+        "terms": ["台灣", "台股", "台積電", "總統", "行政院", "立法院", "央行", "經濟部", "國發會", "新台幣", "台北", "台中", "高雄", "國內"]
+    },
+    "technology": {
+        "url": "https://news.google.com/rss/search?q=AI+OR+%E5%8D%8A%E5%B0%8E%E9%AB%94+OR+NVIDIA+OR+%E5%8F%B0%E7%A9%8D%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+        "terms": ["AI", "人工智慧", "半導體", "晶片", "輝達", "NVIDIA", "台積電", "AMD", "Intel", "Google", "Microsoft", "OpenAI", "機器人", "資安", "雲端", "資料中心", "光通訊", "科技"]
+    }
 }
-for category, url in feeds.items():
+for category, feed in feeds.items():
     try:
-        items = parse_rss(url)
+        items = parse_rss(feed["url"], required_any=feed["terms"])
         if not items:
             raise ValueError("feed contained no usable items")
         data["news"][category] = items
@@ -302,7 +313,6 @@ for category, url in feeds.items():
     except Exception as exc:
         errors.append(category + " news: " + str(exc) + "；保留上一版有效資料")
 
-# Preserve AI summaries verbatim; they are maintained by a separate workflow.
 if isinstance(previous.get("ai_summaries"), dict):
     data["ai_summaries"] = previous["ai_summaries"]
 
