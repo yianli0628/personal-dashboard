@@ -18,7 +18,10 @@ def first(d, keys):
     return None
 def parse_rss(url, limit=5):
     try:
-        root=ET.fromstring(S.get(url,timeout=25).content)
+        response=S.get(url,timeout=25)
+        response.raise_for_status()
+        fetched_at=datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
+        root=ET.fromstring(response.content)
         out=[]
         for item in root.findall(".//item")[:limit]:
             title=item.findtext("title","").strip()
@@ -29,9 +32,9 @@ def parse_rss(url, limit=5):
             try: pub=parsedate_to_datetime(pub).astimezone(timezone.utc).strftime("%m-%d %H:%M UTC")
             except: pass
             if title and link: out.append({"title":title,"link":link,"source":src,"published":pub})
-        return out
+        return out, fetched_at
     except Exception as e:
-        print("RSS error:",url,e); return []
+        print("RSS error:",url,e); return [], None
 
 data={"generated_at":datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC"),
       "status":"排程自動更新；台股休市時以最近交易日資料為準。",
@@ -97,8 +100,8 @@ try:
         data["gold"]["history"]=[{"date":datetime.fromtimestamp(t,timezone.utc).strftime("%m-%d"),"price":round(float(v),2)} for t,v in zip(stamps,closes) if v is not None]
         data["gold"]["history_label"]="COMEX 黃金期貨近 3 個月（非現貨）"
 except Exception as e: print("Gold history error:",e)
-data["news"]["world"]=parse_rss("https://news.google.com/rss/search?q=%E5%9C%8B%E9%9A%9B+OR+%E7%BE%8E%E5%9C%8B+OR+%E6%AD%90%E6%B4%B2+OR+%E4%B8%AD%E6%9D%B1+OR+%E6%97%A5%E6%9C%AC+OR+%E4%B8%AD%E5%9C%8B&hl=zh-TW&gl=TW&ceid=TW:zh-Hant")
-data["news"]["taiwan"]=parse_rss("https://news.google.com/rss?hl=zh-TW&gl=TW&ceid=TW:zh-Hant")
-data["news"]["technology"]=parse_rss("https://news.google.com/rss/search?q=AI+OR+%E5%8D%8A%E5%B0%8E%E9%AB%94+OR+NVIDIA+OR+%E5%8F%B0%E7%A9%8D%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant")
+data["news"]["world"],data["news"]["world_updated_at"]=parse_rss("https://news.google.com/rss/search?q=%E5%9C%8B%E9%9A%9B+OR+%E7%BE%8E%E5%9C%8B+OR+%E6%AD%90%E6%B4%B2+OR+%E4%B8%AD%E6%9D%B1+OR+%E6%97%A5%E6%9C%AC+OR+%E4%B8%AD%E5%9C%8B&hl=zh-TW&gl=TW&ceid=TW:zh-Hant")
+data["news"]["taiwan"],data["news"]["taiwan_updated_at"]=parse_rss("https://news.google.com/rss?hl=zh-TW&gl=TW&ceid=TW:zh-Hant")
+data["news"]["technology"],data["news"]["technology_updated_at"]=parse_rss("https://news.google.com/rss/search?q=AI+OR+%E5%8D%8A%E5%B0%8E%E9%AB%94+OR+NVIDIA+OR+%E5%8F%B0%E7%A9%8D%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant")
 Path("data.json").write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding="utf-8")
 print("Wrote data.json",data["generated_at"])
