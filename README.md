@@ -1,9 +1,17 @@
-# 個人即時資訊看板（自動更新版）
+# LCY 金融資訊網
 
-將本資料夾中的檔案上傳到 GitHub repository 根目錄，保留 `.github/workflows/` 與 `scripts/` 目錄結構。
+公開展示網站： https://yianli0628.github.io/personal-dashboard/
 
-- `index.html`：手機版看板
-- `scripts/update_data.py`：抓取公開行情、匯率及 Google News RSS
-- `.github/workflows/refresh-data.yml`：每 30 分鐘執行一次，並更新 `data.json`
+本專案提供金融行情、黃金資訊、新聞整理及 AI 重點摘要的個人資訊看板。
 
-上傳後到 GitHub → Actions，確認允許工作流程執行；首次可在 Actions 選擇「Refresh dashboard data」→ Run workflow。之後排程會自動執行。GitHub Pages 維持 `main` / `/(root)`。
+## 著作權與使用聲明
+
+© 2027 LCY金融資訊網. All rights reserved.
+
+本 Repository 目前為公開狀態，公開僅代表可瀏覽專案內容，不代表授予任何人重製、散布、改作、商業使用或重新發布本專案程式碼、版面設計及原創文字的權利。除法律另有規定或取得著作權人事前書面許可外，禁止未經授權使用。
+
+本專案未採用任何開源授權條款。第三方資料、商標及新聞內容仍各自歸其權利人所有。
+
+## 隱私與安全
+
+本專案不應存放密碼、存取權杖、API 私鑰、個人聯絡資訊或其他機密資料。公開網站所載行情與新聞資料僅供資訊參考。
