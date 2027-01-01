@@ -73,7 +73,7 @@ try:
                       "updated_at":g.get("updatedAt","")}
 except Exception as e: print("Gold/FX error:",e)
 
-data["news"]["world"]=parse_rss("https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en")
+data["news"]["world"]=parse_rss("https://news.google.com/rss/search?q=%E5%9C%8B%E9%9A%9B+OR+%E7%BE%8E%E5%9C%8B+OR+%E6%AD%90%E6%B4%B2+OR+%E4%B8%AD%E6%9D%B1+OR+%E6%97%A5%E6%9C%AC+OR+%E4%B8%AD%E5%9C%8B&hl=zh-TW&gl=TW&ceid=TW:zh-Hant")
 data["news"]["taiwan"]=parse_rss("https://news.google.com/rss?hl=zh-TW&gl=TW&ceid=TW:zh-Hant")
 Path("data.json").write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding="utf-8")
 print("Wrote data.json",data["generated_at"])
