@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>個人即時資訊看板</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#121d30;--line:#26344a;--muted:#9aabc2;--text:#edf3fb;--accent:#69b7ff;--green:#56d6a0}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#0b1220,#111d31);color:var(--text);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{padding:25px 18px 16px;max-width:1100px;margin:auto}h1{font-size:clamp(25px,5vw,36px);margin:0 0 5px}header p{margin:0;color:var(--muted)}main{max-width:1100px;margin:auto;padding:0 18px 40px}
+.meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0 18px;color:var(--muted);font-size:13px}.dot{width:8px;height:8px;border-radius:50%;background:#e6b85c;display:inline-block}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:rgba(18,29,48,.94);border:1px solid var(--line);border-radius:17px;padding:17px;min-width:0}.wide{grid-column:1/-1}.card h2{font-size:17px;margin:0 0 12px;display:flex;justify-content:space-between;gap:8px}.tag{font-size:11px;color:#b9dfff;background:#1a3552;border-radius:20px;padding:3px 8px;white-space:nowrap}
+.metric{font-size:26px;font-weight:700;letter-spacing:.2px}.sub{color:var(--muted);font-size:12px}.placeholder{border:1px dashed #3b4c64;border-radius:12px;padding:14px;color:#b8c6d8;background:#0d1727}
+ul{list-style:none;margin:0;padding:0}li{padding:10px 0;border-top:1px solid var(--line)}li:first-child{border-top:0}a{color:var(--accent);text-decoration:none}.news-title{font-weight:600}.news-meta{font-size:12px;color:var(--muted);margin-top:3px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.market-box{background:#0d1727;border-radius:12px;padding:13px}
+footer{max-width:1100px;margin:auto;padding:0 18px 28px;color:var(--muted);font-size:12px}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.wide{grid-column:auto}.two{grid-template-columns:1fr}.card{padding:15px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>個人即時資訊看板</h1>
+  <p>股市・黃金・國際焦點・台灣焦點</p>
+  <div class="meta"><span class="dot"></span><span id="status">看板介面已載入｜行情資料來源尚未設定</span><span>更新時間：<span id="clock">--</span></span></div>
+</header>
+<main>
+<div class="grid">
+  <section class="card wide">
+    <h2>股市行情 <span class="tag">台股・科技・AI</span></h2>
+    <div class="two">
+      <div class="market-box"><div class="sub">台積電（2330）</div><div class="metric">等待行情來源</div><div class="sub">價格與漲跌幅將於資料源串接後顯示</div></div>
+      <div class="market-box"><div class="sub">加權指數</div><div class="metric">等待行情來源</div><div class="sub">台股大盤與重要類股</div></div>
+    </div>
+    <p class="sub">追蹤範圍：台積電、半導體供應鏈、AI、全球科技產業及台股重要類股。</p>
+  </section>
+  <section class="card">
+    <h2>黃金行情 <span class="tag">國際現貨</span></h2>
+    <div class="placeholder">國際金價（USD／盎司）<br><strong>等待行情來源</strong></div>
+    <div class="placeholder" style="margin-top:9px">新台幣換算與台灣銀樓牌價<br><strong>等待行情來源</strong></div>
+    <p class="sub">後續會標示匯率、報價單位、資料時間及買賣價差。</p>
+  </section>
+  <section class="card">
+    <h2>國際新聞 <span class="tag">焦點前五則</span></h2>
+    <ul><li class="sub">新聞來源串接後，將顯示標題、摘要、來源與發布時間。</li></ul>
+  </section>
+  <section class="card">
+    <h2>台灣新聞 <span class="tag">焦點前五則</span></h2>
+    <ul><li class="sub">新聞來源串接後，將顯示標題、摘要、來源與發布時間。</li></ul>
+  </section>
+  <section class="card wide">
+    <h2>資料更新與使用說明</h2>
+    <p class="sub">本頁目前是看板初始版本。行情及新聞尚未連接資料來源，因此不會顯示虛構報價或新聞排名。完成資料源設定後，會在各區塊標示最後更新時間；市場休市、資料延遲或來源異常時也會明確提示。</p>
+  </section>
+</div>
+</main>
+<footer>個人使用｜資料僅供資訊參考，不構成投資建議。</footer>
+<script>
+function tick(){document.getElementById('clock').textContent=new Date().toLocaleString('zh-TW',{hour12:false});}
+tick();setInterval(tick,1000);
+</script>
+</body>
+</html>
