@@ -21,8 +21,8 @@ ul{list-style:none;padding:0;margin:0}li{padding:10px 0;border-top:1px solid var
 <div class="metric"><div class="label">國際現貨金價（USD／盎司）</div><div class="value" id="goldUsd">—</div><div class="muted" id="goldTime">等待資料</div></div>
 <div style="height:10px"></div><div class="metric"><div class="label">換算新台幣（約／克）</div><div class="value" id="goldTwd">—</div><div class="muted" id="fxRate">等待匯率</div></div>
 <div class="label" id="goldHistoryLabel" style="margin-top:14px">黃金歷史走勢</div><canvas id="goldChart" height="130" style="width:100%;margin-top:5px"></canvas><p class="note">歷史走勢採 COMEX 黃金期貨作為參考，並非國際現貨報價；即時現貨與歷史期貨請勿混為同一報價。</p><p class="note">以國際現貨價及 USD/TWD 匯率換算，不等同銀樓實際買賣牌價；未含工資、店家價差及稅費。</p></section>
-<section class="card"><h2>國際新聞 <span class="tag">最新五則</span></h2><ul id="worldNews"><li class="muted">正在載入…</li></ul></section>
-<section class="card"><h2>台灣新聞 <span class="tag">最新五則</span></h2><ul id="twNews"><li class="muted">正在載入…</li></ul></section><section class="card wide"><h2>國際科技焦點 <span class="tag">AI・半導體・科技</span></h2><ul id="techNews"><li class="muted">正在載入…</li></ul></section>
+<section class="card"><h2>國際新聞 <span class="tag">最新五則</span></h2><div class="news-meta" id="worldUpdated">來源更新時間：等待資料</div><ul id="worldNews"><li class="muted">正在載入…</li></ul></section>
+<section class="card"><h2>台灣新聞 <span class="tag">最新五則</span></h2><div class="news-meta" id="twUpdated">來源更新時間：等待資料</div><ul id="twNews"><li class="muted">正在載入…</li></ul></section><section class="card wide"><h2>國際科技焦點 <span class="tag">AI・半導體・科技</span></h2><div class="news-meta" id="techUpdated">來源更新時間：等待資料</div><ul id="techNews"><li class="muted">正在載入…</li></ul></section>
 <section class="card wide"><h2>資料來源與更新狀態</h2><div class="muted" id="updated">尚未取得資料</div><p class="note">台股資料以臺灣證券交易所公開資料為主；黃金及匯率採第三方公開 API；新聞由 Google News RSS 彙整。自動更新由 GitHub Actions 排程執行，可能因服務排程或來源延遲而延後。此看板僅供資訊參考，不構成投資建議。</p></section>
 </div></main><footer class="note" style="padding-bottom:25px">個人使用｜若資料來源暫時無法連線，畫面會保留最近一次成功更新的資料。</footer>
 <script>
@@ -51,6 +51,9 @@ document.getElementById('goldTime').textContent='報價時間：'+(d.gold?.updat
 document.getElementById('fxRate').textContent=d.gold?.usd_twd?'USD/TWD '+fmt(d.gold.usd_twd,4):'匯率資料暫缺';
 newsList('worldNews',d.news?.world);newsList('twNews',d.news?.taiwan);
 newsList('techNews',d.news?.technology);
+document.getElementById('worldUpdated').textContent='來源更新時間：'+(d.news?.world_updated_at||'暫無紀錄');
+document.getElementById('twUpdated').textContent='來源更新時間：'+(d.news?.taiwan_updated_at||'暫無紀錄');
+document.getElementById('techUpdated').textContent='來源更新時間：'+(d.news?.technology_updated_at||'暫無紀錄');
 const wl=document.getElementById('watchlist');wl.innerHTML='';
 (d.market?.watchlist||[]).forEach(x=>{const tile=document.createElement('div');tile.className='stock-tile';const name=document.createElement('div');name.className='stock-name';name.textContent=x.name;const ticker=document.createElement('div');ticker.className='ticker';ticker.textContent=x.code;const price=document.createElement('div');price.className='stock-price';price.textContent=x.close==null?'—':fmt(x.close);const ch=document.createElement('div');ch.className='change '+(Number(x.change)>0?'up':Number(x.change)<0?'down':'neutral');ch.textContent=x.change==null?'漲跌資料暫缺':((Number(x.change)>0?'+':'')+fmt(x.change));tile.append(name,ticker,price,ch);wl.append(tile);});
 if(!wl.children.length)wl.innerHTML='<div class="stock-tile muted">觀察清單資料暫缺，請稍後重新整理。</div>';
