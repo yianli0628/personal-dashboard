@@ -1,4 +1,3 @@
-
 name: Refresh dashboard data
 
 on:
@@ -13,7 +12,7 @@ on:
 permissions:
   contents: write
 
-# Prevent overlapping scheduled/manual refreshes from racing on data.json.
+# Serialize refreshes so generated data cannot race between concurrent runs.
 concurrency:
   group: refresh-dashboard-data
   cancel-in-progress: false
@@ -64,6 +63,7 @@ jobs:
           assert isinstance(data.get("market"), dict)
           assert isinstance(data.get("gold"), dict)
           assert isinstance(data.get("news"), dict)
+          assert isinstance(data.get("source_health"), dict)
           for section in ("world", "taiwan", "technology"):
               assert isinstance(data["news"].get(section, []), list)
           if data.get("market", {}).get("history"):
@@ -100,6 +100,7 @@ jobs:
           assert isinstance(data.get("market"), dict)
           assert isinstance(data.get("gold"), dict)
           assert isinstance(data.get("news"), dict)
+          assert isinstance(data.get("source_health"), dict)
           for category in ("world", "taiwan", "technology"):
               items = data["news"].get(category, [])
               assert isinstance(items, list)
@@ -107,28 +108,41 @@ jobs:
           print("final data validation passed")
           PY
 
-      - name: Commit and push with concurrency recovery
+      - name: Commit and push with bounded retry and recovery
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           for attempt in 1 2 3 4 5; do
             git add data.json
-            git commit -m "Auto update dashboard data" || true
+            if git diff --cached --quiet; then
+              echo "No data changes to commit."
+              exit 0
+            fi
+
+            git commit -m "Auto update dashboard data"
+
             if git push origin HEAD:main; then
               echo "Data update pushed successfully on attempt $attempt."
               exit 0
             fi
-            echo "Remote changed during push; refreshing from latest main (attempt $attempt)."
+
+            echo "Push attempt $attempt failed; fetching latest main before retry."
             git fetch origin main
             if git rebase origin/main; then
+              sleep $((attempt * 2))
               continue
             fi
-            echo "Concurrent data.json edit detected; rebuild from latest committed state."
+
+            echo "Rebase conflict detected; rebuilding data from latest main."
             git rebase --abort || true
             git reset --hard origin/main
             python update_data.py
             python -m py_compile update_data.py
-            python -c 'import json; from pathlib import Path; data=json.loads(Path("data.json").read_text(encoding="utf-8")); assert data.get("generated_at"); assert isinstance(data.get("source_health"), dict); assert isinstance(data.get("news"), dict); print("rebuilt data validation passed")'
+            python -c 'import json; from pathlib import Path; d=json.loads(Path("data.json").read_text(encoding="utf-8")); assert d.get("generated_at"); assert isinstance(d.get("source_health"), dict); assert isinstance(d.get("news"), dict); print("rebuilt data validation passed")'
+            sleep $((attempt * 2))
           done
+
           echo "Could not push data after 5 attempts."
           exit 1
