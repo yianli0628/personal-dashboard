@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 16:29:59 UTC",
+  "generated_at": "2027-01-01 16:36:47 UTC",
   "status": "排程自動更新；台股休市時以最近交易日資料為準。",
   "market": {
     "watchlist": [
@@ -43,7 +43,7 @@
     "usd_oz": 3577.629883,
     "usd_twd": 33.169023,
     "twd_g": 3815.2161778491054,
-    "updated_at": "2027-01-01T16:29:59Z",
+    "updated_at": "2027-01-01T16:36:29Z",
     "history": [
       {
         "date": "10-01",
@@ -337,19 +337,19 @@
         "published": "01-01 10:21 UTC"
       }
     ],
-    "world_updated_at": "2027-01-01 16:30:03 UTC",
+    "world_updated_at": "2027-01-01 16:36:50 UTC",
     "taiwan": [
-      {
-        "title": "元旦冷吱吱！8縣市低溫特報 東北角低溫跌破10度 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ncVdmNFRTc2dvNnAxR0ZidVNZWjlFN0c2M3E1MHk1T0U1U25NdHVsSjZqU2xJeVQyUWdXQ0d5UmJvd3ljeTF6SlV1R3F4NkJX0gFWQVVfeXFMUEhqX0RUd0ZXNVpKcHZ6dDV2bFdjaTdYSG1JVEptQ3JfaGpGYlBhSFJqTGQybS1LYUVGbWtYeVFvV2JTT05XRGJ2V1pxV3U3ekg2M0hRS0E?oc=5",
-        "source": "UDN",
-        "published": "01-01 08:11 UTC"
-      },
       {
         "title": "市長卸任7天！黃敏惠被點名出戰嘉市立委補選　本人發聲：有需要我都在 - 三立新聞",
         "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHcFh0Y0FqOV96RXBKcFVHZl9Cc1d2VjJ6U05jUmFpdjhzU2FnVDg0S3dXc3NQUVRuOHBGU0R2cDlySGxfX1p6Z9IBTEFVX3lxTE14Q1F5ZVktYXdlN1lzZkoxRGtNcEtPaU91eVFFY2xIOG5nMjg5WkxOVGw0d1BEeDEyby1ROW5KdFVQT0N1VFRHUDdxVkc?oc=5",
         "source": "三立新聞",
         "published": "01-01 12:33 UTC"
+      },
+      {
+        "title": "元旦冷吱吱！8縣市低溫特報 東北角低溫跌破10度 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ncVdmNFRTc2dvNnAxR0ZidVNZWjlFN0c2M3E1MHk1T0U1U25NdHVsSjZqU2xJeVQyUWdXQ0d5UmJvd3ljeTF6SlV1R3F4NkJX0gFWQVVfeXFMUEhqX0RUd0ZXNVpKcHZ6dDV2bFdjaTdYSG1JVEptQ3JfaGpGYlBhSFJqTGQybS1LYUVGbWtYeVFvV2JTT05XRGJ2V1pxV3U3ekg2M0hRS0E?oc=5",
+        "source": "UDN",
+        "published": "01-01 08:11 UTC"
       },
       {
         "title": "專家認川普在台灣議題上玩火：真正動搖台海嚇阻的，不是空襲古巴，而是白宮的退讓訊號 - Yahoo新聞",
@@ -370,7 +370,7 @@
         "published": "01-01 06:06 UTC"
       }
     ],
-    "taiwan_updated_at": "2027-01-01 16:30:03 UTC",
+    "taiwan_updated_at": "2027-01-01 16:36:50 UTC",
     "technology": [
       {
         "title": "盧特尼克聽證掀波、擬推 AI 晶片停用機制！Anthropic 傳洽 170 億美元融資激勵輝達飆 11.75%｜美股觀察 - 永豐金證券",
@@ -403,6 +403,6 @@
         "published": "01-01 15:00 UTC"
       }
     ],
-    "technology_updated_at": "2027-01-01 16:30:03 UTC"
+    "technology_updated_at": "2027-01-01 16:36:50 UTC"
   }
 }
