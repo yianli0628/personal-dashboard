@@ -32,6 +32,9 @@ jobs:
       - name: Update dashboard data
         run: python update_data.py
 
+      - name: Sync latest repository changes
+        run: git pull --rebase origin main
+
       - name: Save updated data
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
