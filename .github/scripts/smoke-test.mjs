@@ -1,0 +1,64 @@
+import { chromium } from "playwright";
+
+const siteUrl = process.env.SITE_URL;
+if (!siteUrl) throw new Error("SITE_URL was not provided");
+
+const browser = await chromium.launch({ headless: true });
+const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
+const pageErrors = [];
+
+page.on("pageerror", error => pageErrors.push(error.message));
+
+try {
+  const response = await page.goto(siteUrl, { waitUntil: "domcontentloaded", timeout: 60000 });
+  if (!response?.ok()) {
+    throw new Error(`Homepage returned HTTP ${response?.status() ?? "no response"}`);
+  }
+
+  const dataUrl = new URL("data.json", siteUrl).toString();
+  const dataResponse = await page.request.get(dataUrl, { timeout: 30000 });
+  if (!dataResponse.ok()) throw new Error(`data.json returned HTTP ${dataResponse.status()}`);
+
+  const data = await dataResponse.json();
+  if (!data.generated_at || !data.market || !data.gold || !data.news) {
+    throw new Error("data.json is missing required dashboard fields");
+  }
+
+  await page.waitForFunction(() => {
+    const status = document.querySelector("#status")?.textContent ?? "";
+    return status && !status.includes("正在讀取") && !status.includes("重新讀取");
+  }, { timeout: 30000 });
+
+  for (const selector of ["#stock", "#index", "#goldUsd", "#worldNews", "#twNews", "#techNews", "#aiOverview"]) {
+    if (!(await page.locator(selector).count())) throw new Error(`Missing dashboard element: ${selector}`);
+  }
+
+  const stockValue = (await page.locator("#stock").innerText()).trim();
+  if (!stockValue || stockValue === "—") throw new Error("Taiwan stock value did not render");
+
+  const firstStock = page.locator(".stock-tile[data-code]").first();
+  if (await firstStock.count()) {
+    await firstStock.click();
+    if (!(await firstStock.evaluate(el => el.classList.contains("selected")))) {
+      throw new Error("Stock selection interaction did not update the selected state");
+    }
+  }
+
+  const refresh = page.locator("#refreshBtn");
+  await refresh.click();
+  await page.waitForFunction(() => !document.querySelector("#refreshBtn")?.disabled, { timeout: 30000 });
+
+  if (pageErrors.length) throw new Error("Browser JavaScript errors: " + pageErrors.join(" | "));
+
+  console.log(JSON.stringify({
+    result: "passed",
+    site: siteUrl,
+    data_generated_at: data.generated_at,
+    stock_value: stockValue,
+    stock_selection: "passed",
+    manual_refresh: "passed",
+    browser_page_errors: pageErrors.length
+  }, null, 2));
+} finally {
+  await browser.close();
+}
