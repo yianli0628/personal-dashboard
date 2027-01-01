@@ -35,8 +35,36 @@ jobs:
       - name: Install dependencies
         run: pip install requests
 
+      - name: Validate updater syntax
+        run: python -m py_compile update_data.py
+
       - name: Update dashboard data
         run: python update_data.py
+
+      - name: Validate generated JSON and critical fields
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          data = json.loads(Path("data.json").read_text(encoding="utf-8"))
+          assert isinstance(data, dict)
+          assert data.get("generated_at")
+          assert isinstance(data.get("market"), dict)
+          assert isinstance(data.get("gold"), dict)
+          assert isinstance(data.get("news"), dict)
+          for section in ("world", "taiwan", "technology"):
+              assert isinstance(data["news"].get(section, []), list)
+          if data.get("market", {}).get("history"):
+              for ticker, entry in data["market"]["history"].items():
+                  points = entry.get("data", [])
+                  assert len(points) >= 5, f"{ticker}: insufficient history"
+                  dates = [p["date"] for p in points]
+                  assert dates == sorted(dates) and len(dates) == len(set(dates))
+                  for p in points:
+                      o, h, l, c = (float(p[k]) for k in ("open", "high", "low", "close"))
+                      assert l <= min(o, c) <= max(o, c) <= h and l > 0
+          print("data.json validation passed")
+          PY
 
       - name: Sync latest repository changes
         run: |
