@@ -33,7 +33,10 @@ jobs:
         run: python update_data.py
 
       - name: Sync latest repository changes
-        run: git pull --rebase origin main
+        run: |
+          git stash push -m "generated dashboard data" -- data.json
+          git pull --rebase origin main
+          git stash pop
 
       - name: Save updated data
         uses: stefanzweifel/git-auto-commit-action@v5
