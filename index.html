@@ -93,6 +93,8 @@ footer{color:#99958b}
  .card h2{font-size:14px}
 }
 @media(max-width:380px){.market-hero{grid-template-columns:1fr}.market-main .value{font-size:29px}}
+
+.ai-summary{margin-top:15px;padding:14px 15px;background:#f8f7f3;border:1px solid #ebe7de;border-left:3px solid #a58b68;border-radius:6px}.ai-summary-head{display:flex;align-items:center;gap:7px;margin-bottom:9px;color:#625640;font-size:12px;font-weight:700}.ai-summary-time{margin-left:auto;color:#99958b;font-size:10px;font-weight:400}.ai-summary p{margin:7px 0 0;font-size:11px;line-height:1.8;color:#55534c}.ai-summary strong{color:#393831}.ai-summary .ai-caveat{color:#8b7961}
 </style><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-G2QJC0583F"></script>
 <script>
@@ -106,13 +108,13 @@ footer{color:#99958b}
 <header><h1>LCY金融資訊網</h1><p>股市・黃金・國際焦點・台灣焦點</p><div class="meta"><span id="status">正在讀取最新資料…</span>　｜　頁面時間：<span id="clock">--</span></div></header>
 <main><div class="grid">
 <section class="card wide"><div class="bar"><h2>股市行情 <span class="tag">台股・科技・AI</span></h2><button class="btn" id="refreshBtn" type="button" onclick="loadData(true)">↻ 重新讀取</button></div>
-<div class="market-hero"><div class="market-main"><div class="label">台積電（2330）</div><div class="value" id="stock">—</div><div class="change neutral" id="stockChange">等待資料</div><div class="market-sub"><span class="label">台股核心權值</span><span class="label">半導體龍頭</span></div></div><div class="market-main"><div class="label">台灣加權指數</div><div class="value" id="index">—</div><div class="change neutral" id="indexChange">等待資料</div><div class="market-sub"><span class="label">上市市場</span><span class="label">大盤指數</span></div></div></div><div class="market-section-title"><strong>科技與半導體觀察清單</strong><span class="label">最新可取得收盤資料</span></div><div id="watchlist" class="market-cards"><div class="stock-tile muted">等待資料</div></div><div class="market-foot"><span>半導體</span><span>AI 供應鏈</span><span>電子權值</span><span>台股核心</span></div><p class="note" id="marketNote">追蹤台積電、半導體供應鏈、AI 與台股大盤。行情以可取得的最新官方／公開報價為準。</p></section>
+<div class="market-hero"><div class="market-main"><div class="label">台積電（2330）</div><div class="value" id="stock">—</div><div class="change neutral" id="stockChange">等待資料</div><div class="market-sub"><span class="label">台股核心權值</span><span class="label">半導體龍頭</span></div></div><div class="market-main"><div class="label">台灣加權指數</div><div class="value" id="index">—</div><div class="change neutral" id="indexChange">等待資料</div><div class="market-sub"><span class="label">上市市場</span><span class="label">大盤指數</span></div></div></div><div class="market-section-title"><strong>科技與半導體觀察清單</strong><span class="label">最新可取得收盤資料</span></div><div id="watchlist" class="market-cards"><div class="stock-tile muted">等待資料</div></div><div class="market-foot"><span>半導體</span><span>AI 供應鏈</span><span>電子權值</span><span>台股核心</span></div><p class="note" id="marketNote">追蹤台積電、半導體供應鏈、AI 與台股大盤。行情以可取得的最新官方／公開報價為準。</p><div id="aiMarket"></div></section>
 <section class="card"><h2>黃金行情 <span class="tag">國際現貨</span></h2>
 <div class="metric"><div class="label">國際現貨金價（USD／盎司）</div><div class="value" id="goldUsd">—</div><div class="muted" id="goldTime">等待資料</div></div>
 <div style="height:10px"></div><div class="metric"><div class="label">換算新台幣（約／克）</div><div class="value" id="goldTwd">—</div><div class="muted" id="fxRate">等待匯率</div><div class="muted" id="fxTime">匯率更新時間：等待資料</div></div>
-<div class="label" id="goldHistoryLabel" style="margin-top:14px">黃金歷史走勢</div><canvas id="goldChart" height="130" style="width:100%;margin-top:5px"></canvas><p class="note">歷史走勢採 COMEX 黃金期貨作為參考，並非國際現貨報價；即時現貨與歷史期貨請勿混為同一報價。</p><p class="note">以國際現貨價及 USD/TWD 匯率換算，不等同銀樓實際買賣牌價；未含工資、店家價差及稅費。</p></section>
-<section class="card"><h2>國際新聞 <span class="tag">最新五則</span></h2><div class="news-meta" id="worldUpdated">來源更新時間：等待資料</div><ul id="worldNews"><li class="muted">正在載入…</li></ul></section>
-<section class="card"><h2>台灣新聞 <span class="tag">最新五則</span></h2><div class="news-meta" id="twUpdated">來源更新時間：等待資料</div><ul id="twNews"><li class="muted">正在載入…</li></ul></section><section class="card wide"><h2>國際科技焦點 <span class="tag">AI・半導體・科技</span></h2><div class="news-meta" id="techUpdated">來源更新時間：等待資料</div><ul id="techNews"><li class="muted">正在載入…</li></ul></section>
+<div class="label" id="goldHistoryLabel" style="margin-top:14px">黃金歷史走勢</div><canvas id="goldChart" height="130" style="width:100%;margin-top:5px"></canvas><p class="note">歷史走勢採 COMEX 黃金期貨作為參考，並非國際現貨報價；即時現貨與歷史期貨請勿混為同一報價。</p><p class="note">以國際現貨價及 USD/TWD 匯率換算，不等同銀樓實際買賣牌價；未含工資、店家價差及稅費。</p><div id="aiGold"></div></section>
+<section class="card"><h2>國際新聞 <span class="tag">最新五則</span></h2><div class="news-meta" id="worldUpdated">來源更新時間：等待資料</div><ul id="worldNews"><li class="muted">正在載入…</li></ul><div id="aiWorld"></div></section>
+<section class="card"><h2>台灣新聞 <span class="tag">最新五則</span></h2><div class="news-meta" id="twUpdated">來源更新時間：等待資料</div><ul id="twNews"><li class="muted">正在載入…</li></ul><div id="aiTaiwan"></div></section><section class="card wide"><h2>國際科技焦點 <span class="tag">AI・半導體・科技</span></h2><div class="news-meta" id="techUpdated">來源更新時間：等待資料</div><ul id="techNews"><li class="muted">正在載入…</li></ul><div id="aiTechnology"></div></section>
 <section class="card wide"><h2>資料來源與更新狀態</h2><div class="muted" id="updated">尚未取得資料</div><p class="note">台股個股與加權指數：臺灣證券交易所（TWSE）官方公開資料，上市市場日收盤資料，非盤中即時報價。國際現貨黃金：Gold API；匯率：ExchangeRate-API（每日更新，非即時匯率）。黃金歷史線圖：Yahoo Finance 的 COMEX 黃金期貨 GC=F，非現貨。新聞：Google News RSS 搜尋彙整，國際新聞優先排列 Reuters、BBC、AP、AFP、Al Jazeera、The Guardian、DW、NHK，若不足五則以其他收錄媒體補足；標題與分類仍須讀者點入原文核對。自動更新由 GitHub Actions 排程執行，可能延遲。此看板僅供資訊參考，不構成投資建議。匯率資料來源：<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">ExchangeRate-API</a>。</p></section>
 </div></main><footer class="note" style="padding-bottom:25px">個人使用｜若資料來源暫時無法連線，畫面會保留最近一次成功更新的資料。</footer>
 <script>
@@ -131,6 +133,8 @@ function drawGold(points){
  points.forEach((p,i)=>{const x=pad+i*(w-2*pad)/(points.length-1);const y=h-pad-(Number(p.price)-min)/(max-min||1)*(h-2*pad);if(i===0)c.moveTo(x,y);else c.lineTo(x,y);});c.stroke();
  c.fillStyle="#9aabc2";c.font="10px sans-serif";c.fillText(fmt(min,0),pad+3,h-18);c.fillText(fmt(max,0),pad+3,12);
 }
+
+function renderAiSummary(id,item){const el=document.getElementById(id);if(!el)return;if(!item){el.innerHTML='<div class="ai-summary"><div class="ai-summary-head">✦ AI 助理｜重點整理</div><p>目前尚無可用分析。</p></div>';return;}el.innerHTML='';const box=document.createElement('div');box.className='ai-summary';const head=document.createElement('div');head.className='ai-summary-head';head.textContent='✦ AI 助理｜重點整理';const time=document.createElement('span');time.className='ai-summary-time';time.textContent='分析時間：'+(item.analyzed_at||'未提供');head.append(time);const fact=document.createElement('p');fact.innerHTML='<strong>已知資料：</strong>';fact.append(document.createTextNode(item.fact||'資料不足'));const analysis=document.createElement('p');analysis.innerHTML='<strong>分析觀察：</strong>';analysis.append(document.createTextNode(item.analysis||'暫無'));const caveat=document.createElement('p');caveat.className='ai-caveat';caveat.innerHTML='<strong>資料限制：</strong>';caveat.append(document.createTextNode(item.caveat||''));box.append(head,fact,analysis,caveat);el.append(box);}
 async function loadData(manual=false){
 const btn=document.getElementById('refreshBtn');
 if(manual&&btn){btn.disabled=true;btn.textContent='讀取中…';}
@@ -145,7 +149,7 @@ document.getElementById('goldTime').textContent='報價時間：'+(d.gold?.updat
 document.getElementById('fxRate').textContent=d.gold?.usd_twd?'USD/TWD '+fmt(d.gold.usd_twd,4):'匯率資料暫缺';
 document.getElementById('fxTime').textContent='匯率更新時間：'+(d.gold?.fx_updated_at||'暫無紀錄');
 newsList('worldNews',d.news?.world);newsList('twNews',d.news?.taiwan);
-newsList('techNews',d.news?.technology);
+newsList('techNews',d.news?.technology);\nrenderAiSummary('aiMarket',d.ai_summaries?.market);renderAiSummary('aiGold',d.ai_summaries?.gold);renderAiSummary('aiWorld',d.ai_summaries?.world);renderAiSummary('aiTaiwan',d.ai_summaries?.taiwan);renderAiSummary('aiTechnology',d.ai_summaries?.technology);
 document.getElementById('worldUpdated').textContent='來源更新時間：'+(d.news?.world_updated_at||'暫無紀錄');
 document.getElementById('twUpdated').textContent='來源更新時間：'+(d.news?.taiwan_updated_at||'暫無紀錄');
 document.getElementById('techUpdated').textContent='來源更新時間：'+(d.news?.technology_updated_at||'暫無紀錄');
