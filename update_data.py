@@ -68,7 +68,7 @@ def valid_history(history):
             return False
     return True
 
-def parse_rss(url, limit=5, required_any=None):
+def parse_rss(url, limit=5, required_any=None, excluded_any=None):
     response = S.get(url, timeout=25)
     response.raise_for_status()
     root = ET.fromstring(response.content)
@@ -83,6 +83,8 @@ def parse_rss(url, limit=5, required_any=None):
         if not title or not link or not link.startswith("https://"):
             continue
         if required_any and not any(term.casefold() in title.casefold() for term in required_any):
+            continue
+        if excluded_any and any(term.casefold() in title.casefold() for term in excluded_any):
             continue
         clean = re.sub(r"\s+[-–—|]\s+[^-–—|]{2,50}$", "", title).strip()
         key = re.sub(r"[^a-z0-9\u4e00-\u9fff]", "", clean.lower())
@@ -291,7 +293,8 @@ data["gold"] = gold
 feeds = {
     "world": {
         "url": "https://news.google.com/rss/search?q=%E5%9C%8B%E9%9A%9B+OR+%E7%BE%8E%E5%9C%8B+OR+%E6%AD%90%E6%B4%B2+OR+%E4%B8%AD%E6%9D%B1+OR+%E6%97%A5%E6%9C%AC+OR+%E4%B8%AD%E5%9C%8B+OR+%E7%B6%93%E6%BF%9F+OR+%E8%83%BD%E6%BA%90&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-        "terms": ["國際", "美國", "中國", "歐洲", "中東", "日本", "經濟", "央行", "能源", "原油", "油價", "貿易", "制裁", "關稅", "外交", "地緣", "戰爭", "選舉", "晶片"]
+        "terms": ["國際", "美國", "中國", "歐洲", "中東", "日本", "經濟", "央行", "能源", "原油", "油價", "貿易", "制裁", "關稅", "外交", "地緣", "戰爭", "選舉", "晶片"],
+        "exclude": ["轟炸古巴", "空襲古巴", "攻打古巴"]
     },
     "taiwan": {
         "url": "https://news.google.com/rss/search?q=%E5%8F%B0%E7%81%A3+OR+%E5%8F%B0%E8%82%A1+OR+%E5%8F%B0%E7%81%A3%E7%B6%93%E6%BF%9F+OR+%E5%8F%B0%E7%81%A3%E7%94%A2%E6%A5%AD&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
@@ -304,7 +307,7 @@ feeds = {
 }
 for category, feed in feeds.items():
     try:
-        items = parse_rss(feed["url"], required_any=feed["terms"])
+        items = parse_rss(feed["url"], required_any=feed["terms"], excluded_any=feed.get("exclude"))
         if not items:
             raise ValueError("feed contained no usable items")
         data["news"][category] = items
