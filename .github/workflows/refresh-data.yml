@@ -13,9 +13,15 @@ on:
 permissions:
   contents: write
 
+# Prevent overlapping scheduled/manual refreshes from racing on data.json.
+concurrency:
+  group: refresh-dashboard-data
+  cancel-in-progress: false
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
       - name: Checkout repository
