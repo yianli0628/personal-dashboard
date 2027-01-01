@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 15:52:40 UTC",
+  "generated_at": "2027-01-01 16:05:39 UTC",
   "status": "排程自動更新；台股休市時以最近交易日資料為準。",
   "market": {
     "stock": {
@@ -17,59 +17,47 @@
     "usd_oz": 3577.629883,
     "usd_twd": 33.169023,
     "twd_g": 3815.2161778491054,
-    "updated_at": "2027-01-01T15:52:29Z"
+    "updated_at": "2027-01-01T16:05:29Z"
   },
   "news": {
     "world": [
       {
-        "title": "US raises tariff on Canadian autos, intensifying trade war - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
-        "source": "Reuters",
-        "published": "01-01 10:10 UTC"
+        "title": "美國為何禁止銷售中國汽車？ - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZTG9tTmQzYmVuSVVxT1BhWXFJaExQUmVoOE5NVUxiY0NmR3ZYc1djekVISF9vUkhXc2ZQYS0wei1XS2dwTURGQk9uREZEYlluM3ZpVTgzWHMweXhuQnZua2wyZElMZ1XSAWxBVV95cUxNQkwyU2FzSC0yVkZKeFhESnpPNjZ2VVZTV09reDJna0p2N1lGY3N6RXVPekZObFdmb19OOG9FLTh3WEt0R0Nick1xaWJqRExvUHdhYV9JMDd2eUhhQmc1LWZFQmZCZER4dFg3aHA?oc=5",
+        "source": "BBC",
+        "published": "01-01 06:04 UTC"
       },
       {
-        "title": "Panel advances Trump plan to build plaza at Lincoln Memorial, paint Eisenhower building - The Washington Post",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObUZHRE9MZXFSTU9KMi0zYmwtVW1rUXFwbDFxLWxheldqV210TGxzenBoNlRzVVlUNVZ2Y0JZa0lqSGZzR3dJRmxEMlE4cm9KN01jOTdxTWktVkVxcmdLZFI3Y2tPbXZwZUVvT2oxMTc0TF9ZOXZxelV4N3JqMVhMODlQWXJ0MXNObkQ0cjc4RVlJdUgtZERpQUFZUXdacWNnRGhuUERoSW1mSkswT3lybmRXRW1idw?oc=5",
-        "source": "The Washington Post",
-        "published": "01-01 12:34 UTC"
+        "title": "不妙？中國比亞迪驚爆震撼彈 27年老臣被抓了 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42NlBrOFVWU2p4VTR3cnlES1NWZEllR3B1MFR1VTBxb3JoTVdlbTBHemVfeHhoalFiUm56eFVhLVNocnB1T3otaEljMlduQlF6Wm5nU1hLeS12VVVNRmJJ0gFkQVVfeXFMTUp0NkRKcjh0RF9UeXUxTjVMTnJVSThQeFpaZ1FjamtIcTIxeWZSTDJOSWVwX0l2Q0RnZWxhTFBoWV85VWc3RDBLQ3VqMm5aV0d2LXV5SzhJSXpGTmRaVy1JSGx6Ng?oc=5",
+        "source": "自由財經",
+        "published": "01-01 10:21 UTC"
       },
       {
-        "title": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes - Axios",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBcTltdjRfdlR0M0FyMmpEXzMwNG0xVVlzOHVqcnJuQm1VWGRVeHUxQk54cEJzMURHenZEMW12cGRicExmZldwT3pVXzlSdHBIM2tjSE9EMlZCZTNVeEJNUE1OaV91MnJ5X0dtQ1NQOUl5YVJtbDZiXw?oc=5",
-        "source": "Axios",
-        "published": "01-01 07:37 UTC"
+        "title": "世衛：中國新疆MERS病例 1名同住家人採檢陽性| 國際 - 中央社 CNA",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HeVQ0SE5CQ2NRaVByZTllX1pHNE93TmNYY1huZnV5ZXNiVE9yUkRqREFkNXRPUFN0S1JoYkpPUnpyb2tSa3RXXzFJdzdReWI0UHFGc1VPdjZwYTVPV01J?oc=5",
+        "source": "中央社 CNA",
+        "published": "01-01 06:12 UTC"
       },
       {
-        "title": "El Niño-fueled superstorm tears up SoCal with mudslides, tornado - Los Angeles Times",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pRXlHM2dJNm51YVZwcFNYRVpKajRpc3lyNHlWbE9PLWMzaE84TG9ZaUtXN1NWdmhjdmRVRGc2aHY4anVhUTFSalJYd0VDMzVMUERGR2ZPbFROdHgyUDVnZ3d1UkZPdnNNZEpuM2swQmJSNE1QNV9ITVBxZXZhdw?oc=5",
-        "source": "Los Angeles Times",
-        "published": "01-01 07:10 UTC"
+        "title": "回應川普言論 賴清德：台灣就是台灣、因為中國不可能讓台積電赴美投資 - Yahoo股市",
+        "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxNUXR1LW11RFl2OHdRSVJtNTgwREpaQ29QU1JBM19mWTI2a2otcTVsaElfaGR2dXdsZkRxRXJJaG4tTC12UG93Y1lkaUxxb3ctQVBZblRxUEczcEdQRnFfUHdXa2IzbnBoRzBsRFNmaXY5VEk1Z2VmNWpSZ2JWNTJiTDk5eXBNSmFMU0QwaW9XNVpOb2cxTkZkRElTcHI1d3VWaVJ0WXo3TTRULW9sT0pKWThaOG9qeE9tdGNYcmdIYnA2UEI1R183dXNTLTJ5WVh6amEwZC02VXl0ZkcyeUVVRWJkcnMzMXhYbTY4NndkaExmV3JXc2E1RmY1MFVycXdCdENpN0NYblJmOFVPUU5vNFNQX0M4eXJCUU9TRjltVWVVa1l6YjAzMmUyZzI0amxYTzIwTlNRYzBGRHh2VE5UOUFqemxtY203ZEhQRHBkOUlrME43Qmt3dXNlNEJsMWF4ZDNPTnlobVhWRUxMd0x4TzY2S3gtUnV3LWNlX2hLb2tzdnJWaTJCdzM5TzVaMFV1QXlJR3RVMWtMX2x0RGpWR1M4aWlXVFVFTHpveVdJcDl3SlBOakFETENMZ3VwemJQbjNlQUVwVQ?oc=5",
+        "source": "Yahoo股市",
+        "published": "01-01 02:38 UTC"
       },
       {
-        "title": "Diet Pills, Pets and Jet Skis: New Laws Taking Effect on Jan. 1 - The New York Times",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOGJ3N1BGNE9XMl96RjNnQV9DZHE0NHhZNlprMG9QQ2E4QjJrRjlXckk0SXVSTGh0SnU2SmE2RjkxaU13YXFsUTFxY1UtVkl6ek9hZm5pZVZKbnRpdGpiNWV3Mm52eHh0ejg2aXFCSkhSU1BGMjk2cXdjYjVYQkVRMFFyQzI?oc=5",
-        "source": "The New York Times",
-        "published": "01-01 10:01 UTC"
+        "title": "川普稱暫無攻擊伊朗計畫！美國考慮新一輪軍事打擊、中東戰事再受關注 - 鉅亨網",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96SzNNbjdrRUlPbnVvRVZpaklUamhQem13bEEyYWtzeFJQaWswOW1ZSEZzWFh4TVBDb1Jka3pYNjBBUE4zcUwwUjdEU2R0NzA?oc=5",
+        "source": "鉅亨網",
+        "published": "01-01 13:21 UTC"
       }
     ],
     "taiwan": [
-      {
-        "title": "上千公里「冷空氣大軍」南下襲台！專家示警：明晨前最冷 - Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxORUZweXRhWEctYkVpSEFrNkI3dk9CRC1KQ3otZXI1eHRzZTVXd2NHWUJaalVIeTRYeFRvQThXX0V2aDhZZ190SE5ueHl1UXNnaVZ4ZzdjZHdjWnI0TE9td1A1Q0lyUGNVdUVTdHctM3BIbm9sa0phVmhnLXdEbDBBMUdwbTFwRlVsR0xmc2RLM3M3RXJLMmtpbHFLckkzOEVWbkprcnNtVlZ2Rlh2UHVEYVhmYjNjRWN1RGIxdXpIZzRfbHFEZjQ1bW5ydXphVlM4a0x5M1lOcTY0OGFwd0JHWFNsZkg0UHVZZ3lUbzB6TGZpcEEydEk0eHpzUTJBTW1uS3YtZm9DME1FdjVoWG9GUjNOZ2JWeFZfSVlMbWJLWXZhNERlbmxJeVRTRnVOYTNyaHdibFJBQS1KS2t4NWNIQlR0NU1aWlIwTURSODBPSUJ4RDE1ZlRSbDBFbEhhNmFk?oc=5",
-        "source": "Yahoo新聞",
-        "published": "01-01 12:15 UTC"
-      },
       {
         "title": "林宜瑾閃辭 藍傳勸進「前警局長」補選南市 本尊3字回應 - 中時新聞網",
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1odE16M04wU2JiUHpGN09FbHQ1Qmw1cklTbG5RNjN0cFlJUk0yN01ub1BzN2YxNnE3RGt0U0dxWS1rcm11T3o0d0ZIcGpzcVIxSk1iSUdiSWktUXQwOF9MeWpIR2ZjMEFDbHNLTDFR?oc=5",
         "source": "中時新聞網",
         "published": "01-01 09:23 UTC"
-      },
-      {
-        "title": "影／離家僅15米…他手拿餐盒疑被船繩絆倒落海亡 6小時後才被發現 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1adGdDX2VzRWcxbGhfOTNoYWNfWXdNc1RIOVZvd2NxaUk2cWJ3OExKcjR6RFp2QkVoLVBUZTlFN3FtUDFadTgwbEd3bDA4NlBw0gFWQVVfeXFMUF8zTEoyQ0RNQV9YVnc4TEgzREdlbmFXam00ZDdWNEdwZTFoT3ZUUFBlUGV0VGpEeXVTT1VfcWF6ZFdjYm92X19GTW5pVXhGbzh4OFFRdlE?oc=5",
-        "source": "UDN",
-        "published": "01-01 11:49 UTC"
       },
       {
         "title": "專家認川普在台灣議題上玩火：真正動搖台海嚇阻的，不是空襲古巴，而是白宮的退讓訊號 - Yahoo新聞",
@@ -78,10 +66,22 @@
         "published": "01-01 12:59 UTC"
       },
       {
-        "title": "嘉市議會國民黨團發聲籲請黨中央徵召 黃敏惠：嘉義若需要我不會缺席 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uRmxNNTdTTlJRNVVlZ29SX0RXTzBxRFR0a2Z3OEdkcE1pMG1RdFFzbEpxUzllcEh6eVBqUTV5QWxBc3B4X0JWTm5xTHE1U0ZObHRld193RXp1dVlDZi1rbWV6SDVPaWhhalHSAW9BVV95cUxQOGMyVnIwcHJnNUs1T3NhTnR6NHJmZWhYbnJDb0hmVzNCUlRFbEU2RmZKMkN3SHY0TUdGaXl0Y1Q2VDJfR1RXd3V6M21lMUtUYUN0c1YyWC1FbTJTQXc4SVZ5VWJ2T0ZRLWFHX1VKTEU?oc=5",
-        "source": "自由時報",
-        "published": "01-01 07:55 UTC"
+        "title": "市長卸任7天！黃敏惠被點名出戰嘉市立委補選　本人發聲：有需要我都在 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHcFh0Y0FqOV96RXBKcFVHZl9Cc1d2VjJ6U05jUmFpdjhzU2FnVDg0S3dXc3NQUVRuOHBGU0R2cDlySGxfX1p6Z9IBTEFVX3lxTE14Q1F5ZVktYXdlN1lzZkoxRGtNcEtPaU91eVFFY2xIOG5nMjg5WkxOVGw0d1BEeDEyby1ROW5KdFVQT0N1VFRHUDdxVkc?oc=5",
+        "source": "三立新聞",
+        "published": "01-01 12:33 UTC"
+      },
+      {
+        "title": "A-Lin也救不了！台北跨年晚會3大災難 YENA被晾在台上粉絲氣炸 | 音樂 | 娛樂 - NOWnews今日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpdjFrcE9uY3BOdGZIUFliNTFUTmpXblVraTRfV2RJQjdCbDlacmJwdVlEeDZjN21QdkFXRDNEVE9xbllzWngzUEljYUs?oc=5",
+        "source": "NOWnews今日新聞",
+        "published": "01-01 06:06 UTC"
+      },
+      {
+        "title": "影／離家僅15米…他手拿餐盒疑被船繩絆倒落海亡 6小時後才被發現 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1adGdDX2VzRWcxbGhfOTNoYWNfWXdNc1RIOVZvd2NxaUk2cWJ3OExKcjR6RFp2QkVoLVBUZTlFN3FtUDFadTgwbEd3bDA4NlBw0gFWQVVfeXFMUF8zTEoyQ0RNQV9YVnc4TEgzREdlbmFXam00ZDdWNEdwZTFoT3ZUUFBlUGV0VGpEeXVTT1VfcWF6ZFdjYm92X19GTW5pVXhGbzh4OFFRdlE?oc=5",
+        "source": "UDN",
+        "published": "01-01 11:49 UTC"
       }
     ]
   }
