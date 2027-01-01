@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 16:09:51 UTC",
+  "generated_at": "2027-01-01 16:29:59 UTC",
   "status": "排程自動更新；台股休市時以最近交易日資料為準。",
   "market": {
     "watchlist": [
@@ -43,7 +43,7 @@
     "usd_oz": 3577.629883,
     "usd_twd": 33.169023,
     "twd_g": 3815.2161778491054,
-    "updated_at": "2027-01-01T16:09:29Z",
+    "updated_at": "2027-01-01T16:29:59Z",
     "history": [
       {
         "date": "10-01",
@@ -313,42 +313,37 @@
         "published": "01-01 06:04 UTC"
       },
       {
+        "title": "特朗普簽署法律禁止中國電動車進口美國15年 - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03aG9hd2M2U2FSVTlGU0piTFVTSDZvMEppbVhUdVUtT3J2WDZlLXA4SGVXNzlmV1pRVVhfN1o3a2pkOVllUG9tRDBjZl8tRHk1Qm5sekV6NzctTENTbGdwRGFoVlVNbjDSAWxBVV95cUxOeHowcnNMekJSLU5faWZiVGhjUE05Y0pPQjdydUc0cEQ4dHlIaDFoOHVPdkxRRGYtVzhNZlBTNG8xMlBvbkR4Q1k1djV5ajZmWVg1SFIzVHlzT2o3ZmJ5R0NoVUpyS3ptUjFCcmY?oc=5",
+        "source": "BBC",
+        "published": "12-31 08:39 UTC"
+      },
+      {
+        "title": "美國轟炸古巴如何影響中國在拉美戰略部署？ - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qbFJwajYwVkhmY0tYTnRWM2tvcUREVEtJRko2cTdCSnFXanFxUWQ0M1FWN3hTaURXc1BiZldGTUIta2xQcDJGel9GZk9seGgtR3ZGYnh3clNGaU5IdElJcTdUN0VSd1HSAWxBVV95cUxPdnVkUHZGYWM1MkVQSS1vNnlsNHhhUzBVM1FVbG9pLVZvTzhZbmJPbVJrV0N1aFhrRmpqdk82aXl2SUtjWmFCQWFvS3RfUF9UTXJSc0UzdV8zRThNQVlYM3RJcVd2S2MxRmU1UjE?oc=5",
+        "source": "BBC",
+        "published": "12-30 00:34 UTC"
+      },
+      {
+        "title": "北京誓言反制美國汽車禁令，川普却說中美關係「非常好」 - DW.com",
+        "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNSTM5WTItYzZVcjZJUHo0c3lZVUhkZ2R1Z1VramY4QktxaVVpaFFyeDlJcnhZbHY0SUR6bm14TnpWMDB3b3c4RU5mXzQ3T2NRcTlJcU5jYzJocTFGLWVBaEY1aWZzQWU3YmpvR25aWXo5dUFLYjNFaWNIVFlicXdiT1FfTWFHcE1SNGRLbnY3MnM0NFh5UDhrSTFBQmhVSHlQc1BaUHhnYmxYTF9ESVBkZUh1WWluUm5ocWhNOGJ1ZFA3VHl4UHVYdWhqVURjclVUcGpZOHVobG45VU1fTnNFbjl2TzBqeFVZSURBdUE4MURhN0ttWlVrMGR0UXV4cHJmTFU4dGtTcnVYTE1rR0dWeUowWGZuaGJ6U09NdkFJMGxOYWFnclpZZdIBqAJBVV95cUxOSkpkdGxmSkNRSXN6ZnVKYUtKeUZoMW9SQU1YYmpZejFpeGRWallpZ0NPZmlrTzhjYVBjaFF4OWpaNW55UXF5dnlDRzY5Zk1zaVJ5N1ZaSDZaRDE0WktUS3F4YzA5UlRXSGc1M0tiZVk4eG01OGFyM3NRREpiNjExdmZFU1hSdEwtRXZMRkJGTWtOaHE1S2t5bHZrRGNSMnhEUTkxeFpmblJiQU45M0ZDQzlxX2pqUk5kaV9WbVdkUFFORW9XTjJ0cUJjZjNqSFlLeGhBYVdBSE43OGtBWVlhc2RqQ2gwVmppT05Bc2F4VzdOYU1JS2FsQWFqdjJQOEFRcnBOTGtfeTlTTi1YLXdhd0NtemIzdkJBdDV5RzNnX3pqTVZ3ZzMxSA?oc=5",
+        "source": "DW.com",
+        "published": "01-01 15:02 UTC"
+      },
+      {
         "title": "不妙？中國比亞迪驚爆震撼彈 27年老臣被抓了 - 自由財經",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42NlBrOFVWU2p4VTR3cnlES1NWZEllR3B1MFR1VTBxb3JoTVdlbTBHemVfeHhoalFiUm56eFVhLVNocnB1T3otaEljMlduQlF6Wm5nU1hLeS12VVVNRmJJ0gFkQVVfeXFMTUp0NkRKcjh0RF9UeXUxTjVMTnJVSThQeFpaZ1FjamtIcTIxeWZSTDJOSWVwX0l2Q0RnZWxhTFBoWV85VWc3RDBLQ3VqMm5aV0d2LXV5SzhJSXpGTmRaVy1JSGx6Ng?oc=5",
         "source": "自由財經",
         "published": "01-01 10:21 UTC"
-      },
-      {
-        "title": "世衛：中國新疆MERS病例 1名同住家人採檢陽性| 國際 - 中央社 CNA",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HeVQ0SE5CQ2NRaVByZTllX1pHNE93TmNYY1huZnV5ZXNiVE9yUkRqREFkNXRPUFN0S1JoYkpPUnpyb2tSa3RXXzFJdzdReWI0UHFGc1VPdjZwYTVPV01J?oc=5",
-        "source": "中央社 CNA",
-        "published": "01-01 06:12 UTC"
-      },
-      {
-        "title": "回應川普言論 賴清德：台灣就是台灣、因為中國不可能讓台積電赴美投資 - Yahoo股市",
-        "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxNUXR1LW11RFl2OHdRSVJtNTgwREpaQ29QU1JBM19mWTI2a2otcTVsaElfaGR2dXdsZkRxRXJJaG4tTC12UG93Y1lkaUxxb3ctQVBZblRxUEczcEdQRnFfUHdXa2IzbnBoRzBsRFNmaXY5VEk1Z2VmNWpSZ2JWNTJiTDk5eXBNSmFMU0QwaW9XNVpOb2cxTkZkRElTcHI1d3VWaVJ0WXo3TTRULW9sT0pKWThaOG9qeE9tdGNYcmdIYnA2UEI1R183dXNTLTJ5WVh6amEwZC02VXl0ZkcyeUVVRWJkcnMzMXhYbTY4NndkaExmV3JXc2E1RmY1MFVycXdCdENpN0NYblJmOFVPUU5vNFNQX0M4eXJCUU9TRjltVWVVa1l6YjAzMmUyZzI0amxYTzIwTlNRYzBGRHh2VE5UOUFqemxtY203ZEhQRHBkOUlrME43Qmt3dXNlNEJsMWF4ZDNPTnlobVhWRUxMd0x4TzY2S3gtUnV3LWNlX2hLb2tzdnJWaTJCdzM5TzVaMFV1QXlJR3RVMWtMX2x0RGpWR1M4aWlXVFVFTHpveVdJcDl3SlBOakFETENMZ3VwemJQbjNlQUVwVQ?oc=5",
-        "source": "Yahoo股市",
-        "published": "01-01 02:38 UTC"
-      },
-      {
-        "title": "川普稱暫無攻擊伊朗計畫！美國考慮新一輪軍事打擊、中東戰事再受關注 - 鉅亨網",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96SzNNbjdrRUlPbnVvRVZpaklUamhQem13bEEyYWtzeFJQaWswOW1ZSEZzWFh4TVBDb1Jka3pYNjBBUE4zcUwwUjdEU2R0NzA?oc=5",
-        "source": "鉅亨網",
-        "published": "01-01 13:21 UTC"
       }
     ],
+    "world_updated_at": "2027-01-01 16:30:03 UTC",
     "taiwan": [
       {
-        "title": "林宜瑾閃辭 藍傳勸進「前警局長」補選南市 本尊3字回應 - 中時新聞網",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1odE16M04wU2JiUHpGN09FbHQ1Qmw1cklTbG5RNjN0cFlJUk0yN01ub1BzN2YxNnE3RGt0U0dxWS1rcm11T3o0d0ZIcGpzcVIxSk1iSUdiSWktUXQwOF9MeWpIR2ZjMEFDbHNLTDFR?oc=5",
-        "source": "中時新聞網",
-        "published": "01-01 09:23 UTC"
-      },
-      {
-        "title": "專家認川普在台灣議題上玩火：真正動搖台海嚇阻的，不是空襲古巴，而是白宮的退讓訊號 - Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMikwRBVV95cUxON3E0aDE3ekgwb1Q2N2J1aE5TRTVEelFKM1NVaVY1dEEwNlBfNjRPZHRXN0dIRHIzSVd4cmR1QXMwb25OQWRfa3B1RTVMSXZqRkdSSzhqcVFKdWxEZWRKbkp1Ykdab0JIa1lYcThvWUZ5ckJqUFJ5cTlOTnZxd2JZVVY3TEVFcHlzc29OWEwtdUdSSDNpNFVqQk90Tm1sd0w5VnFUejg4bkpVQmdRLW1DaWszOFFxcnZINjVIMnhlRUwxQzRRZVBFR0tpWFNKNEVFRFpZR3pVV1A2R0xRU0FHMlRHMDlZTWdqeEFOeDJCVUxOWFBUT2xYRXBxVEd2Q3VxY0Q2NG1rVVFfMHlDNjdzM1dRd1FXV0V0SDROZXhfYTNqZTdRNVNuNnJtMW1HWHpQbEU1T3RTOE9GRWVpell0cmVVVm9jLXRISkVWYXpld1pGNkVKYzE3Tzd0c0x2dTVPanlVSmJLajBUWWMxMVV1Tmh3MlBWV1Q4QUhRTVI1WlVIb3lBWWZTSHpQOFM3MjUwNUhUSFB6UUo3M0tPaFFKQm5qY0stMGw3dnlOWW1yeGRZTnBDdzlmZEkzRER4M2hHSkJOQTR6ZXoyQzAzLVFSYi1UdHo2bGRJSEtkM19ZaldXVVBQSEdjWDRKM0NrYXlMOG1rcWZlSm8zajRXTnFBeGczSjlPLVlmOXZZSDVfNUtsUFU?oc=5",
-        "source": "Yahoo新聞",
-        "published": "01-01 12:59 UTC"
+        "title": "元旦冷吱吱！8縣市低溫特報 東北角低溫跌破10度 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ncVdmNFRTc2dvNnAxR0ZidVNZWjlFN0c2M3E1MHk1T0U1U25NdHVsSjZqU2xJeVQyUWdXQ0d5UmJvd3ljeTF6SlV1R3F4NkJX0gFWQVVfeXFMUEhqX0RUd0ZXNVpKcHZ6dDV2bFdjaTdYSG1JVEptQ3JfaGpGYlBhSFJqTGQybS1LYUVGbWtYeVFvV2JTT05XRGJ2V1pxV3U3ekg2M0hRS0E?oc=5",
+        "source": "UDN",
+        "published": "01-01 08:11 UTC"
       },
       {
         "title": "市長卸任7天！黃敏惠被點名出戰嘉市立委補選　本人發聲：有需要我都在 - 三立新聞",
@@ -357,24 +352,37 @@
         "published": "01-01 12:33 UTC"
       },
       {
+        "title": "專家認川普在台灣議題上玩火：真正動搖台海嚇阻的，不是空襲古巴，而是白宮的退讓訊號 - Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMikwRBVV95cUxON3E0aDE3ekgwb1Q2N2J1aE5TRTVEelFKM1NVaVY1dEEwNlBfNjRPZHRXN0dIRHIzSVd4cmR1QXMwb25OQWRfa3B1RTVMSXZqRkdSSzhqcVFKdWxEZWRKbkp1Ykdab0JIa1lYcThvWUZ5ckJqUFJ5cTlOTnZxd2JZVVY3TEVFcHlzc29OWEwtdUdSSDNpNFVqQk90Tm1sd0w5VnFUejg4bkpVQmdRLW1DaWszOFFxcnZINjVIMnhlRUwxQzRRZVBFR0tpWFNKNEVFRFpZR3pVV1A2R0xRU0FHMlRHMDlZTWdqeEFOeDJCVUxOWFBUT2xYRXBxVEd2Q3VxY0Q2NG1rVVFfMHlDNjdzM1dRd1FXV0V0SDROZXhfYTNqZTdRNVNuNnJtMW1HWHpQbEU1T3RTOE9GRWVpell0cmVVVm9jLXRISkVWYXpld1pGNkVKYzE3Tzd0c0x2dTVPanlVSmJLajBUWWMxMVV1Tmh3MlBWV1Q4QUhRTVI1WlVIb3lBWWZTSHpQOFM3MjUwNUhUSFB6UUo3M0tPaFFKQm5qY0stMGw3dnlOWW1yeGRZTnBDdzlmZEkzRER4M2hHSkJOQTR6ZXoyQzAzLVFSYi1UdHo2bGRJSEtkM19ZaldXVVBQSEdjWDRKM0NrYXlMOG1rcWZlSm8zajRXTnFBeGczSjlPLVlmOXZZSDVfNUtsUFU?oc=5",
+        "source": "Yahoo新聞",
+        "published": "01-01 12:59 UTC"
+      },
+      {
+        "title": "川普跨年盛會！金寶董座許介立現身海湖莊園 貝森特、馬斯克也在場 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IeHprODRmSlJiaHhvWksyTENtOE5SNVphWVBQTjdHVnU3YklJSF9objJIWEZzWHBWRUZ5eVhLeS1WcElvcmpoUzF5VnNPZ1lrV0t1ZTNGWVVyQ2FRc05B0gFkQVVfeXFMTVNka0Q3dm50VHR0OXByaWVyYi0tUm9nMU1qZjM2VFVDUmEyRXRLT3dWT1JHeHBMX3NKZ0VDZEhVTDNXS2lQY2lrQTRsb2NmN0RnbW5oRG1sNlpxVDJWaFFzNm12cQ?oc=5",
+        "source": "自由財經",
+        "published": "01-01 14:49 UTC"
+      },
+      {
         "title": "A-Lin也救不了！台北跨年晚會3大災難 YENA被晾在台上粉絲氣炸 | 音樂 | 娛樂 - NOWnews今日新聞",
         "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpdjFrcE9uY3BOdGZIUFliNTFUTmpXblVraTRfV2RJQjdCbDlacmJwdVlEeDZjN21QdkFXRDNEVE9xbllzWngzUEljYUs?oc=5",
         "source": "NOWnews今日新聞",
         "published": "01-01 06:06 UTC"
-      },
-      {
-        "title": "影／離家僅15米…他手拿餐盒疑被船繩絆倒落海亡 6小時後才被發現 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1adGdDX2VzRWcxbGhfOTNoYWNfWXdNc1RIOVZvd2NxaUk2cWJ3OExKcjR6RFp2QkVoLVBUZTlFN3FtUDFadTgwbEd3bDA4NlBw0gFWQVVfeXFMUF8zTEoyQ0RNQV9YVnc4TEgzREdlbmFXam00ZDdWNEdwZTFoT3ZUUFBlUGV0VGpEeXVTT1VfcWF6ZFdjYm92X19GTW5pVXhGbzh4OFFRdlE?oc=5",
-        "source": "UDN",
-        "published": "01-01 11:49 UTC"
       }
     ],
+    "taiwan_updated_at": "2027-01-01 16:30:03 UTC",
     "technology": [
       {
         "title": "盧特尼克聽證掀波、擬推 AI 晶片停用機制！Anthropic 傳洽 170 億美元融資激勵輝達飆 11.75%｜美股觀察 - 永豐金證券",
         "link": "https://news.google.com/rss/articles/CBMiowRBVV95cUxOQU1admxXTndQeS02VFhsNTZvTjJxbXc1aDhUMlI5VWFQeVRiZlktZkJhdXFrNjFSOERaMk9ZZXlCR0xyUU5WeDF1YUVsdTBHenV0NDJGR3BhU0RVdHFVb29xWGpIdUtEM0YtWTZaLXBHSUZRUGVsLThYRnh0bmZ4STl2dm51a05CNXdFVnQ3b3VMbFlRcDRabUI4eVJ4ckZDRUZQQ1ZKRUtmRWNsRk9TclQyWkpXOHRMT05FZFlWaEZWZlFCT0t0N29LeTVwZnJpcVJNUW80eFlRaVVpZGlTYnBJM3U3U1dzV19EUHdOdkVXOTRhcXpjZXM0YWxvRkhuRWNjX20wTkpJejFWUWRPTkZ4X2IzajBwVUxJZFRuYVg1RXl0WHRqMlloMGRyaXhXaEFDc2pQMjlscHkzaWRJRDNadDlwWXhMNGFfcXlsUXlZV3hZS1B5UU9OYTk1U2VHZGdJcVUwcVFZcUVKUnEwUmF0NEtpOTUxZkZCOHRNS0d3NUF1aHhZSjVfb3RUek1hUm94T090blZISWtrcnlUYUNkRHZJc1VyUWlzTVZVVlRGb1ZjQjY3eGJ4VnVDZ25fV052WmtDaUV0WlVUdE5sNXZGcks1M2lMaklMZzllQjZjQUZXSVJzeGpjY2NtNTRBZ1dEYXRUOFdJUENHRXdUMWNZLVJXNm5NZ1hCb3Z3OVotSHFzY285RVRwU1pvYXBHY3BN?oc=5",
         "source": "永豐金證券",
         "published": "01-01 11:59 UTC"
+      },
+      {
+        "title": "當AI開始替你辦事 從Meta Muse看個人AI代理 - newsworld.com.tw",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wclBBU3ZCR1ZlUm5LTlVyMFVIdThGQm9CQ1Bpd05BNFNWNVNFMlNIVm5VcG1qVGpMOUlnQmU1QzR6dzZXaEdwc180MEd4WTlnOXdHMmtZMFJKUQ?oc=5",
+        "source": "newsworld.com.tw",
+        "published": "01-01 16:00 UTC"
       },
       {
         "title": "以色列砸逾億設光子晶片中心 仍難解AI產業對台積電依賴 - Yahoo股市",
@@ -393,13 +401,8 @@
         "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVUlqYXNzUTd6ZFBOb3JtRXlBMTlST2s3T3lEdjBKZTQ1Nm5ZWkQ0LTJuajQtamdESVNqdWE2UXQycXQ0WnJGYVhuM0xhaTE5WDB1S1h6YlYzTmt2X194MGxYVE5mREd6eFY5R2NOaWJyNGpHZThYYmtlS3JWYU5NdUdvWEo0bTJuMmZzVlBB?oc=5",
         "source": "CMoney投資網誌",
         "published": "01-01 15:00 UTC"
-      },
-      {
-        "title": "美國FAA以AI輔助逾千架次航班改道，旅客平均節省12分鐘 - iThome",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrQndBRGxoX0hsd2hsOW4wc1R2cExqWmxzR0pRc3JCRks1bXNCb196b05hN0RsTURjWllWNDBVVXNLSnNBWWZRV0FvVkpjUQ?oc=5",
-        "source": "iThome",
-        "published": "01-01 06:52 UTC"
       }
-    ]
+    ],
+    "technology_updated_at": "2027-01-01 16:30:03 UTC"
   }
 }
