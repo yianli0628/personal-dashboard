@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:02:59Z",
+  "generated_at": "2027-01-01T18:06:35Z",
   "status": "資料更新完成；成功 9 項，異常 0 項",
   "market": {
     "watchlist": [
@@ -835,15 +835,15 @@
       "close": 38835.27,
       "change": -240.64
     },
-    "updated_at": "2027-01-01T18:02:59Z",
-    "history_updated_at": "2027-01-01T18:02:59Z",
-    "index_updated_at": "2027-01-01T18:02:59Z"
+    "updated_at": "2027-01-01T18:06:35Z",
+    "history_updated_at": "2027-01-01T18:06:35Z",
+    "index_updated_at": "2027-01-01T18:06:35Z"
   },
   "gold": {
     "usd_oz": 3577.629883,
     "usd_twd": 33.169023,
     "twd_g": 3815.2161778491054,
-    "updated_at": "2027-01-01T18:03:00Z",
+    "updated_at": "2027-01-01T18:06:30Z",
     "fx_updated_at": "Fri, 01 Jan 2027 00:02:31 +0000",
     "fx_next_update_at": "Sat, 02 Jan 2027 00:29:01 +0000",
     "fx_provider": "https://www.exchangerate-api.com",
@@ -1106,20 +1106,26 @@
       }
     ],
     "history_label": "COMEX 黃金期貨近 3 個月（非現貨）",
-    "history_updated_at": "2027-01-01T18:02:59Z"
+    "history_updated_at": "2027-01-01T18:06:35Z"
   },
   "news": {
     "world": [
       {
-        "title": "日本失落35年關鍵在哪？學者新書直指通膨論與過度省錢成惡性循環 - 商傳媒 - SUN MEDIA",
-        "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQejZpWlBWOElzMDFkcDZmRk05UWxJVGhzbENqX29Cd1ktSng5X0hMNWJkVk9weXhmVEtxM2sxT0RsSlFPZDFINmVTelBuTUpwQmtwN2tOTDR6b3MycjM5WDJST3UyTUhZUU8zY2dlUnhsMTc5RjVSdzRGLW1fUUd4SVpHelhCYVMyMzdjUTVaYUtiMno0S0lubmhYTlRhWnRrUDRmQ2JpQU1qMk1Gc1EyS3paa21qR0ZLb085XzkzT1UtVVlibXNJb3hGSFFjTHJZSlhjTXNjdFpXWHV4M3J4dmVrc1gtMC15aE9ueF92VkdKQS1jM2dvQlAzQnFSSlBzS0FLSUVrQUtZc1FOcEpXbmluc1hucld1SVl3MENwaFJmZ004Q29NM0c1Wm5ieTJUY05OY2J0amtSWmVQUFFld000ZmNycDEwMDJ6Wm1rb3Q1UERmejBhY0VXeDVjQjYteDRqOUl1UVRhaFJCQnNUNkJGYl8wOEhidTVoRG1DYlBwLTVIVDBQZDBRUVVnNXI0ZjQyVTNlYkJnOEJGQVlkSUhqcDk0M3dqdDFhT29OX3dMV1NnQ3c?oc=5",
-        "source": "商傳媒 - SUN MEDIA",
+        "title": "日本失落35年關鍵在哪？學者新書直指通膨論與過度省錢成惡性循環 - Yahoo股市",
+        "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxPZEIxXzVvQjU0UU56WmM2ZHdIR2YwYmZHOTc0Y1lubzFFVVpxUnV0aW5jT1VTOG5UQmQtZjV3c2xYbFV1aXlTNG9jU29tTTJ4V2Y3RFJTWENVczNscjR1cmc0R1NDbkR1NUZZRE5HUG5Qcl9uYlVCR1lCTlV1SWFvZkVPX1ZYbHZaamVOcUl1azU4aE85YjB3NWhRdUtFNWhsQ0RaUGVkb1VHYm9jXzhiejZXLWJTNGc1Nm9HM21xb2RuLXo5Z2VFbW5fdjRlVTRIbk1iS2NoWXhzWDh3bUF4QUw2N1RWRk9FQmFSS0FiTldRYXlGand1M1ZKb0ZUanlIbVV0YlVzeFVZMHN4OFBFTHdVLU84UVBFbHkyYTExelBUVm5iNmJ6TFhYNVl1VkR5eURULUhMbTkwekpNQmFXZkt2elBpRVNaTzRNTlRsQ2pRbXBmODk5U3BRNDdvc1JDT2JDQWFPdWZlc1I5QngtRmtyaV9ONTIySVFlYWtQc0JqRXBDazZCTnVCLW1xR3UwRjEtZnhVUDZ2NnBBaWVIMzNzNmJENGVycUNlekQ4WQ?oc=5",
+        "source": "Yahoo股市",
         "published": "2027-01-01 18:01 UTC"
       },
       {
-        "title": "古巴首度帶國際媒體查看空襲現場稱無人機僅供防禦| 美國攻打古巴| 全球 - udn",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15ZVd1TUVtR1pJX2Q2OF9HLWFxQ0JBZVBaVGh0X05ESWxodkc4ek12RkVGaERybzhHeGpDc29uYnJSV3FKTzkzZVp4R0FJMzI3WS1n?oc=5",
-        "source": "udn",
+        "title": "晶片業榮景 加劇南韓貧富差距 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONnk5ZGpVbmdKdGZaLXNyckU1dFdsblVmb3M3bkpvdk0yUzk3QmJxcFhBMlIwa0gxOG9XMnR2MWkyX2JYWUpqQlpWMEhEVm9VYXRDOWljeF9HdXVydkk0SVdwNG5JdGF1SjFGMmRGR2c5bUdwWW9lRkJLTDdiZzJkNtIBX0FVX3lxTFBnOGZnb05FU2huNWprT0o0ZG1pN3ZocUhycFljVkIyWlNFd0x4eXpFd2NHRUE4VWdIbDJaOEtnRmRJLXVHcDhRaVAtX2VLaU5ReTZ5U0FETXEwRVdBZGhZ?oc=5",
+        "source": "經濟日報",
+        "published": "2027-01-01 18:01 UTC"
+      },
+      {
+        "title": "歐洲政壇右傾牽動經貿 馬來西亞拚2027年簽署歐盟自貿協定 - 商傳媒 - SUN MEDIA",
+        "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNZ3pUR3hqQ0JNSkNrRnZlUk5ZMEVZY3lTZ0xKMmVfeFhUNV9KQUJFWlFfX3pScXhBUi01SUJPM2Q4d3dqTEM0N3VWc1NCVXQ2QmhMUXZ6TU9aMS1GSHY0czN4TUNkSW1OVU5SNlBqUlZEZzRCQU5idHFOZ2x3Q0N6WEhJSHlrNVJDX0VTNlZ6dEI4NHptVkpsaGNkcDVYN3h0a3VhdTVCVDFBQUM4T0QzWHRDOXp6Wlh1TURJcWFCUTMwMFN1Z3gzcUEtUnVfaHZhZ1Zma2pCYVVfaFhPRnlBOUtjZUNmcXdqYTNYMURSLUswanZhLU5kMS0zRVhaQTVXcGl5bDBrMWpYa0J3VGI2R0NWOUxUX3FUMkFDS2ltaVV1VF9TY3d5dFlfT2VFNFlNY3ZYLVRkUGdNV3p5THZ1ZWh6U1NNODlSNVRqaXpfTlJadEhiVEliQWVyRGFvb0l5QlVNMHZqU2tPQUtnZ1ZPeXEteUswZmR6Ym9QRXMyU3prZ1RNYWxVRHFTa1NOMFBSc05SSnJ5N2FOUQ?oc=5",
+        "source": "商傳媒 - SUN MEDIA",
         "published": "2027-01-01 17:51 UTC"
       },
       {
@@ -1133,15 +1139,9 @@
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxT2VsdUI3MVdKaHdkZHZLZTlRNkJtTWJhanlpNHlqZXhIc2tjT00wY1JmZG9VMUp2d2JkRTB2bmg0N1ZDVFdSWVJqcXNQWGJ3bjU5X0lZbG11d9IBX0FVX3lxTFBDM1hXaFVfRk5nOUVPdURVa1dxcXpIWklEc3BFSGM0ZEVZRmpsYXFTMGp4N0hkLU9obWZxUTFDVnYwTEF4OTlBdW9XYUJtazFCd1R3RmZhbDByWWthWERZ?oc=5",
         "source": "經濟日報",
         "published": "2027-01-01 17:22 UTC"
-      },
-      {
-        "title": "人行修法 備戰外國制裁 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuUFRBbTFvSWgtWUJMazNGSmVuMVV0SDhMcU13aU80SzNZX3hSLXlUc1ZqUnBkb3k1X3pNUVhNRmhjcjc5Qmc3WGJpUkVoMlBpY242Ny1ZYjVHd9IBX0FVX3lxTE1wNE0wM2Z5VU9MbTY2bmdqanU0X0R0ZlVBYWZJNF90NlcyRzRYQzJpRnJmZXB2SEp1ZWZpRlZiRmVqeWFVMHdsZkpiTnBkUXVnaHg3dGMtbkxXbXNsZ3Rj?oc=5",
-        "source": "經濟日報",
-        "published": "2027-01-01 17:18 UTC"
       }
     ],
-    "world_updated_at": "2027-01-01T18:02:59Z",
+    "world_updated_at": "2027-01-01T18:06:35Z",
     "taiwan": [
       {
         "title": "陳建仁專訪／翻轉思維 陳建仁要打造科研台灣隊 - udn",
@@ -1174,7 +1174,7 @@
         "published": "2027-01-01 16:51 UTC"
       }
     ],
-    "taiwan_updated_at": "2027-01-01T18:02:59Z",
+    "taiwan_updated_at": "2027-01-01T18:06:35Z",
     "technology": [
       {
         "title": "就市論勢／AI鏈、光收發模組 聚焦 - udn",
@@ -1189,8 +1189,14 @@
         "published": "2027-01-01 17:48 UTC"
       },
       {
+        "title": "全球科技業2026年裁員逾16萬人 企業預先縮編籌措AI資金 - Yahoo股市",
+        "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNQUs5VndxME9pSDFPeXNtQmQ2bnBNcUhqaFJLNWhrMHR1c1BRcmhLenQtSktET2YwbTBrT1BXZllJcmZobThTdDZlRGdfaUtQYzJDN1FDeFZFTmlTUkFlSUl1ZElMSTl6R3Y1MFVXa1p4cVAwWU5PZzZsbEZaelZ6QXFyMFF5Y3ExZWVjTnpzMXkwS1NmZ3d6QzZTQ1Q0NHp1S1owaUpsdXhoajN6MEY0V3ZTZ3gwQVBKUjRtTHNQR09EX0lVVkdwU19oU3ptVms2YUM0LUU0UjBfMUdLdmpXSDdDLUlpSl9UbUNMTS1TeTBMUTlOVUhOa1B3Z2JVck5jdFI2RUZidFFYUVZEVFo5R1YySm9HWUR6MHZSTGdDSi1IQjdDenJtLTZBbTFrQXdGekpBeUJwMnFKRHlyWXFSY1RGdGUtY0dsMnB3dUJwSWNiYjJzbkx0Qm1zZ2VxSktNcmIw?oc=5",
+        "source": "Yahoo股市",
+        "published": "2027-01-01 17:46 UTC"
+      },
+      {
         "title": "1分鐘看世界／瑞士 瑞銀裁員加上AI效應 金融服務業失業率攀高 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95cTZmTmN2TjJpVDNHOFF5eVN4UDd1TjlMX1ZfV3NXMlVQQXJhN29KTW5DNXlYMU9Tc05kNHNSbWRoLS1VT3dENTlmMVNKWWZzNTZ5U0d0SzNiSmkzdjdFV2d0cjVwWk1xb0xCR2x5anFfTHRk0gFfQVVfeXFMTUY3MTIxampKN3ljUzVRUmhsTXVFN0ZWZGlZWEdMeThrOGZqaWFlcGxBRjl0Qml2SHZKdWxsaU1leF9zTGhHOEI5eXd5Y28xZkxxck5XSHhLX1FQWk1CYlk?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03UGs5R2liNDE3T3g4M2NRTTdmd2tzYVNoN3NkdmJieE1MU3lieS1odll1R242cDFiLUtQZExRMXdOekotZTRGYS1OdkI3OUNrdXRJRS1aWFo5UdIBX0FVX3lxTE1GNzEyMWpqSjd5Y1M1UVJobE11RTdGVmRpWVhHTHk4azhmamlhZXBsQUY5dEJpdkh2SnVsbGlNZXhfc0xoRzhCOXl3eWNvMWZMcXJOV0h4S19RUFpNQmJZ?oc=5",
         "source": "經濟日報",
         "published": "2027-01-01 17:38 UTC"
       },
@@ -1199,15 +1205,9 @@
         "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYmxnU1JzdnE2dzlSVWxja0ZfQ084dU5LODJaRm9wUTZUQVlrMENIZ3RrUElQODZKRzdPRDdnRWh4VXpCQVBfZFEyQVg5b3BHbDZjNEFwUmlxTUEtdmkwQTZLcWtZblNCWm1DR053ZF9yWTkwMzFOTFczSFd6ZWxQSnE0SVMzcEtpM3lTSXNFWFFQRThPMm12MURpUlVLaFpYemJpVE1pUW16bk4weTdKSlhNbjNOeEkxdklHX25PSlZpRFRvbHhRWEt3c1ExNWVvVUNMVkRhenAwTFJrTTFpOTloYWlWOV82aHRoZENTSGdlcXVrVHk1ak1PRGdoVE02VHEwdTBXZHltVzduZWRhMmRpVnFfZjhqYjBSTU1QejBhcF9mM2ZmNFlNX0pOcExVcm96a18wRUFEeFg0aGdHU3pvX2xQUXZKYmtKSjZTc2hYSFo1T3Y0V20zMm1iT1hy?oc=5",
         "source": "Yahoo股市",
         "published": "2027-01-01 17:34 UTC"
-      },
-      {
-        "title": "有問必答 互動開心⋯學者：別拿AI當朋友 謹記4要點 - 世界新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04aGd5ZUlzbV83T1RSWEVkaXYzSkxidW5QY3RhS24zNGVtVGh5TjJybGxOc3E2Wktvd2VHOXBfbkkyWHZXdEhSbmQ3dmZjc19uWDY2YjBjcElmN3ozdGdZbUpR0gFnQVVfeXFMTk9zaHpya0NiZ1Q4TWc0bWZHaEpNVGN0dlZvZF95T0Q0MktlLVhjNVpLQUVwSDZFRjVOLUJ6UGc5ZGJBNURzREV3Y0FSeTBxbklxWnJJYVZOZFV6ak91bEpLSThZcFNnOA?oc=5",
-        "source": "世界新聞網",
-        "published": "2027-01-01 17:16 UTC"
       }
     ],
-    "technology_updated_at": "2027-01-01T18:02:59Z"
+    "technology_updated_at": "2027-01-01T18:06:35Z"
   },
   "ai_summaries": {
     "market": {
@@ -1318,7 +1318,7 @@
   },
   "schema_version": 2,
   "source_health": {
-    "checked_at": "2027-01-01T18:02:59Z",
+    "checked_at": "2027-01-01T18:06:35Z",
     "successful": [
       "TWSE daily prices",
       "TWSE OHLC history",
