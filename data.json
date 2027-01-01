@@ -6,350 +6,191 @@
       {
         "code": "2454",
         "name": "聯發科",
-        "close": 3740.0,
-        "change": 20.0
+        "close": 3740,
+        "change": 20
       },
       {
         "code": "2317",
         "name": "鴻海",
         "close": 224.5,
-        "change": -1.0
+        "change": -1
       },
       {
         "code": "2308",
         "name": "台達電",
-        "close": 1115.0,
-        "change": 25.0
+        "close": 1115,
+        "change": 25
       },
       {
         "code": "3711",
         "name": "日月光投控",
-        "close": 511.0,
-        "change": -3.0
+        "close": 511,
+        "change": -3
       }
     ],
     "stock": {
-      "close": 2150.0,
-      "change": -25.0,
+      "close": 2150,
+      "change": -25,
       "name": "台積電"
     },
     "date": "2026-12-31",
     "history": {
-      "2330": {
-        "name": "台積電",
+      "2308": {
+        "name": "台達電",
         "data": [
           {
             "date": "2026-12-01",
-            "open": 2270.0,
-            "high": 2335.0,
-            "low": 2270.0,
-            "close": 2280.0
+            "open": 1155,
+            "high": 1210,
+            "low": 1155,
+            "close": 1165
           },
           {
             "date": "2026-12-02",
-            "open": 2340.0,
-            "high": 2350.0,
-            "low": 2280.0,
-            "close": 2310.0
+            "open": 1210,
+            "high": 1225,
+            "low": 1110,
+            "close": 1125
           },
           {
             "date": "2026-12-03",
-            "open": 2300.0,
-            "high": 2330.0,
-            "low": 2280.0,
-            "close": 2315.0
+            "open": 1155,
+            "high": 1235,
+            "low": 1145,
+            "close": 1235
           },
           {
             "date": "2026-12-04",
-            "open": 2330.0,
-            "high": 2335.0,
-            "low": 2255.0,
-            "close": 2260.0
+            "open": 1300,
+            "high": 1305,
+            "low": 1190,
+            "close": 1200
           },
           {
             "date": "2026-12-07",
-            "open": 2215.0,
-            "high": 2235.0,
-            "low": 2140.0,
-            "close": 2140.0
+            "open": 1160,
+            "high": 1165,
+            "low": 1080,
+            "close": 1080
           },
           {
             "date": "2026-12-08",
-            "open": 2125.0,
-            "high": 2150.0,
-            "low": 2105.0,
-            "close": 2130.0
+            "open": 1050,
+            "high": 1080,
+            "low": 1030,
+            "close": 1075
           },
           {
             "date": "2026-12-09",
-            "open": 2110.0,
-            "high": 2135.0,
-            "low": 2100.0,
-            "close": 2120.0
+            "open": 1065,
+            "high": 1080,
+            "low": 1025,
+            "close": 1040
           },
           {
             "date": "2026-12-10",
-            "open": 2160.0,
-            "high": 2160.0,
-            "low": 2110.0,
-            "close": 2110.0
+            "open": 1085,
+            "high": 1090,
+            "low": 1040,
+            "close": 1045
           },
           {
             "date": "2026-12-11",
-            "open": 2010.0,
-            "high": 2035.0,
-            "low": 2000.0,
-            "close": 2010.0
+            "open": 983,
+            "high": 989,
+            "low": 941,
+            "close": 955
           },
           {
             "date": "2026-12-14",
-            "open": 2045.0,
-            "high": 2080.0,
-            "low": 2030.0,
-            "close": 2050.0
+            "open": 979,
+            "high": 999,
+            "low": 931,
+            "close": 940
           },
           {
             "date": "2026-12-15",
-            "open": 2000.0,
-            "high": 2015.0,
-            "low": 1995.0,
-            "close": 2000.0
+            "open": 916,
+            "high": 939,
+            "low": 900,
+            "close": 919
           },
           {
             "date": "2026-12-16",
-            "open": 1980.0,
-            "high": 2025.0,
-            "low": 1960.0,
-            "close": 2020.0
+            "open": 916,
+            "high": 980,
+            "low": 870,
+            "close": 971
           },
           {
             "date": "2026-12-17",
-            "open": 2080.0,
-            "high": 2105.0,
-            "low": 2060.0,
-            "close": 2090.0
+            "open": 999,
+            "high": 1040,
+            "low": 998,
+            "close": 1035
           },
           {
             "date": "2026-12-18",
-            "open": 2155.0,
-            "high": 2165.0,
-            "low": 2105.0,
-            "close": 2125.0
+            "open": 1080,
+            "high": 1100,
+            "low": 1035,
+            "close": 1050
           },
           {
             "date": "2026-12-21",
-            "open": 2160.0,
-            "high": 2200.0,
-            "low": 2145.0,
-            "close": 2195.0
+            "open": 1090,
+            "high": 1125,
+            "low": 1065,
+            "close": 1110
           },
           {
             "date": "2026-12-22",
-            "open": 2165.0,
-            "high": 2180.0,
-            "low": 2135.0,
-            "close": 2145.0
+            "open": 1100,
+            "high": 1115,
+            "low": 1045,
+            "close": 1060
           },
           {
             "date": "2026-12-23",
-            "open": 2125.0,
-            "high": 2135.0,
-            "low": 2060.0,
-            "close": 2065.0
+            "open": 1080,
+            "high": 1085,
+            "low": 990,
+            "close": 990
           },
           {
             "date": "2026-12-24",
-            "open": 2100.0,
-            "high": 2140.0,
-            "low": 2095.0,
-            "close": 2120.0
+            "open": 1035,
+            "high": 1070,
+            "low": 1005,
+            "close": 1035
           },
           {
             "date": "2026-12-28",
-            "open": 2100.0,
-            "high": 2135.0,
-            "low": 2090.0,
-            "close": 2120.0
+            "open": 1020,
+            "high": 1060,
+            "low": 1005,
+            "close": 1045
           },
           {
             "date": "2026-12-29",
-            "open": 2150.0,
-            "high": 2155.0,
-            "low": 2125.0,
-            "close": 2140.0
+            "open": 1080,
+            "high": 1115,
+            "low": 1065,
+            "close": 1100
           },
           {
             "date": "2026-12-30",
-            "open": 2135.0,
-            "high": 2180.0,
-            "low": 2130.0,
-            "close": 2175.0
+            "open": 1085,
+            "high": 1105,
+            "low": 1060,
+            "close": 1090
           },
           {
             "date": "2026-12-31",
-            "open": 2140.0,
-            "high": 2165.0,
-            "low": 2135.0,
-            "close": 2150.0
-          }
-        ]
-      },
-      "2454": {
-        "name": "聯發科",
-        "data": [
-          {
-            "date": "2026-12-01",
-            "open": 4070.0,
-            "high": 4200.0,
-            "low": 4025.0,
-            "close": 4160.0
-          },
-          {
-            "date": "2026-12-02",
-            "open": 4300.0,
-            "high": 4300.0,
-            "low": 3890.0,
-            "close": 3925.0
-          },
-          {
-            "date": "2026-12-03",
-            "open": 3910.0,
-            "high": 4045.0,
-            "low": 3890.0,
-            "close": 3995.0
-          },
-          {
-            "date": "2026-12-04",
-            "open": 4120.0,
-            "high": 4195.0,
-            "low": 3850.0,
-            "close": 3850.0
-          },
-          {
-            "date": "2026-12-07",
-            "open": 3775.0,
-            "high": 3840.0,
-            "low": 3580.0,
-            "close": 3725.0
-          },
-          {
-            "date": "2026-12-08",
-            "open": 3705.0,
-            "high": 3865.0,
-            "low": 3660.0,
-            "close": 3775.0
-          },
-          {
-            "date": "2026-12-09",
-            "open": 3750.0,
-            "high": 3790.0,
-            "low": 3605.0,
-            "close": 3605.0
-          },
-          {
-            "date": "2026-12-10",
-            "open": 3790.0,
-            "high": 3830.0,
-            "low": 3710.0,
-            "close": 3795.0
-          },
-          {
-            "date": "2026-12-11",
-            "open": 3690.0,
-            "high": 3695.0,
-            "low": 3485.0,
-            "close": 3485.0
-          },
-          {
-            "date": "2026-12-14",
-            "open": 3560.0,
-            "high": 3635.0,
-            "low": 3450.0,
-            "close": 3450.0
-          },
-          {
-            "date": "2026-12-15",
-            "open": 3395.0,
-            "high": 3485.0,
-            "low": 3330.0,
-            "close": 3355.0
-          },
-          {
-            "date": "2026-12-16",
-            "open": 3310.0,
-            "high": 3590.0,
-            "low": 3165.0,
-            "close": 3510.0
-          },
-          {
-            "date": "2026-12-17",
-            "open": 3600.0,
-            "high": 3655.0,
-            "low": 3570.0,
-            "close": 3610.0
-          },
-          {
-            "date": "2026-12-18",
-            "open": 3735.0,
-            "high": 3790.0,
-            "low": 3570.0,
-            "close": 3630.0
-          },
-          {
-            "date": "2026-12-21",
-            "open": 3670.0,
-            "high": 3865.0,
-            "low": 3630.0,
-            "close": 3830.0
-          },
-          {
-            "date": "2026-12-22",
-            "open": 3830.0,
-            "high": 3900.0,
-            "low": 3720.0,
-            "close": 3730.0
-          },
-          {
-            "date": "2026-12-23",
-            "open": 3730.0,
-            "high": 3760.0,
-            "low": 3505.0,
-            "close": 3510.0
-          },
-          {
-            "date": "2026-12-24",
-            "open": 3600.0,
-            "high": 3645.0,
-            "low": 3510.0,
-            "close": 3515.0
-          },
-          {
-            "date": "2026-12-28",
-            "open": 3560.0,
-            "high": 3595.0,
-            "low": 3400.0,
-            "close": 3475.0
-          },
-          {
-            "date": "2026-12-29",
-            "open": 3610.0,
-            "high": 3695.0,
-            "low": 3555.0,
-            "close": 3675.0
-          },
-          {
-            "date": "2026-12-30",
-            "open": 3655.0,
-            "high": 3720.0,
-            "low": 3620.0,
-            "close": 3720.0
-          },
-          {
-            "date": "2026-12-31",
-            "open": 3665.0,
-            "high": 3765.0,
-            "low": 3640.0,
-            "close": 3740.0
+            "open": 1080,
+            "high": 1125,
+            "low": 1075,
+            "close": 1115
           }
         ]
       },
@@ -358,94 +199,94 @@
         "data": [
           {
             "date": "2026-12-01",
-            "open": 226.0,
+            "open": 226,
             "high": 228.5,
-            "low": 224.0,
+            "low": 224,
             "close": 226.5
           },
           {
             "date": "2026-12-02",
-            "open": 230.0,
-            "high": 235.0,
-            "low": 223.0,
-            "close": 224.0
+            "open": 230,
+            "high": 235,
+            "low": 223,
+            "close": 224
           },
           {
             "date": "2026-12-03",
-            "open": 223.0,
-            "high": 229.0,
-            "low": 223.0,
-            "close": 228.0
+            "open": 223,
+            "high": 229,
+            "low": 223,
+            "close": 228
           },
           {
             "date": "2026-12-04",
-            "open": 229.0,
+            "open": 229,
             "high": 229.5,
-            "low": 223.0,
-            "close": 223.0
+            "low": 223,
+            "close": 223
           },
           {
             "date": "2026-12-07",
-            "open": 220.0,
-            "high": 220.0,
-            "low": 213.0,
-            "close": 214.0
+            "open": 220,
+            "high": 220,
+            "low": 213,
+            "close": 214
           },
           {
             "date": "2026-12-08",
-            "open": 212.0,
-            "high": 218.0,
-            "low": 211.0,
-            "close": 217.0
+            "open": 212,
+            "high": 218,
+            "low": 211,
+            "close": 217
           },
           {
             "date": "2026-12-09",
             "open": 214.5,
             "high": 218.5,
-            "low": 213.0,
+            "low": 213,
             "close": 215.5
           },
           {
             "date": "2026-12-10",
-            "open": 218.0,
+            "open": 218,
             "high": 219.5,
-            "low": 213.0,
-            "close": 213.0
+            "low": 213,
+            "close": 213
           },
           {
             "date": "2026-12-11",
             "open": 209.5,
-            "high": 211.0,
-            "low": 206.0,
-            "close": 206.0
+            "high": 211,
+            "low": 206,
+            "close": 206
           },
           {
             "date": "2026-12-14",
-            "open": 209.0,
-            "high": 211.0,
+            "open": 209,
+            "high": 211,
             "low": 206.5,
-            "close": 209.0
+            "close": 209
           },
           {
             "date": "2026-12-15",
-            "open": 206.0,
+            "open": 206,
             "high": 209.5,
-            "low": 205.0,
-            "close": 206.0
+            "low": 205,
+            "close": 206
           },
           {
             "date": "2026-12-16",
-            "open": 202.0,
-            "high": 212.0,
-            "low": 201.0,
-            "close": 212.0
+            "open": 202,
+            "high": 212,
+            "low": 201,
+            "close": 212
           },
           {
             "date": "2026-12-17",
-            "open": 215.0,
-            "high": 218.0,
+            "open": 215,
+            "high": 218,
             "low": 213.5,
-            "close": 216.0
+            "close": 216
           },
           {
             "date": "2026-12-18",
@@ -456,218 +297,377 @@
           },
           {
             "date": "2026-12-21",
-            "open": 222.0,
-            "high": 228.0,
-            "low": 220.0,
-            "close": 228.0
+            "open": 222,
+            "high": 228,
+            "low": 220,
+            "close": 228
           },
           {
             "date": "2026-12-22",
-            "open": 227.0,
-            "high": 228.0,
-            "low": 223.0,
+            "open": 227,
+            "high": 228,
+            "low": 223,
             "close": 225.5
           },
           {
             "date": "2026-12-23",
             "open": 224.5,
             "high": 225.5,
-            "low": 218.0,
+            "low": 218,
             "close": 219.5
           },
           {
             "date": "2026-12-24",
-            "open": 221.0,
-            "high": 225.0,
-            "low": 219.0,
-            "close": 225.0
+            "open": 221,
+            "high": 225,
+            "low": 219,
+            "close": 225
           },
           {
             "date": "2026-12-28",
-            "open": 224.0,
-            "high": 225.0,
-            "low": 221.0,
-            "close": 223.0
+            "open": 224,
+            "high": 225,
+            "low": 221,
+            "close": 223
           },
           {
             "date": "2026-12-29",
-            "open": 226.0,
-            "high": 229.0,
-            "low": 223.0,
-            "close": 229.0
+            "open": 226,
+            "high": 229,
+            "low": 223,
+            "close": 229
           },
           {
             "date": "2026-12-30",
-            "open": 227.0,
+            "open": 227,
             "high": 227.5,
-            "low": 224.0,
+            "low": 224,
             "close": 225.5
           },
           {
             "date": "2026-12-31",
-            "open": 224.0,
-            "high": 225.0,
+            "open": 224,
+            "high": 225,
             "low": 222.5,
             "close": 224.5
           }
         ]
       },
-      "2308": {
-        "name": "台達電",
+      "2330": {
+        "name": "台積電",
         "data": [
           {
             "date": "2026-12-01",
-            "open": 1155.0,
-            "high": 1210.0,
-            "low": 1155.0,
-            "close": 1165.0
+            "open": 2270,
+            "high": 2335,
+            "low": 2270,
+            "close": 2280
           },
           {
             "date": "2026-12-02",
-            "open": 1210.0,
-            "high": 1225.0,
-            "low": 1110.0,
-            "close": 1125.0
+            "open": 2340,
+            "high": 2350,
+            "low": 2280,
+            "close": 2310
           },
           {
             "date": "2026-12-03",
-            "open": 1155.0,
-            "high": 1235.0,
-            "low": 1145.0,
-            "close": 1235.0
+            "open": 2300,
+            "high": 2330,
+            "low": 2280,
+            "close": 2315
           },
           {
             "date": "2026-12-04",
-            "open": 1300.0,
-            "high": 1305.0,
-            "low": 1190.0,
-            "close": 1200.0
+            "open": 2330,
+            "high": 2335,
+            "low": 2255,
+            "close": 2260
           },
           {
             "date": "2026-12-07",
-            "open": 1160.0,
-            "high": 1165.0,
-            "low": 1080.0,
-            "close": 1080.0
+            "open": 2215,
+            "high": 2235,
+            "low": 2140,
+            "close": 2140
           },
           {
             "date": "2026-12-08",
-            "open": 1050.0,
-            "high": 1080.0,
-            "low": 1030.0,
-            "close": 1075.0
+            "open": 2125,
+            "high": 2150,
+            "low": 2105,
+            "close": 2130
           },
           {
             "date": "2026-12-09",
-            "open": 1065.0,
-            "high": 1080.0,
-            "low": 1025.0,
-            "close": 1040.0
+            "open": 2110,
+            "high": 2135,
+            "low": 2100,
+            "close": 2120
           },
           {
             "date": "2026-12-10",
-            "open": 1085.0,
-            "high": 1090.0,
-            "low": 1040.0,
-            "close": 1045.0
+            "open": 2160,
+            "high": 2160,
+            "low": 2110,
+            "close": 2110
           },
           {
             "date": "2026-12-11",
-            "open": 983.0,
-            "high": 989.0,
-            "low": 941.0,
-            "close": 955.0
+            "open": 2010,
+            "high": 2035,
+            "low": 2000,
+            "close": 2010
           },
           {
             "date": "2026-12-14",
-            "open": 979.0,
-            "high": 999.0,
-            "low": 931.0,
-            "close": 940.0
+            "open": 2045,
+            "high": 2080,
+            "low": 2030,
+            "close": 2050
           },
           {
             "date": "2026-12-15",
-            "open": 916.0,
-            "high": 939.0,
-            "low": 900.0,
-            "close": 919.0
+            "open": 2000,
+            "high": 2015,
+            "low": 1995,
+            "close": 2000
           },
           {
             "date": "2026-12-16",
-            "open": 916.0,
-            "high": 980.0,
-            "low": 870.0,
-            "close": 971.0
+            "open": 1980,
+            "high": 2025,
+            "low": 1960,
+            "close": 2020
           },
           {
             "date": "2026-12-17",
-            "open": 999.0,
-            "high": 1040.0,
-            "low": 998.0,
-            "close": 1035.0
+            "open": 2080,
+            "high": 2105,
+            "low": 2060,
+            "close": 2090
           },
           {
             "date": "2026-12-18",
-            "open": 1080.0,
-            "high": 1100.0,
-            "low": 1035.0,
-            "close": 1050.0
+            "open": 2155,
+            "high": 2165,
+            "low": 2105,
+            "close": 2125
           },
           {
             "date": "2026-12-21",
-            "open": 1090.0,
-            "high": 1125.0,
-            "low": 1065.0,
-            "close": 1110.0
+            "open": 2160,
+            "high": 2200,
+            "low": 2145,
+            "close": 2195
           },
           {
             "date": "2026-12-22",
-            "open": 1100.0,
-            "high": 1115.0,
-            "low": 1045.0,
-            "close": 1060.0
+            "open": 2165,
+            "high": 2180,
+            "low": 2135,
+            "close": 2145
           },
           {
             "date": "2026-12-23",
-            "open": 1080.0,
-            "high": 1085.0,
-            "low": 990.0,
-            "close": 990.0
+            "open": 2125,
+            "high": 2135,
+            "low": 2060,
+            "close": 2065
           },
           {
             "date": "2026-12-24",
-            "open": 1035.0,
-            "high": 1070.0,
-            "low": 1005.0,
-            "close": 1035.0
+            "open": 2100,
+            "high": 2140,
+            "low": 2095,
+            "close": 2120
           },
           {
             "date": "2026-12-28",
-            "open": 1020.0,
-            "high": 1060.0,
-            "low": 1005.0,
-            "close": 1045.0
+            "open": 2100,
+            "high": 2135,
+            "low": 2090,
+            "close": 2120
           },
           {
             "date": "2026-12-29",
-            "open": 1080.0,
-            "high": 1115.0,
-            "low": 1065.0,
-            "close": 1100.0
+            "open": 2150,
+            "high": 2155,
+            "low": 2125,
+            "close": 2140
           },
           {
             "date": "2026-12-30",
-            "open": 1085.0,
-            "high": 1105.0,
-            "low": 1060.0,
-            "close": 1090.0
+            "open": 2135,
+            "high": 2180,
+            "low": 2130,
+            "close": 2175
           },
           {
             "date": "2026-12-31",
-            "open": 1080.0,
-            "high": 1125.0,
-            "low": 1075.0,
-            "close": 1115.0
+            "open": 2140,
+            "high": 2165,
+            "low": 2135,
+            "close": 2150
+          }
+        ]
+      },
+      "2454": {
+        "name": "聯發科",
+        "data": [
+          {
+            "date": "2026-12-01",
+            "open": 4070,
+            "high": 4200,
+            "low": 4025,
+            "close": 4160
+          },
+          {
+            "date": "2026-12-02",
+            "open": 4300,
+            "high": 4300,
+            "low": 3890,
+            "close": 3925
+          },
+          {
+            "date": "2026-12-03",
+            "open": 3910,
+            "high": 4045,
+            "low": 3890,
+            "close": 3995
+          },
+          {
+            "date": "2026-12-04",
+            "open": 4120,
+            "high": 4195,
+            "low": 3850,
+            "close": 3850
+          },
+          {
+            "date": "2026-12-07",
+            "open": 3775,
+            "high": 3840,
+            "low": 3580,
+            "close": 3725
+          },
+          {
+            "date": "2026-12-08",
+            "open": 3705,
+            "high": 3865,
+            "low": 3660,
+            "close": 3775
+          },
+          {
+            "date": "2026-12-09",
+            "open": 3750,
+            "high": 3790,
+            "low": 3605,
+            "close": 3605
+          },
+          {
+            "date": "2026-12-10",
+            "open": 3790,
+            "high": 3830,
+            "low": 3710,
+            "close": 3795
+          },
+          {
+            "date": "2026-12-11",
+            "open": 3690,
+            "high": 3695,
+            "low": 3485,
+            "close": 3485
+          },
+          {
+            "date": "2026-12-14",
+            "open": 3560,
+            "high": 3635,
+            "low": 3450,
+            "close": 3450
+          },
+          {
+            "date": "2026-12-15",
+            "open": 3395,
+            "high": 3485,
+            "low": 3330,
+            "close": 3355
+          },
+          {
+            "date": "2026-12-16",
+            "open": 3310,
+            "high": 3590,
+            "low": 3165,
+            "close": 3510
+          },
+          {
+            "date": "2026-12-17",
+            "open": 3600,
+            "high": 3655,
+            "low": 3570,
+            "close": 3610
+          },
+          {
+            "date": "2026-12-18",
+            "open": 3735,
+            "high": 3790,
+            "low": 3570,
+            "close": 3630
+          },
+          {
+            "date": "2026-12-21",
+            "open": 3670,
+            "high": 3865,
+            "low": 3630,
+            "close": 3830
+          },
+          {
+            "date": "2026-12-22",
+            "open": 3830,
+            "high": 3900,
+            "low": 3720,
+            "close": 3730
+          },
+          {
+            "date": "2026-12-23",
+            "open": 3730,
+            "high": 3760,
+            "low": 3505,
+            "close": 3510
+          },
+          {
+            "date": "2026-12-24",
+            "open": 3600,
+            "high": 3645,
+            "low": 3510,
+            "close": 3515
+          },
+          {
+            "date": "2026-12-28",
+            "open": 3560,
+            "high": 3595,
+            "low": 3400,
+            "close": 3475
+          },
+          {
+            "date": "2026-12-29",
+            "open": 3610,
+            "high": 3695,
+            "low": 3555,
+            "close": 3675
+          },
+          {
+            "date": "2026-12-30",
+            "open": 3655,
+            "high": 3720,
+            "low": 3620,
+            "close": 3720
+          },
+          {
+            "date": "2026-12-31",
+            "open": 3665,
+            "high": 3765,
+            "low": 3640,
+            "close": 3740
           }
         ]
       },
@@ -676,157 +676,157 @@
         "data": [
           {
             "date": "2026-12-01",
-            "open": 565.0,
-            "high": 595.0,
-            "low": 561.0,
-            "close": 571.0
+            "open": 565,
+            "high": 595,
+            "low": 561,
+            "close": 571
           },
           {
             "date": "2026-12-02",
-            "open": 585.0,
-            "high": 593.0,
-            "low": 558.0,
-            "close": 564.0
+            "open": 585,
+            "high": 593,
+            "low": 558,
+            "close": 564
           },
           {
             "date": "2026-12-03",
-            "open": 571.0,
-            "high": 593.0,
-            "low": 561.0,
-            "close": 588.0
+            "open": 571,
+            "high": 593,
+            "low": 561,
+            "close": 588
           },
           {
             "date": "2026-12-04",
-            "open": 617.0,
-            "high": 619.0,
-            "low": 579.0,
-            "close": 579.0
+            "open": 617,
+            "high": 619,
+            "low": 579,
+            "close": 579
           },
           {
             "date": "2026-12-07",
-            "open": 554.0,
-            "high": 560.0,
-            "low": 527.0,
-            "close": 542.0
+            "open": 554,
+            "high": 560,
+            "low": 527,
+            "close": 542
           },
           {
             "date": "2026-12-08",
-            "open": 524.0,
-            "high": 541.0,
-            "low": 520.0,
-            "close": 538.0
+            "open": 524,
+            "high": 541,
+            "low": 520,
+            "close": 538
           },
           {
             "date": "2026-12-09",
-            "open": 525.0,
-            "high": 536.0,
-            "low": 522.0,
-            "close": 527.0
+            "open": 525,
+            "high": 536,
+            "low": 522,
+            "close": 527
           },
           {
             "date": "2026-12-10",
-            "open": 549.0,
-            "high": 555.0,
-            "low": 533.0,
-            "close": 536.0
+            "open": 549,
+            "high": 555,
+            "low": 533,
+            "close": 536
           },
           {
             "date": "2026-12-11",
-            "open": 516.0,
-            "high": 517.0,
-            "low": 487.0,
-            "close": 490.0
+            "open": 516,
+            "high": 517,
+            "low": 487,
+            "close": 490
           },
           {
             "date": "2026-12-14",
-            "open": 513.0,
-            "high": 520.0,
+            "open": 513,
+            "high": 520,
             "low": 499.5,
-            "close": 504.0
+            "close": 504
           },
           {
             "date": "2026-12-15",
-            "open": 496.0,
-            "high": 507.0,
-            "low": 478.0,
+            "open": 496,
+            "high": 507,
+            "low": 478,
             "close": 482.5
           },
           {
             "date": "2026-12-16",
             "open": 472.5,
-            "high": 502.0,
-            "low": 446.0,
-            "close": 492.0
+            "high": 502,
+            "low": 446,
+            "close": 492
           },
           {
             "date": "2026-12-17",
-            "open": 516.0,
-            "high": 539.0,
-            "low": 516.0,
-            "close": 534.0
+            "open": 516,
+            "high": 539,
+            "low": 516,
+            "close": 534
           },
           {
             "date": "2026-12-18",
-            "open": 555.0,
-            "high": 560.0,
-            "low": 525.0,
-            "close": 526.0
+            "open": 555,
+            "high": 560,
+            "low": 525,
+            "close": 526
           },
           {
             "date": "2026-12-21",
-            "open": 547.0,
-            "high": 555.0,
-            "low": 536.0,
-            "close": 548.0
+            "open": 547,
+            "high": 555,
+            "low": 536,
+            "close": 548
           },
           {
             "date": "2026-12-22",
-            "open": 537.0,
-            "high": 554.0,
-            "low": 528.0,
-            "close": 530.0
+            "open": 537,
+            "high": 554,
+            "low": 528,
+            "close": 530
           },
           {
             "date": "2026-12-23",
-            "open": 526.0,
-            "high": 530.0,
-            "low": 496.0,
+            "open": 526,
+            "high": 530,
+            "low": 496,
             "close": 496.5
           },
           {
             "date": "2026-12-24",
-            "open": 523.0,
-            "high": 529.0,
-            "low": 504.0,
-            "close": 508.0
+            "open": 523,
+            "high": 529,
+            "low": 504,
+            "close": 508
           },
           {
             "date": "2026-12-28",
-            "open": 501.0,
-            "high": 509.0,
-            "low": 483.0,
-            "close": 498.0
+            "open": 501,
+            "high": 509,
+            "low": 483,
+            "close": 498
           },
           {
             "date": "2026-12-29",
-            "open": 515.0,
-            "high": 525.0,
-            "low": 507.0,
-            "close": 520.0
+            "open": 515,
+            "high": 525,
+            "low": 507,
+            "close": 520
           },
           {
             "date": "2026-12-30",
-            "open": 512.0,
-            "high": 516.0,
-            "low": 503.0,
-            "close": 514.0
+            "open": 512,
+            "high": 516,
+            "low": 503,
+            "close": 514
           },
           {
             "date": "2026-12-31",
-            "open": 504.0,
-            "high": 519.0,
-            "low": 500.0,
-            "close": 511.0
+            "open": 504,
+            "high": 519,
+            "low": 500,
+            "close": 511
           }
         ]
       }
@@ -870,7 +870,7 @@
       },
       {
         "date": "2026-10-08",
-        "price": 4157.0
+        "price": 4157
       },
       {
         "date": "2026-10-09",
@@ -906,7 +906,7 @@
       },
       {
         "date": "2026-10-21",
-        "price": 4150.0
+        "price": 4150
       },
       {
         "date": "2026-10-22",
@@ -946,7 +946,7 @@
       },
       {
         "date": "2026-11-04",
-        "price": 4073.0
+        "price": 4073
       },
       {
         "date": "2026-11-05",
@@ -978,7 +978,7 @@
       },
       {
         "date": "2026-11-16",
-        "price": 3853.0
+        "price": 3853
       },
       {
         "date": "2026-11-17",
@@ -1211,75 +1211,23 @@
   },
   "ai_summaries": {
     "market": {
-      "analyzed_at": "2027-01-02 04:08 Asia/Taipei",
-      "fact": "行情資料未新增交易日：台股最近交易日仍為2026-12-31，台積電收2,150元（-25元），加權指數38,835.27點（-240.64點）。AP指出亞洲科技股投資人進入2027年時仍關注AI投資回報與美國出口限制；此為市場風險背景，並非本檔台股最新盤中反應。",
-      "analysis": "台股於1月1日休市，1月2日為週六，最新收盤早於本輪政策與地緣政治新聞，不能將12月31日跌勢歸因於其後消息。推論上，晶片出口管制可能提高部分供應鏈客戶查核與合規成本；AI資本支出若持續則仍可能支撐算力供應鏈，但市場也會檢視投資回報與現金流。",
-      "caveat": "非盤中即時報價；最近交易日為2026-12-31。AP對亞洲AI股的描述屬跨市場背景，不能直接推定台灣個股走勢。",
-      "sources": [
-        {
-          "name": "Associated Press",
-          "title": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia's AI bubble",
-          "url": "https://apnews.com/article/3e174e88e48daf3d6eea18df1e387463",
-          "published_at": "2026-12-29"
-        },
-        {
-          "name": "Associated Press",
-          "title": "Global markets are closed, set to reopen next week for the new year",
-          "url": "https://apnews.com/article/336451e25b4884a601ec0e85366b7543",
-          "published_at": "2027-01-01"
-        },
-        {
-          "name": "Reuters",
-          "title": "Oil prices seen easing in 2027 as supply set to grow",
-          "url": "https://www.reuters.com/business/energy/oil-prices-seen-easing-2027-supply-set-grow-2026-12-31/",
-          "published_at": "2026-12-31"
-        }
-      ]
+      "analyzed_at": "2027-01-02 05:12 Asia/Taipei",
+      "fact": "資料檔台股最近交易日為2026-12-31：台積電收2150元（-25元），加權指數38835.27點（-240.64點）。截至1月2日清晨台灣及美國主要現貨市場處於元旦/週末休市時段，以上不是盤中即時報價。Reuters報導美股2026年最後交易日走弱，AI交易不確定性與利率政策仍為市場焦點。",
+      "analysis": "市場觀察應區分已發生的收盤行情與未來政策風險。Reuters指出美國投資人將關注1月8日就業報告及1月13日CPI，可能影響聯準會利率預期；這些數據尚未公布。台海政策訊號與美國晶片管制可能提高半導體供應鏈風險管理需求，但目前台股行情早於相關新聞，無法建立直接價格因果。",
+      "caveat": "台股行情日期為2026-12-31，非2027-01-02盤中報價；週末及假期無法以舊收盤推定即時價格。Reuters列出的就業與CPI為未來觀察項目，不是已公布結果。"
     },
     "gold": {
-      "analyzed_at": "2027-01-02 04:08 Asia/Taipei",
-      "fact": "資料檔黃金現貨約US$3577.629883/金衡盎司，USD/TWD約33.169023；現貨更新時間2027-01-01T20:04:30Z，匯率時間Fri, 01 Jan 2027 00:02:31 +0000。群益期貨彙整的2027-01-01市場快訊記載，年末現貨黃金曾反彈至約US$3,577/盎司附近；資料時間與資料檔相近，但不是連續即時行情。",
-      "analysis": "美元金價與台幣匯率共同影響台幣計價金價；匯率時間戳較早，不能用不同時間點報價拆解單日漲跌。油價與利率預期可能影響通膨、美元及黃金的定價環境，但本次缺乏同步美元指數、殖利率及連續現貨資料，無法證實因果。COMEX歷史序列是期貨，不等同現貨。",
-      "caveat": "黃金現貨時間戳與USD/TWD匯率不同步；COMEX為期貨。Kitco頁面未標示可核實的特定發布時間，來源發布時間不作推定。換算台幣金價非銀樓牌價。",
-      "sources": [
-        {
-          "name": "Kitco",
-          "title": "Live Gold Prices",
-          "url": "https://www.kitco.com/",
-          "published_at": "未標示具體發布時間"
-        },
-        {
-          "name": "群益期貨",
-          "title": "市場快訊－2027-01-01 貴金屬及原油年度收官",
-          "url": "https://www.capitalfutures.com.tw/zh-tw/financial/breakingnews?date=2027-01-01&important=0&pageid=1",
-          "published_at": "2027-01-01"
-        }
-      ]
+      "analyzed_at": "2027-01-02 05:12 Asia/Taipei",
+      "fact": "資料檔黃金現貨約US$3577.63/金衡盎司，USD/TWD約33.1690，機械換算約NT$3815.22/克。現貨時間戳2027-01-01T21:03:30Z；匯率時間戳Fri, 01 Jan 2027 00:02:31 +0000。",
+      "analysis": "黃金美元報價與台幣換算須分開觀察；台幣金價同時受美元金價及USD/TWD影響。近期市場報導聚焦利率、地緣政治與AI風險，但缺少與本檔同時點的美元指數、實質利率及連續金價資料，不能將特定新聞直接歸因為本檔金價變化。",
+      "caveat": "黃金現貨、COMEX期貨歷史序列及匯率不可混用；本檔匯率時間戳較黃金現貨早逾一天，換算值非銀樓牌價，未含溢價、工資與稅費。"
     },
     "world": {
-      "analyzed_at": "2027-01-02 04:08 Asia/Taipei",
-      "fact": "國際焦點包括美國晶片出口管制進入生效階段、美中台灣議題言論，以及市場對AI投資回報與能源地緣風險的關注。Reuters報導賴清德回應川普涉台言論；AP亦報導賴清德元旦談話與習近平的統一表述。",
-      "analysis": "晶片出口管制可能提高先進晶片、設備及轉運的查核要求；台灣經濟部長指出業者客戶查證責任增加，但AI訂單趨勢未變。AP另指出亞洲AI相關股近期承受投資回報與政策不確定性壓力。伊朗相關軍事傳聞本輪未取得足以確認具體新行動的官方證據，不列為已發生事件。",
-      "caveat": "晶片法案生效日期在此前媒體報導曾出現1月1日與1月2日差異，應以美國主管機關公告為準。市場報價因元旦及週末休市而非即時。",
+      "analyzed_at": "2027-01-02 05:12 Asia/Taipei",
+      "fact": "國際焦點包括台海政策訊號、美國對中國先進晶片出口管制、主權基金資金配置轉向亞洲與AI，以及美國年初就業與通膨數據的市場關注。",
+      "analysis": "Reuters報導賴總統回應川普涉台言論，AP報導賴總統呼籲維持台海和平與現狀，Reuters另報導歐盟反對任何單方面改變台海現狀。這些聲明反映外交關切，並非軍事衝突已發生。Reuters亦報導主權基金2026年增加亞洲及AI投資配置，顯示長期資金對科技資產仍有興趣，但不等於短期股價必然上漲。美國就業報告預定1月8日、CPI預定1月13日，是利率預期的重要觀察點。",
+      "caveat": "本摘要區分官方聲明、媒體報導及市場推論。主權基金數據為Reuters彙整的2026年投資統計；未來宏觀數據尚未公布。市場因元旦及週末休市，避免把休市期間資訊當作即時市場價格反應。",
       "sources": [
-        {
-          "name": "Reuters",
-          "title": "US chip curbs on China set to become law, risking renewed trade tensions",
-          "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
-          "published_at": "2027-01-01"
-        },
-        {
-          "name": "Associated Press",
-          "title": "What to know about how new US chip export curbs would impact China and the world",
-          "url": "https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd",
-          "published_at": "2026-12-29"
-        },
-        {
-          "name": "中央社",
-          "title": "美晶片出口管制法案將生效　經長：AI趨勢不變、訂單持續",
-          "url": "https://www.cna.com.tw/news/afe/202612290033.aspx",
-          "published_at": "2026-12-29 09:54"
-        },
         {
           "name": "Reuters",
           "title": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
@@ -1293,37 +1241,49 @@
           "published_at": "2027-01-01"
         },
         {
+          "name": "Reuters",
+          "title": "EU opposes any unilateral change across Taiwan Strait, spokesperson says",
+          "url": "https://www.reuters.com/world/china/eu-opposes-any-unilateral-change-across-taiwan-strait-spokesperson-says-2027-01-01/",
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "Reuters",
+          "title": "Sovereign funds cut US investments as Asia and AI attract more capital",
+          "url": "https://www.reuters.com/world/china/sovereign-funds-cut-us-investments-asia-ai-attract-more-capital-2027-01-01/",
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "Reuters",
+          "title": "Wall St Week Ahead: Jobs data could provide early 2027 jolt for US stocks",
+          "url": "https://www.reuters.com/business/wall-st-week-ahead-jobs-data-could-provide-early-2027-jolt-us-stocks-2026-12-31/",
+          "published_at": "2026-12-31"
+        },
+        {
+          "name": "Reuters",
+          "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+          "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
+          "published_at": "2027-01-01"
+        },
+        {
           "name": "Associated Press",
-          "title": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia's AI bubble",
-          "url": "https://apnews.com/article/3e174e88e48daf3d6eea18df1e387463",
+          "title": "What to know about how new US chip export curbs would impact China and the world",
+          "url": "https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd",
           "published_at": "2026-12-29"
+        },
+        {
+          "name": "Associated Press",
+          "title": "Global markets are closed, set to reopen next week for the new year",
+          "url": "https://apnews.com/article/336451e25b4884a601ec0e85366b7543",
+          "published_at": "2027-01-01"
         }
       ]
     },
     "taiwan": {
-      "analyzed_at": "2027-01-02 04:08 Asia/Taipei",
-      "fact": "總統府公布2027元旦談話，提出智慧創新、AI發展與經濟韌性方向；中央社報導每年250億元、2040年前協助至少100萬家中小微企業等導入AI的規劃。Reuters與AP均報導賴總統回應川普涉台及半導體產業言論，並重申台灣與中國不同、維持台海和平及強化韌性。",
-      "analysis": "AI政策若完成立法、預算與補助落地，可能逐步帶動企業軟體、雲端、算力、自動化及資安需求；政策宣示不等於預算已執行。出口管制可能增加企業客戶查證成本，經濟部長公開表示AI訂單趨勢仍在。台美政策訊號的商業影響目前無法量化。",
-      "caveat": "250億元為政策規劃，需追蹤法制、預算與執行。總統談話及媒體報導不可替代主管機關統計。台股資料停留於2026-12-31。",
+      "analyzed_at": "2027-01-02 05:12 Asia/Taipei",
+      "fact": "總統府元旦談話主張維持台海和平、強化防衛與社會韌性，並推動AI產業及經濟成果擴散。中央社報導政府提出每年250億元、目標至2040年前協助至少100萬家中小微企業、傳統產業及農業導入AI；該政策仍須追蹤法制、預算與執行。",
+      "analysis": "台灣同時面對半導體出口合規要求與AI應用普及政策。若補助與企業採用逐步落地，可能擴大雲端、算力、軟體、自動化及資安需求；但資源配置、人才、電力與算力供給會影響落地速度。台海政策訊號可能促使企業強化供應鏈韌性，但缺乏量化資料判斷其短期經濟影響。",
+      "caveat": "每年250億元及百萬家企業目標屬政策規劃，不代表預算已全數執行或企業已完成導入。政治談話不應與已發生軍事行動混為一談。",
       "sources": [
-        {
-          "name": "總統府",
-          "title": "President Lai delivers 2027 New Year’s Address",
-          "url": "https://english.president.gov.tw/News/7259",
-          "published_at": "2027-01-01"
-        },
-        {
-          "name": "中央社",
-          "title": "賴總統：每年250億挺中小微企業　目標助百萬家導入AI",
-          "url": "https://www.cna.com.tw/news/aipl/202701010031.aspx",
-          "published_at": "2027-01-01 08:51"
-        },
-        {
-          "name": "Associated Press",
-          "title": "Taiwan's Lai calls for peace with China as Xi urges reunification",
-          "url": "https://apnews.com/article/fa20009cd3acf4046fdb10996effae67",
-          "published_at": "2027-01-01"
-        },
         {
           "name": "Reuters",
           "title": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
@@ -1337,41 +1297,71 @@
           "published_at": "2027-01-01"
         },
         {
+          "name": "Reuters",
+          "title": "EU opposes any unilateral change across Taiwan Strait, spokesperson says",
+          "url": "https://www.reuters.com/world/china/eu-opposes-any-unilateral-change-across-taiwan-strait-spokesperson-says-2027-01-01/",
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "Reuters",
+          "title": "Sovereign funds cut US investments as Asia and AI attract more capital",
+          "url": "https://www.reuters.com/world/china/sovereign-funds-cut-us-investments-asia-ai-attract-more-capital-2027-01-01/",
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "Reuters",
+          "title": "Wall St Week Ahead: Jobs data could provide early 2027 jolt for US stocks",
+          "url": "https://www.reuters.com/business/wall-st-week-ahead-jobs-data-could-provide-early-2027-jolt-us-stocks-2026-12-31/",
+          "published_at": "2026-12-31"
+        },
+        {
           "name": "中央社",
-          "title": "美晶片出口管制法案將生效　經長：AI趨勢不變、訂單持續",
-          "url": "https://www.cna.com.tw/news/afe/202612290033.aspx",
-          "published_at": "2026-12-29 09:54"
+          "title": "賴總統：每年250億挺中小微企業　目標助百萬家導入AI",
+          "url": "https://www.cna.com.tw/news/aipl/202701010031.aspx",
+          "published_at": "2027-01-01 08:51"
+        },
+        {
+          "name": "總統府",
+          "title": "President Lai delivers 2027 New Year’s Address",
+          "url": "https://english.president.gov.tw/NEWS/7259",
+          "published_at": "2027-01-01"
         }
       ]
     },
     "technology": {
-      "analyzed_at": "2027-01-02 04:08 Asia/Taipei",
-      "fact": "美國晶片出口管制法案將加強對中國取得先進AI晶片及相關運算資源的限制與流向追蹤；Reuters、AP與中央社報導政策進展。台灣經濟部長表示新制將增加業者客戶查證責任，但AI需求與訂單趨勢未變。總統府元旦談話則提出AI發展與基礎建設方向。",
-      "analysis": "供應鏈傳導可能涉及客戶KYC、終端用途、出口許可及轉運追蹤，對晶片設計、製造、封裝及設備服務商的影響因產品和客戶而異。台灣AI政策若落地，可能擴大企業端算力與軟體需求；AP同時提醒市場正檢視AI巨額投資能否轉化為利潤，顯示需求成長與投資回報風險並存。",
-      "caveat": "法案的具體適用範圍與行政細則仍以美國主管機關文件為準；未取得足夠資料量化各台廠曝險或AI投資回報。",
+      "analyzed_at": "2027-01-02 05:12 Asia/Taipei",
+      "fact": "美國晶片出口管制持續成為科技供應鏈政策風險；中央社引述經濟部長指出，業者客戶查證責任及行政成本可能增加，但AI訂單趨勢未變。Reuters另報導主權基金2026年對科技與AI投資增加，FT調查則指出AI就業影響可能集中於部分初階白領職位。",
+      "analysis": "半導體產業的傳導路徑包括出口許可、終端客戶查核、設備服務及晶片流向追蹤；實際影響取決於產品分類、客戶與執行細則。AI資本投入可能帶動算力及資料中心需求，但資本支出能否轉化為企業獲利與生產力仍需驗證。AI導入與資安風險也應一併觀察。",
+      "caveat": "政策細則及個別企業曝險仍待官方文件與公司公告確認；FT調查反映經濟學家預期，不是已實現就業結果。不可僅憑市場題材推定特定台廠受惠。",
       "sources": [
         {
           "name": "Reuters",
-          "title": "US chip curbs on China set to become law, risking renewed trade tensions",
-          "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
+          "title": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
+          "url": "https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/",
           "published_at": "2027-01-01"
         },
         {
-          "name": "Associated Press",
-          "title": "What to know about how new US chip export curbs would impact China and the world",
-          "url": "https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd",
-          "published_at": "2026-12-29"
+          "name": "Reuters",
+          "title": "EU opposes any unilateral change across Taiwan Strait, spokesperson says",
+          "url": "https://www.reuters.com/world/china/eu-opposes-any-unilateral-change-across-taiwan-strait-spokesperson-says-2027-01-01/",
+          "published_at": "2027-01-01"
         },
         {
-          "name": "中央社",
-          "title": "美晶片出口管制法案將生效　經長：AI趨勢不變、訂單持續",
-          "url": "https://www.cna.com.tw/news/afe/202612290033.aspx",
-          "published_at": "2026-12-29 09:54"
+          "name": "Reuters",
+          "title": "Sovereign funds cut US investments as Asia and AI attract more capital",
+          "url": "https://www.reuters.com/world/china/sovereign-funds-cut-us-investments-asia-ai-attract-more-capital-2027-01-01/",
+          "published_at": "2027-01-01"
         },
         {
-          "name": "總統府",
-          "title": "President Lai delivers 2027 New Year’s Address",
-          "url": "https://english.president.gov.tw/News/7259",
+          "name": "Reuters",
+          "title": "Wall St Week Ahead: Jobs data could provide early 2027 jolt for US stocks",
+          "url": "https://www.reuters.com/business/wall-st-week-ahead-jobs-data-could-provide-early-2027-jolt-us-stocks-2026-12-31/",
+          "published_at": "2026-12-31"
+        },
+        {
+          "name": "Financial Times",
+          "title": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
+          "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13",
           "published_at": "2027-01-01"
         },
         {
@@ -1381,21 +1371,27 @@
           "published_at": "2027-01-01 08:51"
         },
         {
-          "name": "Associated Press",
-          "title": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia's AI bubble",
-          "url": "https://apnews.com/article/3e174e88e48daf3d6eea18df1e387463",
-          "published_at": "2026-12-29"
+          "name": "中央社",
+          "title": "美晶片出口管制法案將生效　經長：AI趨勢不變、訂單持續",
+          "url": "https://www.cna.com.tw/news/afe/202612290033.aspx",
+          "published_at": "2026-12-29 09:54"
+        },
+        {
+          "name": "Reuters",
+          "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+          "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
+          "published_at": "2027-01-01"
         }
       ]
     },
     "overview": {
-      "analyzed_at": "2027-01-02 04:08 Asia/Taipei",
-      "fact": "今日主軸是AI需求與半導體政策風險並存，並疊加台海政策訊號。美國晶片出口管制法案進入生效階段，中央社引述經濟部長指出業者客戶查證責任及行政成本可能增加，但AI訂單趨勢未變；Reuters與AP報導賴清德元旦談話回應美中涉台表述。台灣AI政策提出每年250億元、2040年前協助至少100萬家企業導入AI，仍待法制與預算落地。data.json行情仍是2026-12-31台股收盤，台積電2,150元、加權指數38,835.27點；黃金現貨約US$3,577.63/盎司，USD/TWD約33.1690，時間戳不同。",
-      "key_events": "1. 美國晶片管制：Reuters、AP及中央社報導新法案限制中國取得先進AI晶片及相關運算資源，並強化客戶與流向查核；中央社引述經濟部長表示台灣業者查證責任增加，但AI訂單趨勢未變。法案生效日期曾有不同報導，細節以美國主管機關公告為準。2. 台海政策訊號：Reuters與AP報導賴總統元旦談話重申台灣與中國不同、維持和平並強化防衛與社會韌性；習近平則再次表述和平統一立場。這是政治訊號，不代表軍事衝突已發生。3. 台灣AI政策：總統府提出AI發展方向，中央社報導每年250億元協助企業導入AI的規劃，仍待立法與預算。4. 市場情緒：AP指出亞洲AI相關股票在進入2027年前面臨對AI投資回報、晶片限制及估值的疑慮；此為區域市場背景，非本檔台股最新成交反應。",
-      "cross_market_links": "出口管制至半導體供應鏈的可確認連結，是客戶查證及合規責任增加，中央社引述經濟部長直接說明；對個別台廠營收或產能的影響仍需依產品、客戶及主管機關細則判斷。台灣AI政策若落地，可能增加企業雲端、算力、軟體、自動化與資安需求；與半導體需求存在產業鏈關聯，但實際支出規模尚未確認。台海政策言論可能影響企業風險評估與供應鏈韌性規劃，尚無證據量化其對台股或台積電訂單的即時影響。黃金台幣價格同時受美元金價與USD/TWD影響，但本檔匯率更新早於黃金現貨逾一天，且缺少同步美元指數、利率與油價序列，資料不足以證明本輪新聞造成美元或黃金變動。",
-      "market_implications": "以下為分析推論，非確定結果，亦非個人化投資建議：一、半導體業可能同時面對AI需求支撐與出口合規成本上升，影響因產品、客戶及終端用途而異。二、AI政策若有明確預算與執行機制，可能逐步推升企業端軟體、雲端及算力需求，但不宜把政策宣示直接等同短期營收。三、台海與台美政策訊號可能提高供應鏈風險管理及市場風險溢酬的關注度，但目前無法量化。四、AP報導的AI投資回報疑慮提醒市場需觀察資本支出轉化為現金流的程度。五、台股最新資料早於本輪新聞，不能把2026-12-31收盤變動視為對本輪事件的反應。",
-      "watchlist": "1. 美國商務部BIS對晶片出口管制法案的正式生效公告、受管制品項、許可流程與執法細則。2. 台灣半導體業者對客戶KYC、終端用途查核與轉運追蹤的實際作業調整。3. 台灣AI基本法、行動計畫、每年250億元政策的預算、補助對象與執行進度。4. 台積電官方財務行事曆所列2026年12月營收與第四季財報/法說會安排。5. 1月4日台股恢復交易後的成交量、半導體族群廣度及權值股表現。6. 同一時間點的美元指數、美債殖利率、黃金現貨、COMEX期貨、USD/TWD及原油報價。",
-      "caveat": "分析時間2027-01-02 04:08（台灣時間）。data.json產生時間為2027-01-01T20:04:33Z（台灣時間2027-01-02 04:04:33）；台股最近交易日2026-12-31，非盤中即時。黃金現貨時間為2027-01-01T20:04:30Z，匯率來源時間為2027-01-01T00:02:31Z，兩者不同步；COMEX歷史線是期貨。晶片法案生效日期在媒體報導有不同表述，待主管機關文件核對。AI政策為規劃，非已完成支出。未經可靠來源核實的軍事傳聞不列為事實。",
+      "analyzed_at": "2027-01-02 05:12 Asia/Taipei",
+      "fact": "今日跨板塊主軸是台海政策訊號、晶片出口管制與AI資本配置同時牽動科技供應鏈。Reuters、AP報導賴總統元旦談話重申台灣與中國不同並呼籲維持和平；Reuters報導歐盟反對單方面改變台海現狀。美國晶片管制對業者客戶查證及合規成本的影響，中央社引述經濟部長說明；台灣另提出每年250億元協助企業導入AI的政策規劃。行情基礎為資料檔最近台股交易日2026-12-31：台積電2150元、加權指數38835.27點；黃金現貨約US$3577.63/盎司、USD/TWD約33.1690，時間戳不同。",
+      "key_events": "1. 台海外交訊號：Reuters與AP報導賴總統元旦談話呼籲維持和平與現狀；Reuters報導歐盟反對任何單方面改變台海現狀。這些是政治與外交表態，不代表衝突已發生。2. 晶片管制：Reuters、AP報導美國收緊中國先進晶片及相關技術出口管制；中央社引述經濟部長指出台灣業者客戶查證責任及行政成本可能增加，但AI訂單趨勢未變。細節仍以主管機關正式規則為準。3. AI資本配置：Reuters報導主權基金2026年科技與AI投資升高、對亞洲配置增加；這是已回顧的資金配置統計，不能直接推導短期股價。4. 台灣AI政策：總統府及中央社報導每年250億元、至2040年前協助至少100萬家企業導入AI的政策方向，仍待預算與執行。5. 宏觀觀察：Reuters指出美國12月就業報告預定1月8日、CPI預定1月13日，將影響利率預期；數據尚未公布。",
+      "cross_market_links": "晶片出口管制與台灣半導體的直接連結，是客戶查證及合規成本可能增加，中央社引述經濟部長說明；對個別公司營收、出貨或產能的實際影響仍取決於產品分類、客戶與美國執行細則。台灣AI政策若落地，可能擴大企業端算力、雲端、軟體、自動化及資安需求，與半導體供應鏈形成需求端連結，但實際採用率與支出尚未確認。台海政治訊號可能提高企業對供應鏈韌性與風險分散的重視，尚無足夠資料量化其對台股估值的即時影響。Reuters報導主權基金增加亞洲及AI配置，反映長期資本流向，不等於台股或特定AI股票必然受惠。美元及黃金方面，缺少同一時間點的美元指數、利率、現貨金與匯率序列；本檔USD/TWD時間戳較黃金現貨早逾一天，資料不足以建立本輪事件與美元/金價變動的直接因果。",
+      "market_implications": "以下為分析推論，非確定結果，亦非個人化投資建議：一、台灣半導體可能同時面對AI需求與出口合規成本增加，影響因產品、客戶、終端用途而異。二、AI政策若完成預算與補助機制，可能逐步帶動企業軟體、雲端及算力需求；政策宣示不等於短期營收。三、台海風險與外交表態可能影響企業風險管理及供應鏈配置，但目前無法量化市場風險溢酬變化。四、主權基金增加AI投資顯示長期資金關注仍在，仍須檢驗AI資本支出能否轉化為營收、現金流與生產力。五、1月8日就業及1月13日CPI可能改變美國利率預期，進而影響美元、債券殖利率與黃金定價；目前數據尚未公布，方向不宜預判。",
+      "watchlist": "1. 美國商務部BIS晶片出口管制正式規則、適用產品、許可與執法細節。2. 台灣半導體業者客戶查證、終端用途審查及出貨安排的公司公告。3. 台灣AI政策的法制、年度預算、補助對象與實際核定進度。4. 台積電官方財務行事曆、1月營收及第四季財報/法說會資訊。5. 1月8日美國就業報告、1月13日美國CPI及聯準會官員談話。6. 1月4日台股恢復交易後的成交量、半導體族群廣度與權值股表現。7. 同步觀察美元指數、美債殖利率、黃金現貨、COMEX期貨、USD/TWD及原油價格。",
+      "caveat": "分析時間為2027-01-02 05:12 Asia/Taipei。data.json產生時間2027-01-01T21:03:44Z；台股最近交易日2026-12-31，非盤中即時報價。黃金現貨時間2027-01-01T21:03:30Z，匯率時間Fri, 01 Jan 2027 00:02:31 +0000，不同步；COMEX歷史資料為期貨，不等同現貨。媒體報導的政策效果及資金流向需與已實現事實區分；AI政策尚待預算與執行。來源發布時間依原站可取得資訊填列，未標示具體時分者僅填日期。",
       "sources": [
         {
           "name": "Reuters",
@@ -1410,9 +1406,39 @@
           "published_at": "2027-01-01"
         },
         {
+          "name": "Reuters",
+          "title": "EU opposes any unilateral change across Taiwan Strait, spokesperson says",
+          "url": "https://www.reuters.com/world/china/eu-opposes-any-unilateral-change-across-taiwan-strait-spokesperson-says-2027-01-01/",
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "Reuters",
+          "title": "Sovereign funds cut US investments as Asia and AI attract more capital",
+          "url": "https://www.reuters.com/world/china/sovereign-funds-cut-us-investments-asia-ai-attract-more-capital-2027-01-01/",
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "Reuters",
+          "title": "Wall St Week Ahead: Jobs data could provide early 2027 jolt for US stocks",
+          "url": "https://www.reuters.com/business/wall-st-week-ahead-jobs-data-could-provide-early-2027-jolt-us-stocks-2026-12-31/",
+          "published_at": "2026-12-31"
+        },
+        {
+          "name": "Financial Times",
+          "title": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
+          "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13",
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "中央社",
+          "title": "賴總統：每年250億挺中小微企業　目標助百萬家導入AI",
+          "url": "https://www.cna.com.tw/news/aipl/202701010031.aspx",
+          "published_at": "2027-01-01 08:51"
+        },
+        {
           "name": "總統府",
           "title": "President Lai delivers 2027 New Year’s Address",
-          "url": "https://english.president.gov.tw/News/7259",
+          "url": "https://english.president.gov.tw/NEWS/7259",
           "published_at": "2027-01-01"
         },
         {
@@ -1431,30 +1457,6 @@
           "name": "Associated Press",
           "title": "What to know about how new US chip export curbs would impact China and the world",
           "url": "https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd",
-          "published_at": "2026-12-29"
-        },
-        {
-          "name": "中央社",
-          "title": "美晶片出口管制法案將生效　經長：AI趨勢不變、訂單持續",
-          "url": "https://www.cna.com.tw/news/afe/202612290033.aspx",
-          "published_at": "2026-12-29 09:54"
-        },
-        {
-          "name": "總統府",
-          "title": "President Lai delivers 2027 New Year’s Address",
-          "url": "https://english.president.gov.tw/News/7259",
-          "published_at": "2027-01-01"
-        },
-        {
-          "name": "中央社",
-          "title": "賴總統：每年250億挺中小微企業　目標助百萬家導入AI",
-          "url": "https://www.cna.com.tw/news/aipl/202701010031.aspx",
-          "published_at": "2027-01-01 08:51"
-        },
-        {
-          "name": "Associated Press",
-          "title": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia's AI bubble",
-          "url": "https://apnews.com/article/3e174e88e48daf3d6eea18df1e387463",
           "published_at": "2026-12-29"
         },
         {
@@ -1462,18 +1464,6 @@
           "title": "Global markets are closed, set to reopen next week for the new year",
           "url": "https://apnews.com/article/336451e25b4884a601ec0e85366b7543",
           "published_at": "2027-01-01"
-        },
-        {
-          "name": "Reuters",
-          "title": "Oil prices seen easing in 2027 as supply set to grow",
-          "url": "https://www.reuters.com/business/energy/oil-prices-seen-easing-2027-supply-set-grow-2026-12-31/",
-          "published_at": "2026-12-31"
-        },
-        {
-          "name": "Kitco",
-          "title": "Live Gold Prices",
-          "url": "https://www.kitco.com/",
-          "published_at": "未標示具體發布時間"
         }
       ]
     }
