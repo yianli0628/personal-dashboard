@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 16:05:39 UTC",
+  "generated_at": "2027-01-01 16:09:00 UTC",
   "status": "排程自動更新；台股休市時以最近交易日資料為準。",
   "market": {
     "stock": {
@@ -9,15 +9,15 @@
     },
     "date": "1151231",
     "index": {
-      "close": 240.64,
-      "change": null
+      "close": 38835.27,
+      "change": -240.64
     }
   },
   "gold": {
     "usd_oz": 3577.629883,
     "usd_twd": 33.169023,
     "twd_g": 3815.2161778491054,
-    "updated_at": "2027-01-01T16:05:29Z"
+    "updated_at": "2027-01-01T16:08:59Z"
   },
   "news": {
     "world": [
@@ -60,16 +60,16 @@
         "published": "01-01 09:23 UTC"
       },
       {
+        "title": "元旦越晚越冷！下波更猛「急凍9度」　全台3天降雨熱區曝光 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBEay1vSHFGNUQzaWhHbjZfRVh1YXF5OVp6elVOZS1pQjJfV05IZVBJdFJCTnVXeDVxVHFyMW1MeWUwNVJCaXV6etIBTEFVX3lxTE5sTEdGS0lNTmRlM04zVUJMVXZ6N0NKYkJVSnVnTjItUTRZTmdDRWUwNU1SLUt4VlRfemtETVhPR2tOTkNGSFJuSG9DekE?oc=5",
+        "source": "三立新聞",
+        "published": "01-01 01:24 UTC"
+      },
+      {
         "title": "專家認川普在台灣議題上玩火：真正動搖台海嚇阻的，不是空襲古巴，而是白宮的退讓訊號 - Yahoo新聞",
         "link": "https://news.google.com/rss/articles/CBMikwRBVV95cUxON3E0aDE3ekgwb1Q2N2J1aE5TRTVEelFKM1NVaVY1dEEwNlBfNjRPZHRXN0dIRHIzSVd4cmR1QXMwb25OQWRfa3B1RTVMSXZqRkdSSzhqcVFKdWxEZWRKbkp1Ykdab0JIa1lYcThvWUZ5ckJqUFJ5cTlOTnZxd2JZVVY3TEVFcHlzc29OWEwtdUdSSDNpNFVqQk90Tm1sd0w5VnFUejg4bkpVQmdRLW1DaWszOFFxcnZINjVIMnhlRUwxQzRRZVBFR0tpWFNKNEVFRFpZR3pVV1A2R0xRU0FHMlRHMDlZTWdqeEFOeDJCVUxOWFBUT2xYRXBxVEd2Q3VxY0Q2NG1rVVFfMHlDNjdzM1dRd1FXV0V0SDROZXhfYTNqZTdRNVNuNnJtMW1HWHpQbEU1T3RTOE9GRWVpell0cmVVVm9jLXRISkVWYXpld1pGNkVKYzE3Tzd0c0x2dTVPanlVSmJLajBUWWMxMVV1Tmh3MlBWV1Q4QUhRTVI1WlVIb3lBWWZTSHpQOFM3MjUwNUhUSFB6UUo3M0tPaFFKQm5qY0stMGw3dnlOWW1yeGRZTnBDdzlmZEkzRER4M2hHSkJOQTR6ZXoyQzAzLVFSYi1UdHo2bGRJSEtkM19ZaldXVVBQSEdjWDRKM0NrYXlMOG1rcWZlSm8zajRXTnFBeGczSjlPLVlmOXZZSDVfNUtsUFU?oc=5",
         "source": "Yahoo新聞",
         "published": "01-01 12:59 UTC"
-      },
-      {
-        "title": "市長卸任7天！黃敏惠被點名出戰嘉市立委補選　本人發聲：有需要我都在 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHcFh0Y0FqOV96RXBKcFVHZl9Cc1d2VjJ6U05jUmFpdjhzU2FnVDg0S3dXc3NQUVRuOHBGU0R2cDlySGxfX1p6Z9IBTEFVX3lxTE14Q1F5ZVktYXdlN1lzZkoxRGtNcEtPaU91eVFFY2xIOG5nMjg5WkxOVGw0d1BEeDEyby1ROW5KdFVQT0N1VFRHUDdxVkc?oc=5",
-        "source": "三立新聞",
-        "published": "01-01 12:33 UTC"
       },
       {
         "title": "A-Lin也救不了！台北跨年晚會3大災難 YENA被晾在台上粉絲氣炸 | 音樂 | 娛樂 - NOWnews今日新聞",
