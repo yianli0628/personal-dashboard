@@ -1,39 +1,39 @@
 {
-  "generated_at": "2027-01-01 16:36:47 UTC",
+  "generated_at": "2027-01-01 17:29:52 UTC",
   "status": "排程自動更新；台股休市時以最近交易日資料為準。",
   "market": {
     "watchlist": [
       {
         "code": "2454",
         "name": "聯發科",
-        "close": 3740,
-        "change": 20
+        "close": 3740.0,
+        "change": 20.0
       },
       {
         "code": "2317",
         "name": "鴻海",
         "close": 224.5,
-        "change": -1
+        "change": -1.0
       },
       {
         "code": "2308",
         "name": "台達電",
-        "close": 1115,
-        "change": 25
+        "close": 1115.0,
+        "change": 25.0
       },
       {
         "code": "3711",
         "name": "日月光投控",
-        "close": 511,
-        "change": -3
+        "close": 511.0,
+        "change": -3.0
       }
     ],
     "stock": {
-      "close": 2150,
-      "change": -25,
+      "close": 2150.0,
+      "change": -25.0,
       "name": "台積電"
     },
-    "date": "1151231",
+    "date": "2026-12-31",
     "index": {
       "close": 38835.27,
       "change": -240.64
@@ -43,7 +43,10 @@
     "usd_oz": 3577.629883,
     "usd_twd": 33.169023,
     "twd_g": 3815.2161778491054,
-    "updated_at": "2027-01-01T16:36:29Z",
+    "updated_at": "2027-01-01T17:29:30Z",
+    "fx_updated_at": "Fri, 01 Jan 2027 00:02:31 +0000",
+    "fx_next_update_at": "Sat, 02 Jan 2027 00:27:41 +0000",
+    "fx_provider": "https://www.exchangerate-api.com",
     "history": [
       {
         "date": "10-01",
@@ -67,7 +70,7 @@
       },
       {
         "date": "10-08",
-        "price": 4157
+        "price": 4157.0
       },
       {
         "date": "10-09",
@@ -103,7 +106,7 @@
       },
       {
         "date": "10-21",
-        "price": 4150
+        "price": 4150.0
       },
       {
         "date": "10-22",
@@ -143,7 +146,7 @@
       },
       {
         "date": "11-04",
-        "price": 4073
+        "price": 4073.0
       },
       {
         "date": "11-05",
@@ -175,7 +178,7 @@
       },
       {
         "date": "11-16",
-        "price": 3853
+        "price": 3853.0
       },
       {
         "date": "11-17",
@@ -325,10 +328,10 @@
         "published": "12-30 00:34 UTC"
       },
       {
-        "title": "北京誓言反制美國汽車禁令，川普却說中美關係「非常好」 - DW.com",
-        "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNSTM5WTItYzZVcjZJUHo0c3lZVUhkZ2R1Z1VramY4QktxaVVpaFFyeDlJcnhZbHY0SUR6bm14TnpWMDB3b3c4RU5mXzQ3T2NRcTlJcU5jYzJocTFGLWVBaEY1aWZzQWU3YmpvR25aWXo5dUFLYjNFaWNIVFlicXdiT1FfTWFHcE1SNGRLbnY3MnM0NFh5UDhrSTFBQmhVSHlQc1BaUHhnYmxYTF9ESVBkZUh1WWluUm5ocWhNOGJ1ZFA3VHl4UHVYdWhqVURjclVUcGpZOHVobG45VU1fTnNFbjl2TzBqeFVZSURBdUE4MURhN0ttWlVrMGR0UXV4cHJmTFU4dGtTcnVYTE1rR0dWeUowWGZuaGJ6U09NdkFJMGxOYWFnclpZZdIBqAJBVV95cUxOSkpkdGxmSkNRSXN6ZnVKYUtKeUZoMW9SQU1YYmpZejFpeGRWallpZ0NPZmlrTzhjYVBjaFF4OWpaNW55UXF5dnlDRzY5Zk1zaVJ5N1ZaSDZaRDE0WktUS3F4YzA5UlRXSGc1M0tiZVk4eG01OGFyM3NRREpiNjExdmZFU1hSdEwtRXZMRkJGTWtOaHE1S2t5bHZrRGNSMnhEUTkxeFpmblJiQU45M0ZDQzlxX2pqUk5kaV9WbVdkUFFORW9XTjJ0cUJjZjNqSFlLeGhBYVdBSE43OGtBWVlhc2RqQ2gwVmppT05Bc2F4VzdOYU1JS2FsQWFqdjJQOEFRcnBOTGtfeTlTTi1YLXdhd0NtemIzdkJBdDV5RzNnX3pqTVZ3ZzMxSA?oc=5",
-        "source": "DW.com",
-        "published": "01-01 15:02 UTC"
+        "title": "世衛：中國新疆MERS病例 1名同住家人採檢陽性| 國際 - 中央社 CNA",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HeVQ0SE5CQ2NRaVByZTllX1pHNE93TmNYY1huZnV5ZXNiVE9yUkRqREFkNXRPUFN0S1JoYkpPUnpyb2tSa3RXXzFJdzdReWI0UHFGc1VPdjZwYTVPV01J?oc=5",
+        "source": "中央社 CNA",
+        "published": "01-01 06:12 UTC"
       },
       {
         "title": "不妙？中國比亞迪驚爆震撼彈 27年老臣被抓了 - 自由財經",
@@ -337,13 +340,19 @@
         "published": "01-01 10:21 UTC"
       }
     ],
-    "world_updated_at": "2027-01-01 16:36:50 UTC",
+    "world_updated_at": "2027-01-01 17:29:55 UTC",
     "taiwan": [
       {
         "title": "市長卸任7天！黃敏惠被點名出戰嘉市立委補選　本人發聲：有需要我都在 - 三立新聞",
         "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHcFh0Y0FqOV96RXBKcFVHZl9Cc1d2VjJ6U05jUmFpdjhzU2FnVDg0S3dXc3NQUVRuOHBGU0R2cDlySGxfX1p6Z9IBTEFVX3lxTE14Q1F5ZVktYXdlN1lzZkoxRGtNcEtPaU91eVFFY2xIOG5nMjg5WkxOVGw0d1BEeDEyby1ROW5KdFVQT0N1VFRHUDdxVkc?oc=5",
         "source": "三立新聞",
         "published": "01-01 12:33 UTC"
+      },
+      {
+        "title": "川普跨年盛會！金寶董座許介立現身海湖莊園 貝森特、馬斯克也在場 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IeHprODRmSlJiaHhvWksyTENtOE5SNVphWVBQTjdHVnU3YklJSF9objJIWEZzWHBWRUZ5eVhLeS1WcElvcmpoUzF5VnNPZ1lrV0t1ZTNGWVVyQ2FRc05B0gFkQVVfeXFMTVNka0Q3dm50VHR0OXByaWVyYi0tUm9nMU1qZjM2VFVDUmEyRXRLT3dWT1JHeHBMX3NKZ0VDZEhVTDNXS2lQY2lrQTRsb2NmN0RnbW5oRG1sNlpxVDJWaFFzNm12cQ?oc=5",
+        "source": "自由財經",
+        "published": "01-01 14:49 UTC"
       },
       {
         "title": "元旦冷吱吱！8縣市低溫特報 東北角低溫跌破10度 - UDN",
@@ -358,19 +367,13 @@
         "published": "01-01 12:59 UTC"
       },
       {
-        "title": "川普跨年盛會！金寶董座許介立現身海湖莊園 貝森特、馬斯克也在場 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IeHprODRmSlJiaHhvWksyTENtOE5SNVphWVBQTjdHVnU3YklJSF9objJIWEZzWHBWRUZ5eVhLeS1WcElvcmpoUzF5VnNPZ1lrV0t1ZTNGWVVyQ2FRc05B0gFkQVVfeXFMTVNka0Q3dm50VHR0OXByaWVyYi0tUm9nMU1qZjM2VFVDUmEyRXRLT3dWT1JHeHBMX3NKZ0VDZEhVTDNXS2lQY2lrQTRsb2NmN0RnbW5oRG1sNlpxVDJWaFFzNm12cQ?oc=5",
-        "source": "自由財經",
-        "published": "01-01 14:49 UTC"
-      },
-      {
-        "title": "A-Lin也救不了！台北跨年晚會3大災難 YENA被晾在台上粉絲氣炸 | 音樂 | 娛樂 - NOWnews今日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpdjFrcE9uY3BOdGZIUFliNTFUTmpXblVraTRfV2RJQjdCbDlacmJwdVlEeDZjN21QdkFXRDNEVE9xbllzWngzUEljYUs?oc=5",
-        "source": "NOWnews今日新聞",
-        "published": "01-01 06:06 UTC"
+        "title": "影／離家僅15米…他手拿餐盒疑被船繩絆倒落海亡 6小時後才被發現 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1adGdDX2VzRWcxbGhfOTNoYWNfWXdNc1RIOVZvd2NxaUk2cWJ3OExKcjR6RFp2QkVoLVBUZTlFN3FtUDFadTgwbEd3bDA4NlBw0gFWQVVfeXFMUF8zTEoyQ0RNQV9YVnc4TEgzREdlbmFXam00ZDdWNEdwZTFoT3ZUUFBlUGV0VGpEeXVTT1VfcWF6ZFdjYm92X19GTW5pVXhGbzh4OFFRdlE?oc=5",
+        "source": "UDN",
+        "published": "01-01 11:49 UTC"
       }
     ],
-    "taiwan_updated_at": "2027-01-01 16:36:50 UTC",
+    "taiwan_updated_at": "2027-01-01 17:29:56 UTC",
     "technology": [
       {
         "title": "盧特尼克聽證掀波、擬推 AI 晶片停用機制！Anthropic 傳洽 170 億美元融資激勵輝達飆 11.75%｜美股觀察 - 永豐金證券",
@@ -403,40 +406,6 @@
         "published": "01-01 15:00 UTC"
       }
     ],
-    "technology_updated_at": "2027-01-01 16:36:50 UTC"
-  },
-  "ai_summaries": {
-    "analyzed_at": "2027-01-02 00:53:00 +08:00",
-    "note": "本次分析僅依據目前 data.json 內可取得的行情與新聞標題；新聞內容未逐篇核實，推論均另行標示。資料來源時間可能不同，請留意各板塊時間戳。",
-    "market": {
-      "analyzed_at": "2027-01-02 00:53:00 +08:00",
-      "fact": "TWSE 資料日期為 1151231（2026-12-31）：台積電收盤 2,150 元、下跌 25 元；加權指數收 38,835.27 點、下跌 240.64 點。觀察股中聯發科上漲 20 元、台達電上漲 25 元；鴻海下跌 1 元、日月光投控下跌 3 元。",
-      "analysis": "大盤與台積電同日走弱，但觀察股漲跌不一，顯示個股表現並非全面同步。僅憑單日收盤資料，尚不足以判定趨勢反轉或資金輪動；後續應比較成交量、連續交易日表現及產業消息。",
-      "caveat": "行情為 2026-12-31 上市市場日收盤資料，並非盤中即時報價。"
-    },
-    "gold": {
-      "analyzed_at": "2027-01-02 00:53:00 +08:00",
-      "fact": "資料檔所載國際現貨金價為 US$3,577.63／盎司，報價時間 2027-01-01 16:36:29 UTC；USD/TWD 為 33.1690，換算約 NT$3,815.22／克。匯率來源為每日更新資料；歷史線圖使用 COMEX 黃金期貨 GC=F，非現貨。",
-      "analysis": "台幣計價金價同時受美元金價與美元兌台幣匯率影響；即使國際金價不變，匯率變動仍會改變換算結果。現有資料缺少同步前值及可靠的短線比較基準，因此不判斷最新漲跌方向。",
-      "caveat": "現貨報價時間與匯率更新時間不同；換算值不是銀樓實際買賣牌價，未含工資、價差及稅費。"
-    },
-    "world": {
-      "analyzed_at": "2027-01-02 00:53:00 +08:00",
-      "fact": "國際新聞 RSS 收錄美中汽車政策、北京可能反制、以及涉及古巴與拉美局勢的標題；另有比亞迪高層相關報導。來源更新時間為 2027-01-01 16:36:50 UTC。",
-      "analysis": "這批標題反映美中經貿與地緣政治仍是值得追蹤的主題，可能牽動汽車、供應鏈及市場風險情緒。但僅憑 RSS 標題不能確認政策細節、事件真實性或因果關係，尤其涉及軍事行動的標題不可直接視為已證實事實。",
-      "caveat": "僅依 RSS 標題與媒體標示整理，未逐篇讀取原文或交叉查證；請點入原文核實。"
-    },
-    "taiwan": {
-      "analyzed_at": "2027-01-02 00:53:00 +08:00",
-      "fact": "台灣新聞 RSS 收錄嘉義市立委補選相關政治消息、元旦低溫特報，以及台海議題評論等標題；來源更新時間為 2027-01-01 16:36:50 UTC。",
-      "analysis": "目前可辨識的議題分屬政治、天氣與兩岸安全，性質不同，不宜合併推導單一市場結論。低溫資訊可能與民生及能源需求有關，但資料未提供完整氣象範圍與官方警報內容。",
-      "caveat": "RSS 摘要不足以確認政治消息完整脈絡或氣象警報現況；請以主管機關公告及新聞原文為準。"
-    },
-    "technology": {
-      "analyzed_at": "2027-01-02 00:53:00 +08:00",
-      "fact": "科技新聞 RSS 涵蓋 AI 晶片出口管制、AI 代理、Anthropic 融資傳聞、光子晶片投資，以及晶圓廠布局等主題；來源更新時間為 2027-01-01 16:36:50 UTC。",
-      "analysis": "這些題材顯示 AI 算力供應、出口規範與新型晶片技術仍是產業關注焦點。對台灣半導體供應鏈的影響，需進一步確認法規文本、企業正式公告、投資落地與客戶需求，不能由新聞標題直接推定營收或股價影響。",
-      "caveat": "部分標題包含傳聞或評論性描述；未經原文與官方資料核實，不視為已確認事實。"
-    }
+    "technology_updated_at": "2027-01-01 17:29:56 UTC"
   }
 }
