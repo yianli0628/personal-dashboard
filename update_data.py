@@ -35,7 +35,7 @@ def parse_rss(url, limit=5):
 
 data={"generated_at":datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC"),
       "status":"排程自動更新；台股休市時以最近交易日資料為準。",
-      "market":{},"gold":{},"news":{}}
+      "market":{"watchlist":[]},"gold":{},"news":{}}
 
 # TWSE official daily listed-stock data
 try:
@@ -49,6 +49,15 @@ try:
         data["market"]["date"]=first(stock,["Date","資料日期"]) or datetime.now().strftime("%Y-%m-%d")
 except Exception as e: print("TWSE stock error:",e)
 
+# Additional Taiwan semiconductor / AI watchlist from the same official daily dataset
+watch_codes=["2454","2317","2308","3711"]
+watch_names={"2454":"聯發科","2317":"鴻海","2308":"台達電","3711":"日月光投控"}
+for code in watch_codes:
+    item=next((x for x in rows if str(first(x,["Code","股票代號","證券代號"]))==code),None)
+    if item:
+        data["market"]["watchlist"].append({"code":code,"name":watch_names[code],
+          "close":num(first(item,["ClosingPrice","收盤價"])),
+          "change":num(first(item,["Change","漲跌價差"]))})
 # TWSE weighted index: use the documented field names, never positional numeric guessing.
 try:
     payload=get_json("https://openapi.twse.com.tw/v1/exchangeReport/MI_INDEX")
@@ -76,7 +85,19 @@ try:
                       "updated_at":g.get("updatedAt","")}
 except Exception as e: print("Gold/FX error:",e)
 
+# 3-month historical COMEX gold futures series (Yahoo chart endpoint).
+# This is explicitly labeled futures, not spot, to avoid conflating the two.
+try:
+    hist=get_json("https://query1.finance.yahoo.com/v8/finance/chart/GC=F?range=3mo&interval=1d")
+    result=hist.get("chart",{}).get("result") or []
+    if result:
+        q=result[0]; closes=(q.get("indicators",{}).get("quote") or [{}])[0].get("close") or []
+        stamps=q.get("timestamp") or []
+        data["gold"]["history"]=[{"date":datetime.fromtimestamp(t,timezone.utc).strftime("%m-%d"),"price":round(float(v),2)} for t,v in zip(stamps,closes) if v is not None]
+        data["gold"]["history_label"]="COMEX 黃金期貨近 3 個月（非現貨）"
+except Exception as e: print("Gold history error:",e)
 data["news"]["world"]=parse_rss("https://news.google.com/rss/search?q=%E5%9C%8B%E9%9A%9B+OR+%E7%BE%8E%E5%9C%8B+OR+%E6%AD%90%E6%B4%B2+OR+%E4%B8%AD%E6%9D%B1+OR+%E6%97%A5%E6%9C%AC+OR+%E4%B8%AD%E5%9C%8B&hl=zh-TW&gl=TW&ceid=TW:zh-Hant")
 data["news"]["taiwan"]=parse_rss("https://news.google.com/rss?hl=zh-TW&gl=TW&ceid=TW:zh-Hant")
+data["news"]["technology"]=parse_rss("https://news.google.com/rss/search?q=AI+OR+%E5%8D%8A%E5%B0%8E%E9%AB%94+OR+NVIDIA+OR+%E5%8F%B0%E7%A9%8D%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant")
 Path("data.json").write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding="utf-8")
 print("Wrote data.json",data["generated_at"])
