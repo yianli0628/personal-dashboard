@@ -149,7 +149,8 @@ document.getElementById('goldTime').textContent='報價時間：'+(d.gold?.updat
 document.getElementById('fxRate').textContent=d.gold?.usd_twd?'USD/TWD '+fmt(d.gold.usd_twd,4):'匯率資料暫缺';
 document.getElementById('fxTime').textContent='匯率更新時間：'+(d.gold?.fx_updated_at||'暫無紀錄');
 newsList('worldNews',d.news?.world);newsList('twNews',d.news?.taiwan);
-newsList('techNews',d.news?.technology);\nrenderAiSummary('aiMarket',d.ai_summaries?.market);renderAiSummary('aiGold',d.ai_summaries?.gold);renderAiSummary('aiWorld',d.ai_summaries?.world);renderAiSummary('aiTaiwan',d.ai_summaries?.taiwan);renderAiSummary('aiTechnology',d.ai_summaries?.technology);
+newsList('techNews',d.news?.technology);
+renderAiSummary('aiMarket',d.ai_summaries?.market);renderAiSummary('aiGold',d.ai_summaries?.gold);renderAiSummary('aiWorld',d.ai_summaries?.world);renderAiSummary('aiTaiwan',d.ai_summaries?.taiwan);renderAiSummary('aiTechnology',d.ai_summaries?.technology);
 document.getElementById('worldUpdated').textContent='來源更新時間：'+(d.news?.world_updated_at||'暫無紀錄');
 document.getElementById('twUpdated').textContent='來源更新時間：'+(d.news?.taiwan_updated_at||'暫無紀錄');
 document.getElementById('techUpdated').textContent='來源更新時間：'+(d.news?.technology_updated_at||'暫無紀錄');
