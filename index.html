@@ -1,63 +1,48 @@
 <!doctype html>
 <html lang="zh-Hant">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101827">
-<title>個人即時資訊看板</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1220"><title>個人即時資訊看板</title>
 <style>
-:root{color-scheme:dark;--bg:#0b1220;--panel:#121d30;--line:#26344a;--muted:#9aabc2;--text:#edf3fb;--accent:#69b7ff;--green:#56d6a0}
-*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#0b1220,#111d31);color:var(--text);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-header{padding:25px 18px 16px;max-width:1100px;margin:auto}h1{font-size:clamp(25px,5vw,36px);margin:0 0 5px}header p{margin:0;color:var(--muted)}main{max-width:1100px;margin:auto;padding:0 18px 40px}
-.meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0 18px;color:var(--muted);font-size:13px}.dot{width:8px;height:8px;border-radius:50%;background:#e6b85c;display:inline-block}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:rgba(18,29,48,.94);border:1px solid var(--line);border-radius:17px;padding:17px;min-width:0}.wide{grid-column:1/-1}.card h2{font-size:17px;margin:0 0 12px;display:flex;justify-content:space-between;gap:8px}.tag{font-size:11px;color:#b9dfff;background:#1a3552;border-radius:20px;padding:3px 8px;white-space:nowrap}
-.metric{font-size:26px;font-weight:700;letter-spacing:.2px}.sub{color:var(--muted);font-size:12px}.placeholder{border:1px dashed #3b4c64;border-radius:12px;padding:14px;color:#b8c6d8;background:#0d1727}
-ul{list-style:none;margin:0;padding:0}li{padding:10px 0;border-top:1px solid var(--line)}li:first-child{border-top:0}a{color:var(--accent);text-decoration:none}.news-title{font-weight:600}.news-meta{font-size:12px;color:var(--muted);margin-top:3px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.market-box{background:#0d1727;border-radius:12px;padding:13px}
-footer{max-width:1100px;margin:auto;padding:0 18px 28px;color:var(--muted);font-size:12px}
-@media(max-width:650px){.grid{grid-template-columns:1fr}.wide{grid-column:auto}.two{grid-template-columns:1fr}.card{padding:15px}}
-</style>
-</head>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#142137;--line:#293b55;--muted:#9aabc2;--text:#edf3fb;--blue:#72bdff;--green:#57d6a0;--red:#ff8585}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#09111e,#14233a);color:var(--text);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header,main,footer{max-width:1050px;margin:auto;padding-left:16px;padding-right:16px}header{padding-top:26px;padding-bottom:14px}h1{font-size:clamp(25px,5vw,36px);margin:0}header p{color:var(--muted);margin:4px 0}.meta{font-size:12px;color:var(--muted);margin-top:12px}
+main{padding-bottom:36px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.card{background:#142137ed;border:1px solid var(--line);border-radius:17px;padding:16px;min-width:0}.wide{grid-column:1/-1}.card h2{font-size:17px;margin:0 0 12px;display:flex;justify-content:space-between;gap:8px}.tag{font-size:11px;color:#c4e4ff;background:#203d5c;border-radius:20px;padding:3px 8px;white-space:nowrap}
+.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.metric{background:#0c1728;border-radius:12px;padding:13px}.label,.muted{font-size:12px;color:var(--muted)}.value{font-size:25px;font-weight:750;letter-spacing:.1px;margin:3px 0}.change{font-size:13px}.up{color:var(--red)}.down{color:var(--green)}.neutral{color:var(--muted)}
+ul{list-style:none;padding:0;margin:0}li{padding:10px 0;border-top:1px solid var(--line)}li:first-child{border-top:0}.news-title{font-weight:600;line-height:1.4}.news-meta{font-size:11px;color:var(--muted);margin-top:4px}a{color:var(--blue);text-decoration:none}.note{font-size:12px;color:var(--muted);margin-top:12px}.bar{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:10px}.btn{background:#203b59;color:var(--text);border:1px solid #385675;border-radius:9px;padding:7px 11px;font-size:12px}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.wide{grid-column:auto}.metrics{grid-template-columns:1fr 1fr}.value{font-size:22px}}
+</style></head>
 <body>
-<header>
-  <h1>個人即時資訊看板</h1>
-  <p>股市・黃金・國際焦點・台灣焦點</p>
-  <div class="meta"><span class="dot"></span><span id="status">看板介面已載入｜行情資料來源尚未設定</span><span>更新時間：<span id="clock">--</span></span></div>
-</header>
-<main>
-<div class="grid">
-  <section class="card wide">
-    <h2>股市行情 <span class="tag">台股・科技・AI</span></h2>
-    <div class="two">
-      <div class="market-box"><div class="sub">台積電（2330）</div><div class="metric">等待行情來源</div><div class="sub">價格與漲跌幅將於資料源串接後顯示</div></div>
-      <div class="market-box"><div class="sub">加權指數</div><div class="metric">等待行情來源</div><div class="sub">台股大盤與重要類股</div></div>
-    </div>
-    <p class="sub">追蹤範圍：台積電、半導體供應鏈、AI、全球科技產業及台股重要類股。</p>
-  </section>
-  <section class="card">
-    <h2>黃金行情 <span class="tag">國際現貨</span></h2>
-    <div class="placeholder">國際金價（USD／盎司）<br><strong>等待行情來源</strong></div>
-    <div class="placeholder" style="margin-top:9px">新台幣換算與台灣銀樓牌價<br><strong>等待行情來源</strong></div>
-    <p class="sub">後續會標示匯率、報價單位、資料時間及買賣價差。</p>
-  </section>
-  <section class="card">
-    <h2>國際新聞 <span class="tag">焦點前五則</span></h2>
-    <ul><li class="sub">新聞來源串接後，將顯示標題、摘要、來源與發布時間。</li></ul>
-  </section>
-  <section class="card">
-    <h2>台灣新聞 <span class="tag">焦點前五則</span></h2>
-    <ul><li class="sub">新聞來源串接後，將顯示標題、摘要、來源與發布時間。</li></ul>
-  </section>
-  <section class="card wide">
-    <h2>資料更新與使用說明</h2>
-    <p class="sub">本頁目前是看板初始版本。行情及新聞尚未連接資料來源，因此不會顯示虛構報價或新聞排名。完成資料源設定後，會在各區塊標示最後更新時間；市場休市、資料延遲或來源異常時也會明確提示。</p>
-  </section>
-</div>
-</main>
-<footer>個人使用｜資料僅供資訊參考，不構成投資建議。</footer>
+<header><h1>個人即時資訊看板</h1><p>股市・黃金・國際焦點・台灣焦點</p><div class="meta"><span id="status">正在讀取最新資料…</span>　｜　頁面時間：<span id="clock">--</span></div></header>
+<main><div class="grid">
+<section class="card wide"><div class="bar"><h2>股市行情 <span class="tag">台股・科技・AI</span></h2><button class="btn" onclick="loadData()">重新整理</button></div>
+<div class="metrics">
+<div class="metric"><div class="label">台積電（2330）</div><div class="value" id="stock">—</div><div class="change neutral" id="stockChange">等待資料</div></div>
+<div class="metric"><div class="label">台灣加權指數</div><div class="value" id="index">—</div><div class="change neutral" id="indexChange">等待資料</div></div>
+</div><p class="note" id="marketNote">追蹤台積電、半導體供應鏈、AI 與台股大盤。行情以可取得的最新官方／公開報價為準。</p></section>
+<section class="card"><h2>黃金行情 <span class="tag">國際現貨</span></h2>
+<div class="metric"><div class="label">國際現貨金價（USD／盎司）</div><div class="value" id="goldUsd">—</div><div class="muted" id="goldTime">等待資料</div></div>
+<div style="height:10px"></div><div class="metric"><div class="label">換算新台幣（約／克）</div><div class="value" id="goldTwd">—</div><div class="muted" id="fxRate">等待匯率</div></div>
+<p class="note">以國際現貨價及 USD/TWD 匯率換算，不等同銀樓實際買賣牌價；未含工資、店家價差及稅費。</p></section>
+<section class="card"><h2>國際新聞 <span class="tag">最新五則</span></h2><ul id="worldNews"><li class="muted">正在載入…</li></ul></section>
+<section class="card"><h2>台灣新聞 <span class="tag">最新五則</span></h2><ul id="twNews"><li class="muted">正在載入…</li></ul></section>
+<section class="card wide"><h2>資料來源與更新狀態</h2><div class="muted" id="updated">尚未取得資料</div><p class="note">台股資料以臺灣證券交易所公開資料為主；黃金及匯率採第三方公開 API；新聞由 Google News RSS 彙整。自動更新由 GitHub Actions 排程執行，可能因服務排程或來源延遲而延後。此看板僅供資訊參考，不構成投資建議。</p></section>
+</div></main><footer class="note" style="padding-bottom:25px">個人使用｜若資料來源暫時無法連線，畫面會保留最近一次成功更新的資料。</footer>
 <script>
-function tick(){document.getElementById('clock').textContent=new Date().toLocaleString('zh-TW',{hour12:false});}
-tick();setInterval(tick,1000);
-</script>
-</body>
-</html>
+const fmt=(n,d=2)=>Number.isFinite(Number(n))?Number(n).toLocaleString('zh-TW',{minimumFractionDigits:d,maximumFractionDigits:d}):'—';
+function setChange(el, val){if(val===null||val===undefined){el.textContent='漲跌資料暫缺';el.className='change neutral';return;}let n=Number(val);el.textContent=(n>0?'+':'')+fmt(n,2);el.className='change '+(n>0?'up':n<0?'down':'neutral');}
+function newsList(id,items){const el=document.getElementById(id);el.innerHTML='';if(!items||!items.length){el.innerHTML='<li class="muted">目前沒有可用新聞，稍後再試。</li>';return;}items.slice(0,5).forEach(x=>{const li=document.createElement('li');const a=document.createElement('a');a.className='news-title';a.href=x.link||'#';a.target='_blank';a.rel='noopener';a.textContent=x.title||'未命名新聞';const m=document.createElement('div');m.className='news-meta';m.textContent=[x.source,x.published].filter(Boolean).join('・');li.append(a,m);el.append(li);});}
+async function loadData(){try{const r=await fetch('./data.json?ts='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('data.json 尚未產生');const d=await r.json();
+document.getElementById('stock').textContent=d.market?.stock?.close?fmt(d.market.stock.close):'—';setChange(document.getElementById('stockChange'),d.market?.stock?.change);
+document.getElementById('index').textContent=d.market?.index?.close?fmt(d.market.index.close,2):'—';setChange(document.getElementById('indexChange'),d.market?.index?.change);
+document.getElementById('marketNote').textContent='行情日期：'+(d.market?.date||'資料日期待確認')+'；資料來源：臺灣證券交易所公開資料。';
+document.getElementById('goldUsd').textContent=d.gold?.usd_oz?'US$ '+fmt(d.gold.usd_oz):'—';
+document.getElementById('goldTwd').textContent=d.gold?.twd_g?'NT$ '+fmt(d.gold.twd_g):'—';
+document.getElementById('goldTime').textContent='報價時間：'+(d.gold?.updated_at||'未知');
+document.getElementById('fxRate').textContent=d.gold?.usd_twd?'USD/TWD '+fmt(d.gold.usd_twd,4):'匯率資料暫缺';
+newsList('worldNews',d.news?.world);newsList('twNews',d.news?.taiwan);
+document.getElementById('updated').textContent='資料檔更新時間：'+(d.generated_at||'未知')+'；'+(d.status||'');
+document.getElementById('status').textContent='資料讀取成功';
+}catch(e){document.getElementById('status').textContent='尚未取得自動更新資料：'+e.message;document.getElementById('updated').textContent='請確認 GitHub Actions 已成功執行第一次更新。';}}
+function clock(){document.getElementById('clock').textContent=new Date().toLocaleString('zh-TW',{hour12:false});}clock();setInterval(clock,1000);loadData();setInterval(loadData,5*60*1000);
+</script></body></html>

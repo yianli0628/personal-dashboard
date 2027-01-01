@@ -1,17 +1,9 @@
-# 個人即時資訊看板
+# 個人即時資訊看板（自動更新版）
 
-這是個人資訊看板的初始網站版本，預計包含：
-- 台積電（2330）、台股大盤、半導體與 AI 科技產業
-- 國際黃金現貨、新台幣換算及台灣銀樓牌價
-- 國際新聞焦點前五則
-- 台灣新聞焦點前五則
+將本資料夾中的檔案上傳到 GitHub repository 根目錄，保留 `.github/workflows/` 與 `scripts/` 目錄結構。
 
-## 目前狀態
-目前提供可發布的前端介面。行情與新聞資料來源尚未串接，因此頁面會明確顯示「等待行情來源」，不會以假資料冒充即時數據。
+- `index.html`：手機版看板
+- `scripts/update_data.py`：抓取公開行情、匯率及 Google News RSS
+- `.github/workflows/refresh-data.yml`：每 30 分鐘執行一次，並更新 `data.json`
 
-## GitHub Pages 發布
-1. 將 `index.html` 上傳至 repository 根目錄。
-2. 開啟 repository 的 Settings → Pages。
-3. 在 Build and deployment 選擇 Deploy from a branch。
-4. Branch 選 `main`，資料夾選 `/(root)`，按 Save。
-5. 等待 GitHub Pages 部署完成。
+上傳後到 GitHub → Actions，確認允許工作流程執行；首次可在 Actions 選擇「Refresh dashboard data」→ Run workflow。之後排程會自動執行。GitHub Pages 維持 `main` / `/(root)`。
