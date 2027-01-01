@@ -92,6 +92,62 @@ for code in watch_codes:
         data["market"]["watchlist"].append({"code":code,"name":watch_names[code],
           "close":num(first(item,["ClosingPrice","收盤價"])),
           "change":num(first(item,["Change","漲跌價差"]))})
+
+# One-month daily OHLC history for the six tracked stocks.
+# Fetch the current and previous calendar month to retain about 22 trading sessions.
+from zoneinfo import ZoneInfo
+taipei_now=datetime.now(timezone.utc).astimezone(ZoneInfo("Asia/Taipei"))
+months=[]
+for offset in (1,0):
+    y=taipei_now.year; m=taipei_now.month-offset
+    if m==0: y-=1; m=12
+    months.append(f"{y}{m:02d}01")
+history_codes=["2330","2454","2317","2308","3711"]
+history_names={"2330":"台積電","2454":"聯發科","2317":"鴻海","2308":"台達電","3711":"日月光投控"}
+old_history={}
+try:
+    old_history=(previous_data.get("market",{}).get("history") or {})
+except Exception:
+    pass
+history={}
+for code in history_codes:
+    points_by_date={}
+    try:
+        for month_date in months:
+            url=f"https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date={month_date}&stockNo={code}"
+            response=S.get(url,timeout=25)
+            response.raise_for_status()
+            payload=response.json()
+            if payload.get("stat")!="OK":
+                continue
+            for row in payload.get("data",[]):
+                if len(row)<7: continue
+                raw_date=str(row[0]).strip()
+                match=re.match(r"^(\d{2,3})/(\d{1,2})/(\d{1,2})$",raw_date)
+                if not match: continue
+                year=int(match.group(1))+1911
+                day=f"{year:04d}-{int(match.group(2)):02d}-{int(match.group(3)):02d}"
+                values=[num(row[i]) for i in (3,4,5,6)]
+                if all(v is not None for v in values):
+                    points_by_date[day]={"date":day,"open":values[0],"high":values[1],"low":values[2],"close":values[3]}
+            time.sleep(0.25)
+        points=sorted(points_by_date.values(),key=lambda x:x["date"])[-22:]
+        if len(points)>=5:
+            history[code]={"name":history_names[code],"data":points}
+        elif code in old_history and len(old_history[code].get("data",[]))>=5:
+            history[code]=old_history[code]
+            print("Keeping previous valid history for",code)
+        else:
+            print("Insufficient historical rows for",code,len(points))
+    except Exception as e:
+        print("Historical OHLC error:",code,e)
+        if code in old_history and len(old_history[code].get("data",[]))>=5:
+            history[code]=old_history[code]
+if history:
+    data["market"]["history"]=history
+elif old_history:
+    data["market"]["history"]=old_history
+
 # TWSE weighted index: use the documented field names, never positional numeric guessing.
 try:
     payload=get_json("https://openapi.twse.com.tw/v1/exchangeReport/MI_INDEX")
