@@ -55,6 +55,17 @@ def parse_rss(url, limit=5, preferred_sources=None):
     except Exception as e:
         print("RSS error:",url,e); return [], None
 
+# Preserve AI summaries published by the separate LCY AI summary task.
+# The market/news refresh runs more frequently and must not erase those summaries.
+existing_ai_summaries = {}
+try:
+    previous_data = json.loads(Path("data.json").read_text(encoding="utf-8"))
+    candidate = previous_data.get("ai_summaries", {})
+    if isinstance(candidate, dict):
+        existing_ai_summaries = candidate
+except (OSError, json.JSONDecodeError):
+    pass
+
 data={"generated_at":datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC"),
       "status":"排程自動更新；台股休市時以最近交易日資料為準。",
       "market":{"watchlist":[]},"gold":{},"news":{}}
@@ -125,5 +136,7 @@ except Exception as e: print("Gold history error:",e)
 data["news"]["world"],data["news"]["world_updated_at"]=parse_rss("https://news.google.com/rss/search?q=%E5%9C%8B%E9%9A%9B+OR+%E7%BE%8E%E5%9C%8B+OR+%E6%AD%90%E6%B4%B2+OR+%E4%B8%AD%E6%9D%B1+OR+%E6%97%A5%E6%9C%AC+OR+%E4%B8%AD%E5%9C%8B&hl=zh-TW&gl=TW&ceid=TW:zh-Hant", preferred_sources=["Reuters","BBC","Associated Press","AFP","Al Jazeera","The Guardian","DW","NHK"])
 data["news"]["taiwan"],data["news"]["taiwan_updated_at"]=parse_rss("https://news.google.com/rss?hl=zh-TW&gl=TW&ceid=TW:zh-Hant")
 data["news"]["technology"],data["news"]["technology_updated_at"]=parse_rss("https://news.google.com/rss/search?q=AI+OR+%E5%8D%8A%E5%B0%8E%E9%AB%94+OR+NVIDIA+OR+%E5%8F%B0%E7%A9%8D%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant")
+if existing_ai_summaries:
+    data["ai_summaries"] = existing_ai_summaries
 Path("data.json").write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding="utf-8")
 print("Wrote data.json",data["generated_at"])
