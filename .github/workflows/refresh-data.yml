@@ -128,15 +128,7 @@ jobs:
             git reset --hard origin/main
             python update_data.py
             python -m py_compile update_data.py
-            python - <<'PY'
-            import json
-            from pathlib import Path
-            data = json.loads(Path("data.json").read_text(encoding="utf-8"))
-            assert data.get("generated_at")
-            assert isinstance(data.get("source_health"), dict)
-            assert isinstance(data.get("news"), dict)
-            print("rebuilt data validation passed")
-            PY
+            python -c 'import json; from pathlib import Path; data=json.loads(Path("data.json").read_text(encoding="utf-8")); assert data.get("generated_at"); assert isinstance(data.get("source_health"), dict); assert isinstance(data.get("news"), dict); print("rebuilt data validation passed")'
           done
           echo "Could not push data after 5 attempts."
           exit 1
