@@ -16,10 +16,7 @@ ul{list-style:none;padding:0;margin:0}li{padding:10px 0;border-top:1px solid var
 <header><h1>個人即時資訊看板</h1><p>股市・黃金・國際焦點・台灣焦點</p><div class="meta"><span id="status">正在讀取最新資料…</span>　｜　頁面時間：<span id="clock">--</span></div></header>
 <main><div class="grid">
 <section class="card wide"><div class="bar"><h2>股市行情 <span class="tag">台股・科技・AI</span></h2><button class="btn" onclick="loadData()">重新整理</button></div>
-<div class="metrics">
-<div class="metric"><div class="label">台積電（2330）</div><div class="value" id="stock">—</div><div class="change neutral" id="stockChange">等待資料</div></div>
-<div class="metric"><div class="label">台灣加權指數</div><div class="value" id="index">—</div><div class="change neutral" id="indexChange">等待資料</div></div>
-</div><div style="margin-top:14px"><div class="label" style="margin-bottom:7px">科技與半導體觀察清單</div><div id="watchlist" class="muted">等待資料</div></div><p class="note" id="marketNote">追蹤台積電、半導體供應鏈、AI 與台股大盤。行情以可取得的最新官方／公開報價為準。</p></section>
+<div class="market-hero"><div class="market-main"><div class="label">台積電（2330）</div><div class="value" id="stock">—</div><div class="change neutral" id="stockChange">等待資料</div><div class="market-sub"><span class="label">台股核心權值</span><span class="label">半導體龍頭</span></div></div><div class="market-main"><div class="label">台灣加權指數</div><div class="value" id="index">—</div><div class="change neutral" id="indexChange">等待資料</div><div class="market-sub"><span class="label">上市市場</span><span class="label">大盤指數</span></div></div></div><div class="market-section-title"><strong>科技與半導體觀察清單</strong><span class="label">最新可取得收盤資料</span></div><div id="watchlist" class="market-cards"><div class="stock-tile muted">等待資料</div></div><div class="market-foot"><span>半導體</span><span>AI 供應鏈</span><span>電子權值</span><span>台股核心</span></div><p class="note" id="marketNote">追蹤台積電、半導體供應鏈、AI 與台股大盤。行情以可取得的最新官方／公開報價為準。</p></section>
 <section class="card"><h2>黃金行情 <span class="tag">國際現貨</span></h2>
 <div class="metric"><div class="label">國際現貨金價（USD／盎司）</div><div class="value" id="goldUsd">—</div><div class="muted" id="goldTime">等待資料</div></div>
 <div style="height:10px"></div><div class="metric"><div class="label">換算新台幣（約／克）</div><div class="value" id="goldTwd">—</div><div class="muted" id="fxRate">等待匯率</div></div>
