@@ -68,12 +68,33 @@ def valid_history(history):
             return False
     return True
 
+TRUSTED_NEWS_SOURCES = (
+    "reuters", "路透", "bbc", "美聯社", "associated press", "ap news",
+    "afp", "法新社", "al jazeera", "半島電視台", "the guardian",
+    "衛報", "dw", "德國之聲", "nhk", "日本放送協會"
+)
+
+def title_similarity(a, b):
+    # Character bigrams work for both Chinese and English headlines and help
+    # suppress syndicated rewrites of the same event without external packages.
+    def grams(value):
+        normalized = re.sub(r"[^a-z0-9\\u4e00-\\u9fff]", "", value.lower())
+        if len(normalized) < 2:
+            return {normalized} if normalized else set()
+        return {normalized[i:i + 2] for i in range(len(normalized) - 1)}
+    left, right = grams(a), grams(b)
+    return len(left & right) / len(left | right) if left and right else 0.0
+
+def source_priority(source):
+    normalized = source.casefold()
+    return 0 if any(name in normalized for name in TRUSTED_NEWS_SOURCES) else 1
+
 def parse_rss(url, limit=5, required_any=None, excluded_any=None):
     response = S.get(url, timeout=25)
     response.raise_for_status()
     root = ET.fromstring(response.content)
     candidates = []
-    seen = set()
+    exact_seen = set()
     for item in root.findall(".//item"):
         title = (item.findtext("title") or "").strip()
         link = (item.findtext("link") or "").strip()
@@ -86,9 +107,9 @@ def parse_rss(url, limit=5, required_any=None, excluded_any=None):
             continue
         if excluded_any and any(term.casefold() in title.casefold() for term in excluded_any):
             continue
-        clean = re.sub(r"\s+[-–—|]\s+[^-–—|]{2,50}$", "", title).strip()
-        key = re.sub(r"[^a-z0-9\u4e00-\u9fff]", "", clean.lower())
-        if not key or key in seen:
+        clean = re.sub(r"\\s+[-–—|]\\s+[^-–—|]{2,50}$", "", title).strip()
+        key = re.sub(r"[^a-z0-9\\u4e00-\\u9fff]", "", clean.lower())
+        if not key or key in exact_seen:
             continue
         try:
             published_dt = parsedate_to_datetime(raw_date)
@@ -100,18 +121,30 @@ def parse_rss(url, limit=5, required_any=None, excluded_any=None):
         except (TypeError, ValueError, OverflowError):
             published = raw_date or "時間未提供"
             published_sort = 0
-        seen.add(key)
+        exact_seen.add(key)
         candidates.append({
-            "title": title,
-            "link": link,
-            "source": source,
-            "published": published,
-            "_published_sort": published_sort
+            "title": title, "link": link, "source": source,
+            "published": published, "_published_sort": published_sort,
+            "_source_priority": source_priority(source)
         })
-    candidates.sort(key=lambda item: item["_published_sort"], reverse=True)
-    for item in candidates:
+    # Prioritize established international wire services/public broadcasters;
+    # within each tier, show the newest items first.
+    candidates.sort(key=lambda item: (item["_source_priority"], -item["_published_sort"]))
+    deduplicated = []
+    for candidate in candidates:
+        clean_title = re.sub(r"\\s+[-–—|]\\s+[^-–—|]{2,50}$", "", candidate["title"]).strip()
+        if any(title_similarity(clean_title, prior) >= 0.72 for prior in
+               [x["_clean_title"] for x in deduplicated]):
+            continue
+        candidate["_clean_title"] = clean_title
+        deduplicated.append(candidate)
+        if len(deduplicated) >= limit:
+            break
+    for item in deduplicated:
         item.pop("_published_sort", None)
-    return candidates[:limit]
+        item.pop("_source_priority", None)
+        item.pop("_clean_title", None)
+    return deduplicated
 
 def keep_or_update(old, key, value, updated_at_key, errors):
     if value is not None:
