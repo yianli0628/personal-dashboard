@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:01:54Z",
+  "generated_at": "2027-01-01T18:02:14Z",
   "status": "資料更新完成；成功 9 項，異常 0 項",
   "market": {
     "watchlist": [
@@ -835,15 +835,15 @@
       "close": 38835.27,
       "change": -240.64
     },
-    "updated_at": "2027-01-01T18:01:54Z",
-    "history_updated_at": "2027-01-01T18:01:54Z",
-    "index_updated_at": "2027-01-01T18:01:54Z"
+    "updated_at": "2027-01-01T18:02:14Z",
+    "history_updated_at": "2027-01-01T18:02:14Z",
+    "index_updated_at": "2027-01-01T18:02:14Z"
   },
   "gold": {
     "usd_oz": 3577.629883,
     "usd_twd": 33.169023,
     "twd_g": 3815.2161778491054,
-    "updated_at": "2027-01-01T18:01:29Z",
+    "updated_at": "2027-01-01T18:01:59Z",
     "fx_updated_at": "Fri, 01 Jan 2027 00:02:31 +0000",
     "fx_next_update_at": "Sat, 02 Jan 2027 00:29:01 +0000",
     "fx_provider": "https://www.exchangerate-api.com",
@@ -1106,7 +1106,7 @@
       }
     ],
     "history_label": "COMEX 黃金期貨近 3 個月（非現貨）",
-    "history_updated_at": "2027-01-01T18:01:54Z"
+    "history_updated_at": "2027-01-01T18:02:14Z"
   },
   "news": {
     "world": [
@@ -1141,7 +1141,7 @@
         "published": "2027-01-01 17:00 UTC"
       }
     ],
-    "world_updated_at": "2027-01-01T18:01:54Z",
+    "world_updated_at": "2027-01-01T18:02:14Z",
     "taiwan": [
       {
         "title": "失眠不是月光太亮，最新研究：月球引力悄悄左右入睡時間 - TechNews 科技新報",
@@ -1174,7 +1174,7 @@
         "published": "2027-01-01 13:16 UTC"
       }
     ],
-    "taiwan_updated_at": "2027-01-01T18:01:54Z",
+    "taiwan_updated_at": "2027-01-01T18:02:14Z",
     "technology": [
       {
         "title": "就市論勢／AI鏈、光收發模組 聚焦 - udn",
@@ -1207,7 +1207,7 @@
         "published": "2027-01-01 17:16 UTC"
       }
     ],
-    "technology_updated_at": "2027-01-01T18:01:54Z"
+    "technology_updated_at": "2027-01-01T18:02:14Z"
   },
   "ai_summaries": {
     "market": {
@@ -1318,7 +1318,7 @@
   },
   "schema_version": 2,
   "source_health": {
-    "checked_at": "2027-01-01T18:01:54Z",
+    "checked_at": "2027-01-01T18:02:14Z",
     "successful": [
       "TWSE daily prices",
       "TWSE OHLC history",
