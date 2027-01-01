@@ -150,7 +150,8 @@ footer{color:#99958b}
 <script>
 const fmt=(n,d=2)=>Number.isFinite(Number(n))?Number(n).toLocaleString('zh-TW',{minimumFractionDigits:d,maximumFractionDigits:d}):'—';
 function setChange(el, val){if(val===null||val===undefined){el.textContent='漲跌資料暫缺';el.className='change neutral';return;}let n=Number(val);el.textContent=(n>0?'+':'')+fmt(n,2);el.className='change '+(n>0?'up':n<0?'down':'neutral');}
-function newsList(id,items){const el=document.getElementById(id);el.innerHTML='';if(!items||!items.length){el.innerHTML='<li class="muted">目前沒有可用新聞，稍後再試。</li>';return;}items.slice(0,5).forEach(x=>{const li=document.createElement('li');const a=document.createElement('a');a.className='news-title';a.href=x.link||'#';a.target='_blank';a.rel='noopener';a.textContent=x.title||'未命名新聞';const m=document.createElement('div');m.className='news-meta';m.textContent=[x.source,x.published].filter(Boolean).join('・');li.append(a,m);el.append(li);});}
+function safeHttpsUrl(value){try{const u=new URL(value,location.href);return u.protocol==='https:'?u.href:null;}catch{return null;}}
+function newsList(id,items){const el=document.getElementById(id);el.replaceChildren();if(!Array.isArray(items)||!items.length){el.innerHTML='<li class="muted">目前沒有可用新聞，稍後再試。</li>';return;}items.slice().sort((a,b)=>Date.parse(b.published||'')-Date.parse(a.published||'')).slice(0,5).forEach(x=>{const li=document.createElement('li');const url=safeHttpsUrl(x.link);const a=document.createElement(url?'a':'span');a.className='news-title';if(url){a.href=url;a.target='_blank';a.rel='noopener noreferrer';}a.textContent=x.title||'未命名新聞';const m=document.createElement('div');m.className='news-meta';m.textContent=[x.source,x.published].filter(Boolean).join('・');li.append(a,m);el.append(li);});}
 function drawGold(points){
  const canvas=document.getElementById("goldChart"); if(!canvas)return;
  const w=canvas.clientWidth||300,h=130,ratio=window.devicePixelRatio||1;
@@ -158,10 +159,10 @@ function drawGold(points){
  if(points.length<2){c.fillStyle="#9aabc2";c.font="12px sans-serif";c.fillText("歷史資料暫時無法取得",8,30);return;}
  const vals=points.map(p=>Number(p.price)).filter(Number.isFinite);if(vals.length<2)return;
  const min=Math.min(...vals),max=Math.max(...vals),pad=12;
- c.strokeStyle="#385675";c.lineWidth=1;c.beginPath();c.moveTo(pad,pad);c.lineTo(pad,h-pad);c.lineTo(w-pad,h-pad);c.stroke();
- c.strokeStyle="#a58b68";c.lineWidth=2;c.beginPath();
+ c.strokeStyle="#e9e6df";c.lineWidth=1;c.beginPath();c.moveTo(pad,pad);c.lineTo(pad,h-pad);c.lineTo(w-pad,h-pad);c.stroke();
+ c.strokeStyle="#9a8063";c.lineWidth=2;c.beginPath();
  points.forEach((p,i)=>{const x=pad+i*(w-2*pad)/(points.length-1);const y=h-pad-(Number(p.price)-min)/(max-min||1)*(h-2*pad);if(i===0)c.moveTo(x,y);else c.lineTo(x,y);});c.stroke();
- c.fillStyle="#9aabc2";c.font="10px sans-serif";c.fillText(fmt(min,0),pad+3,h-18);c.fillText(fmt(max,0),pad+3,12);
+ c.fillStyle="#89877f";c.font="10px sans-serif";c.fillText(fmt(min,0),pad+3,h-18);c.fillText(fmt(max,0),pad+3,12);
 }
 
 
@@ -174,7 +175,7 @@ function drawStockCandles(code){
  title.textContent=(entry?.name||"個股")+"（"+code+"）近一個月日 K 線";
  document.querySelectorAll(".stock-chart-tab").forEach(b=>b.classList.toggle("active",b.dataset.code===code));
  document.querySelectorAll(".stock-tile[data-code]").forEach(b=>b.classList.toggle("selected",b.dataset.code===code));
- if(points.length<2){stats.innerHTML="";period.textContent="歷史資料暫缺";canvas.height=220;const c=canvas.getContext("2d");c.clearRect(0,0,canvas.width,canvas.height);document.getElementById("stockCandleChart").insertAdjacentHTML; c.fillStyle="#89877f";c.font="12px sans-serif";c.fillText("目前尚無足夠的歷史 K 線資料",12,35);return;}
+ if(points.length<2){stats.innerHTML="";period.textContent="歷史資料暫缺";canvas.height=220;const c=canvas.getContext("2d");c.clearRect(0,0,canvas.width,canvas.height);c.fillStyle="#89877f";c.font="12px sans-serif";c.fillText("目前尚無足夠的歷史 K 線資料",12,35);return;}
  const first=points[0],last=points[points.length-1],high=Math.max(...points.map(p=>p.high)),low=Math.min(...points.map(p=>p.low));
  const change=last.close-first.close,pct=first.close?change/first.close*100:0;
  const items=[["區間漲跌",((change>0?"+":"")+fmt(change))+"（"+(pct>0?"+":"")+pct.toFixed(2)+"%）"],["區間最高",fmt(high)],["區間最低",fmt(low)],["最新收盤",fmt(last.close)]];
@@ -215,10 +216,10 @@ function renderAiOverview(item){
  [['重大事件',item.key_events],['跨領域關聯',item.cross_market_links],['市場可能影響',item.market_implications],['後續觀察',item.watchlist]].forEach(([label,value])=>{const card=document.createElement('div');card.className='overview-item';const strong=document.createElement('strong');strong.textContent=label;const p=document.createElement('p');p.textContent=value||'資料不足，暫不下結論。';card.append(strong,p);grid.append(card);});
  box.append(grid);
  const caveat=document.createElement('p');caveat.className='ai-caveat';caveat.innerHTML='<strong>資料限制：</strong>';caveat.append(document.createTextNode(item.caveat||'請以原始來源及官方公告為準。'));box.append(caveat);
- if(Array.isArray(item.sources)&&item.sources.length){const src=document.createElement('div');src.className='overview-sources';const label=document.createElement('strong');label.textContent='參考來源：';src.append(label);item.sources.forEach((s,i)=>{if(i)src.append(document.createTextNode('　｜　'));const a=document.createElement('a');a.href=s.url||'#';a.target='_blank';a.rel='noopener';a.textContent=(s.name||'來源')+'：'+(s.title||'原始報導');src.append(a);if(s.published_at){const time=document.createElement('span');time.textContent='（'+s.published_at+'）';src.append(time);}});box.append(src);}
+ if(Array.isArray(item.sources)&&item.sources.length){const src=document.createElement('div');src.className='overview-sources';const label=document.createElement('strong');label.textContent='參考來源：';src.append(label);item.sources.forEach((s,i)=>{if(i)src.append(document.createTextNode('　｜　'));const a=document.createElement('a');const url=safeHttpsUrl(s.url);if(!url)return;a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=(s.name||'來源')+'：'+(s.title||'原始報導');src.append(a);if(s.published_at){const time=document.createElement('span');time.textContent='（'+s.published_at+'）';src.append(time);}});box.append(src);}
  el.append(box);
 }
-function renderAiSummary(id,item){const el=document.getElementById(id);if(!el)return;if(!item){el.innerHTML='<div class="ai-summary"><div class="ai-summary-head">✦ AI 助理｜重點整理</div><p>目前尚無可用分析。</p></div>';return;}el.innerHTML='';const box=document.createElement('div');box.className='ai-summary';const head=document.createElement('div');head.className='ai-summary-head';head.textContent='✦ AI 助理｜重點整理';const time=document.createElement('span');time.className='ai-summary-time';time.textContent='分析時間：'+(item.analyzed_at||'未提供');head.append(time);const fact=document.createElement('p');fact.innerHTML='<strong>已知資料：</strong>';fact.append(document.createTextNode(item.fact||'資料不足'));const analysis=document.createElement('p');analysis.innerHTML='<strong>分析觀察：</strong>';analysis.append(document.createTextNode(item.analysis||'暫無'));const caveat=document.createElement('p');caveat.className='ai-caveat';caveat.innerHTML='<strong>資料限制：</strong>';caveat.append(document.createTextNode(item.caveat||''));box.append(head,fact,analysis,caveat);el.append(box);}
+function renderAiSummary(id,item){const el=document.getElementById(id);if(!el)return;el.replaceChildren();if(!item){const p=document.createElement('p');p.className='muted';p.textContent='目前尚無可用分析。';el.append(p);return;}const box=document.createElement('div');box.className='ai-summary';const head=document.createElement('div');head.className='ai-summary-head';head.textContent='✦ AI 助理｜重點整理';const time=document.createElement('span');time.className='ai-summary-time';time.textContent='分析時間：'+(item.analyzed_at||'未提供');head.append(time);const fact=document.createElement('p');const factLabel=document.createElement('strong');factLabel.textContent='已知資料：';fact.append(factLabel,document.createTextNode(item.fact||'資料不足'));const analysis=document.createElement('p');const analysisLabel=document.createElement('strong');analysisLabel.textContent='分析觀察：';analysis.append(analysisLabel,document.createTextNode(item.analysis||'暫無'));const caveat=document.createElement('p');caveat.className='ai-caveat';const caveatLabel=document.createElement('strong');caveatLabel.textContent='資料限制：';caveat.append(caveatLabel,document.createTextNode(item.caveat||'請以原始來源及官方公告為準。'));box.append(head,fact,analysis,caveat);if(Array.isArray(item.sources)&&item.sources.length){const src=document.createElement('div');src.className='overview-sources';const label=document.createElement('strong');label.textContent='參考來源：';src.append(label);item.sources.forEach((s,i)=>{const url=safeHttpsUrl(s.url);if(!url)return;if(i)src.append(document.createTextNode('　｜　'));const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=(s.name||'來源')+'：'+(s.title||'原始報導');src.append(a);if(s.published_at)src.append(document.createTextNode('（'+s.published_at+'）'));});box.append(src);}el.append(box);}
 async function loadData(manual=false){
 const btn=document.getElementById('refreshBtn');
 if(manual&&btn){btn.disabled=true;btn.textContent='讀取中…';}
@@ -245,12 +246,12 @@ tracked.forEach(x=>{const tile=document.createElement('button');tile.type='butto
 if(!wl.children.length)wl.innerHTML='<div class="stock-tile muted">觀察清單資料暫缺，請稍後重新整理。</div>';
 setupStockChart(d.market?.history||{});
 document.getElementById('goldHistoryLabel').textContent=d.gold?.history_label||'黃金歷史走勢資料暫缺';
-drawGold(d.gold?.history||[]);
+drawGold(d.gold?.history||[]);document.getElementById('goldChart').dataset.points=JSON.stringify(d.gold?.history||[]);
 document.getElementById('updated').textContent='資料檔更新時間：'+(d.generated_at||'未知')+'；'+(d.status||'');
-document.getElementById('status').textContent=manual?'重新讀取完成':'資料讀取成功';
+const warnings=Array.isArray(d.source_health?.warnings)?d.source_health.warnings:[];const generated=Date.parse(d.generated_at||'');const stale=Number.isFinite(generated)&&(Date.now()-generated)>90*60*1000;document.getElementById('status').textContent=warnings.length?'部分來源異常｜保留舊資料':stale?'資料檔更新延遲':manual?'重新讀取完成':'資料讀取成功';document.getElementById('status').title=warnings.join('；')||'資料檔載入成功';
 if(manual){document.getElementById('updated').textContent+='；本次手動讀取：'+new Date().toLocaleString('zh-TW',{hour12:false});}
 }catch(e){document.getElementById('status').textContent='資料讀取失敗：'+e.message;document.getElementById('updated').textContent='請稍後再試，或確認資料檔是否可讀取。';}
 finally{if(manual&&btn){btn.disabled=false;btn.textContent='↻ 重新讀取';}}
 }
-function clock(){document.getElementById('clock').textContent=new Date().toLocaleString('zh-TW',{hour12:false});}clock();setInterval(clock,1000);loadData();setInterval(loadData,5*60*1000);
+const chartResizeObserver=new ResizeObserver(()=>{if(Object.keys(stockHistory).length)drawStockCandles(selectedStock);const goldCanvas=document.getElementById('goldChart');if(goldCanvas&&goldCanvas.dataset.points){drawGold(JSON.parse(goldCanvas.dataset.points));}});chartResizeObserver.observe(document.getElementById('stockChartPanel'));chartResizeObserver.observe(document.getElementById('goldChart').parentElement);function clock(){document.getElementById('clock').textContent=new Date().toLocaleString('zh-TW',{hour12:false});}clock();setInterval(clock,1000);loadData();setInterval(loadData,5*60*1000);
 </script></body></html>
