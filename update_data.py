@@ -9,11 +9,15 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 DATA_PATH = Path("data.json")
 NOW = datetime.now(timezone.utc)
 NOW_ISO = NOW.strftime("%Y-%m-%dT%H:%M:%SZ")
 S = requests.Session()
+retry = Retry(total=3, connect=3, read=3, backoff_factor=0.8, status_forcelist=(429, 500, 502, 503, 504), allowed_methods=frozenset(["GET"]))
+S.mount("https://", HTTPAdapter(max_retries=retry))
 S.headers.update({"User-Agent": "LCY-financial-dashboard/2.0 (+GitHub Actions)"})
 
 def get_json(url):
