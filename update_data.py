@@ -38,6 +38,7 @@ data={"generated_at":datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC"
       "market":{"watchlist":[]},"gold":{},"news":{}}
 
 # TWSE official daily listed-stock data
+rows=[]
 try:
     rows=get_json("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL")
     stock=next((x for x in rows if str(first(x,["Code","股票代號","證券代號"]))=="2330"),None)
