@@ -1,198 +1,319 @@
-import json, re, time, xml.etree.ElementTree as ET
+import copy
+import json
+import re
+import time
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
+
 import requests
 
+DATA_PATH = Path("data.json")
+NOW = datetime.now(timezone.utc)
+NOW_ISO = NOW.strftime("%Y-%m-%dT%H:%M:%SZ")
 S = requests.Session()
-S.headers.update({"User-Agent":"personal-dashboard/1.0 (GitHub Actions)"})
+S.headers.update({"User-Agent": "LCY-financial-dashboard/2.0 (+GitHub Actions)"})
+
 def get_json(url):
-    r=S.get(url,timeout=25); r.raise_for_status(); return r.json()
-def num(v):
-    if v is None: return None
-    try: return float(str(v).replace(",","").replace("+","").strip())
-    except: return None
-def first(d, keys):
-    for k in keys:
-        if k in d and d[k] not in ("",None,"--"): return d[k]
-    return None
-def normalize_twse_date(value):
-    s=str(value or "").strip()
-    if len(s)==7 and s.isdigit():
-        return f"{int(s[:3])+1911:04d}-{s[3:5]}-{s[5:7]}"
-    return s or datetime.now(timezone.utc).strftime("%Y-%m-%d")
-def parse_rss(url, limit=5, preferred_sources=None):
+    response = S.get(url, timeout=25)
+    response.raise_for_status()
+    payload = response.json()
+    if isinstance(payload, dict) and payload.get("chart", {}).get("error"):
+        raise ValueError(str(payload["chart"]["error"]))
+    return payload
+
+def num(value):
+    if value is None:
+        return None
     try:
-        response=S.get(url,timeout=25)
-        response.raise_for_status()
-        fetched_at=datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
-        root=ET.fromstring(response.content)
-        candidates=[]
-        seen_titles=set()
-        for item in root.findall(".//item"):
-            title=item.findtext("title","").strip()
-            link=item.findtext("link","").strip()
-            pub=item.findtext("pubDate","").strip()
-            source=item.find("source")
-            src=(source.text or "").strip() if source is not None else "Google News"
-            # Google News titles often append the publisher after a dash.
-            clean=re.sub(r"\s+[-–—|]\s+[^-–—|]{2,50}$","",title).strip()
-            key=re.sub(r"[^a-z0-9\u4e00-\u9fff]","",clean.lower())
-            if not title or not link or not key or key in seen_titles:
-                continue
-            seen_titles.add(key)
-            try: pub=parsedate_to_datetime(pub).astimezone(timezone.utc).strftime("%m-%d %H:%M UTC")
-            except: pass
-            candidates.append({"title":title,"link":link,"source":src,"published":pub})
-        if preferred_sources:
-            def source_rank(item):
-                s=item["source"].lower()
-                for rank,name in enumerate(preferred_sources):
-                    if name.lower() in s: return rank
-                return len(preferred_sources)
-            candidates.sort(key=source_rank)
-        return candidates[:limit], fetched_at
-    except Exception as e:
-        print("RSS error:",url,e); return [], None
+        result = float(str(value).replace(",", "").replace("+", "").strip())
+        return result if result == result and abs(result) != float("inf") else None
+    except (TypeError, ValueError):
+        return None
 
-# Preserve AI summaries published by the separate LCY AI summary task.
-# The market/news refresh runs more frequently and must not erase those summaries.
-existing_ai_summaries = {}
+def first(row, keys):
+    for key in keys:
+        if key in row and row[key] not in ("", None, "--", "---"):
+            return row[key]
+    return None
+
+def parse_twse_date(value):
+    text = str(value or "").strip()
+    if re.fullmatch(r"\d{7}", text):
+        return f"{int(text[:3]) + 1911:04d}-{text[3:5]}-{text[5:7]}"
+    return text
+
+def valid_ohlc(point):
+    try:
+        o, h, l, c = (float(point[k]) for k in ("open", "high", "low", "close"))
+        return all(v > 0 for v in (o, h, l, c)) and l <= min(o, c) <= max(o, c) <= h
+    except (KeyError, TypeError, ValueError):
+        return False
+
+def valid_history(history):
+    if not isinstance(history, dict):
+        return False
+    for entry in history.values():
+        points = entry.get("data", []) if isinstance(entry, dict) else []
+        if len(points) < 5 or any(not valid_ohlc(p) for p in points):
+            return False
+        dates = [p.get("date", "") for p in points]
+        if dates != sorted(dates) or len(dates) != len(set(dates)):
+            return False
+    return True
+
+def parse_rss(url, limit=5):
+    response = S.get(url, timeout=25)
+    response.raise_for_status()
+    root = ET.fromstring(response.content)
+    candidates = []
+    seen = set()
+    for item in root.findall(".//item"):
+        title = (item.findtext("title") or "").strip()
+        link = (item.findtext("link") or "").strip()
+        raw_date = (item.findtext("pubDate") or "").strip()
+        source_node = item.find("source")
+        source = (source_node.text or "").strip() if source_node is not None else "Google News"
+        if not title or not link or not link.startswith("https://"):
+            continue
+        clean = re.sub(r"\s+[-–—|]\s+[^-–—|]{2,50}$", "", title).strip()
+        key = re.sub(r"[^a-z0-9\u4e00-\u9fff]", "", clean.lower())
+        if not key or key in seen:
+            continue
+        try:
+            published_dt = parsedate_to_datetime(raw_date)
+            if published_dt.tzinfo is None:
+                published_dt = published_dt.replace(tzinfo=timezone.utc)
+            published_dt = published_dt.astimezone(timezone.utc)
+            published = published_dt.strftime("%Y-%m-%d %H:%M UTC")
+            published_sort = published_dt.timestamp()
+        except (TypeError, ValueError, OverflowError):
+            published = raw_date or "時間未提供"
+            published_sort = 0
+        seen.add(key)
+        candidates.append({
+            "title": title,
+            "link": link,
+            "source": source,
+            "published": published,
+            "_published_sort": published_sort
+        })
+    candidates.sort(key=lambda item: item["_published_sort"], reverse=True)
+    for item in candidates:
+        item.pop("_published_sort", None)
+    return candidates[:limit]
+
+def keep_or_update(old, key, value, updated_at_key, errors):
+    if value is not None:
+        old[key] = value
+        old[updated_at_key] = NOW_ISO
+    else:
+        errors.append(key + " 更新失敗，保留上一版有效資料")
+    return old
+
 try:
-    previous_data = json.loads(Path("data.json").read_text(encoding="utf-8"))
-    candidate = previous_data.get("ai_summaries", {})
-    if isinstance(candidate, dict):
-        existing_ai_summaries = candidate
+    previous = json.loads(DATA_PATH.read_text(encoding="utf-8"))
+    if not isinstance(previous, dict):
+        previous = {}
 except (OSError, json.JSONDecodeError):
-    pass
+    previous = {}
 
-data={"generated_at":datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC"),
-      "status":"排程自動更新；台股休市時以最近交易日資料為準。",
-      "market":{"watchlist":[]},"gold":{},"news":{}}
+# Start from the last known-good document. A failed provider must never erase
+# another provider's valid data or the separately maintained AI summaries.
+data = copy.deepcopy(previous)
+data.setdefault("market", {})
+data.setdefault("gold", {})
+data.setdefault("news", {})
+data["schema_version"] = 2
+errors = []
+success = []
 
-# TWSE official daily listed-stock data
-rows=[]
+# TWSE listed-stock daily snapshot.
+twse_rows = None
 try:
-    rows=get_json("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL")
-    stock=next((x for x in rows if str(first(x,["Code","股票代號","證券代號"]))=="2330"),None)
-    if stock:
-        data["market"]["stock"]={
-          "close":num(first(stock,["ClosingPrice","收盤價"])),
-          "change":num(first(stock,["Change","漲跌價差"])),
-          "name":first(stock,["Name","證券名稱"]) or "台積電"}
-        data["market"]["date"]=normalize_twse_date(first(stock,["Date","資料日期"]))
-except Exception as e: print("TWSE stock error:",e)
+    candidate_rows = get_json("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL")
+    if not isinstance(candidate_rows, list) or not candidate_rows:
+        raise ValueError("TWSE returned an empty or invalid list")
+    twse_rows = candidate_rows
+    def find_stock(code):
+        return next((row for row in twse_rows if str(first(row, ["Code", "股票代號", "證券代號"])) == code), None)
+    stock_row = find_stock("2330")
+    if not stock_row:
+        raise ValueError("TWSE response does not contain 2330")
+    close = num(first(stock_row, ["ClosingPrice", "收盤價"]))
+    change = num(first(stock_row, ["Change", "漲跌價差"]))
+    market_date = parse_twse_date(first(stock_row, ["Date", "資料日期"]))
+    if close is None or close <= 0 or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", market_date):
+        raise ValueError("invalid 2330 close/date")
+    data["market"]["stock"] = {"close": close, "change": change, "name": first(stock_row, ["Name", "證券名稱"]) or "台積電"}
+    data["market"]["date"] = market_date
+    data["market"]["updated_at"] = NOW_ISO
+    watch_codes = {"2454": "聯發科", "2317": "鴻海", "2308": "台達電", "3711": "日月光投控"}
+    watch = []
+    for code, name in watch_codes.items():
+        row = find_stock(code)
+        if row:
+            price = num(first(row, ["ClosingPrice", "收盤價"]))
+            if price is not None and price > 0:
+                watch.append({"code": code, "name": name, "close": price, "change": num(first(row, ["Change", "漲跌價差"]))})
+    if watch:
+        data["market"]["watchlist"] = watch
+    success.append("TWSE daily prices")
+except Exception as exc:
+    errors.append("TWSE daily prices: " + str(exc))
 
-# Additional Taiwan semiconductor / AI watchlist from the same official daily dataset
-watch_codes=["2454","2317","2308","3711"]
-watch_names={"2454":"聯發科","2317":"鴻海","2308":"台達電","3711":"日月光投控"}
-for code in watch_codes:
-    item=next((x for x in rows if str(first(x,["Code","股票代號","證券代號"]))==code),None)
-    if item:
-        data["market"]["watchlist"].append({"code":code,"name":watch_names[code],
-          "close":num(first(item,["ClosingPrice","收盤價"])),
-          "change":num(first(item,["Change","漲跌價差"]))})
-
-# One-month daily OHLC history for the six tracked stocks.
-# Fetch the current and previous calendar month to retain about 22 trading sessions.
-from zoneinfo import ZoneInfo
-taipei_now=datetime.now(timezone.utc).astimezone(ZoneInfo("Asia/Taipei"))
-months=[]
-for offset in (1,0):
-    y=taipei_now.year; m=taipei_now.month-offset
-    if m==0: y-=1; m=12
-    months.append(f"{y}{m:02d}01")
-history_codes=["2330","2454","2317","2308","3711"]
-history_names={"2330":"台積電","2454":"聯發科","2317":"鴻海","2308":"台達電","3711":"日月光投控"}
-old_history={}
-try:
-    old_history=(previous_data.get("market",{}).get("history") or {})
-except Exception:
-    pass
-history={}
-for code in history_codes:
-    points_by_date={}
+# One-month OHLC history. Retain previous valid series per ticker on any failure.
+taipei_now = NOW.astimezone(ZoneInfo("Asia/Taipei"))
+months = []
+for offset in (1, 0):
+    year, month = taipei_now.year, taipei_now.month - offset
+    if month <= 0:
+        year, month = year - 1, month + 12
+    months.append(f"{year}{month:02d}01")
+history_codes = {"2330": "台積電", "2454": "聯發科", "2317": "鴻海", "2308": "台達電", "3711": "日月光投控"}
+old_history = data["market"].get("history", {})
+new_history = {}
+for code, name in history_codes.items():
+    points_by_date = {}
     try:
         for month_date in months:
-            url=f"https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date={month_date}&stockNo={code}"
-            response=S.get(url,timeout=25)
-            response.raise_for_status()
-            payload=response.json()
-            if payload.get("stat")!="OK":
+            url = f"https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date={month_date}&stockNo={code}"
+            payload = get_json(url)
+            if payload.get("stat") != "OK":
                 continue
-            for row in payload.get("data",[]):
-                if len(row)<7: continue
-                raw_date=str(row[0]).strip()
-                match=re.match(r"^(\d{2,3})/(\d{1,2})/(\d{1,2})$",raw_date)
-                if not match: continue
-                year=int(match.group(1))+1911
-                day=f"{year:04d}-{int(match.group(2)):02d}-{int(match.group(3)):02d}"
-                values=[num(row[i]) for i in (3,4,5,6)]
+            for row in payload.get("data", []):
+                if len(row) < 7:
+                    continue
+                match = re.fullmatch(r"(\d{2,3})/(\d{1,2})/(\d{1,2})", str(row[0]).strip())
+                if not match:
+                    continue
+                day = f"{int(match.group(1)) + 1911:04d}-{int(match.group(2)):02d}-{int(match.group(3)):02d}"
+                values = [num(row[i]) for i in (3, 4, 5, 6)]
                 if all(v is not None for v in values):
-                    points_by_date[day]={"date":day,"open":values[0],"high":values[1],"low":values[2],"close":values[3]}
-            time.sleep(0.25)
-        points=sorted(points_by_date.values(),key=lambda x:x["date"])[-22:]
-        if len(points)>=5:
-            history[code]={"name":history_names[code],"data":points}
-        elif code in old_history and len(old_history[code].get("data",[]))>=5:
-            history[code]=old_history[code]
-            print("Keeping previous valid history for",code)
+                    point = {"date": day, "open": values[0], "high": values[1], "low": values[2], "close": values[3]}
+                    if valid_ohlc(point):
+                        points_by_date[day] = point
+            time.sleep(0.2)
+        points = sorted(points_by_date.values(), key=lambda p: p["date"])[-22:]
+        if len(points) >= 5:
+            new_history[code] = {"name": name, "data": points}
+        elif code in old_history and valid_history({code: old_history[code]}):
+            new_history[code] = old_history[code]
+            errors.append(f"{code} OHLC 不足，保留舊資料")
         else:
-            print("Insufficient historical rows for",code,len(points))
-    except Exception as e:
-        print("Historical OHLC error:",code,e)
-        if code in old_history and len(old_history[code].get("data",[]))>=5:
-            history[code]=old_history[code]
-if history:
-    data["market"]["history"]=history
-elif old_history:
-    data["market"]["history"]=old_history
+            errors.append(f"{code} OHLC 資料不足")
+    except Exception as exc:
+        if code in old_history and valid_history({code: old_history[code]}):
+            new_history[code] = old_history[code]
+        errors.append(f"{code} OHLC: {exc}")
+if new_history:
+    data["market"]["history"] = new_history
+    data["market"]["history_updated_at"] = NOW_ISO
+    success.append("TWSE OHLC history")
 
-# TWSE weighted index: use the documented field names, never positional numeric guessing.
+# TWSE weighted index, guarded against missing or malformed values.
 try:
-    payload=get_json("https://openapi.twse.com.tw/v1/exchangeReport/MI_INDEX")
-    rows=payload if isinstance(payload,list) else []
-    row=next((x for x in rows if str(x.get("指數","")).strip() in ("發行量加權股價指數","發行量加權股價指數(臺灣證券交易所)")),None)
-    if row:
-        close=num(row.get("收盤指數"))
-        points=num(row.get("漲跌點數"))
-        sign=str(row.get("漲跌","")).strip()
-        change=(-points if sign=="-" else points if sign=="+" else None) if points is not None else None
-        # Guard against malformed or mismatched index rows.
-        if close is not None and close >= 5000:
-            data["market"]["index"]={"close":close,"change":change}
-        else:
-            print("TWSE index row rejected as implausible:",row)
-except Exception as e: print("TWSE index error:",e)
+    payload = get_json("https://openapi.twse.com.tw/v1/exchangeReport/MI_INDEX")
+    rows = payload if isinstance(payload, list) else []
+    row = next((x for x in rows if str(x.get("指數", "")).strip() in ("發行量加權股價指數", "發行量加權股價指數(臺灣證券交易所)")), None)
+    if not row:
+        raise ValueError("weighted index row not found")
+    close = num(row.get("收盤指數"))
+    points = num(row.get("漲跌點數"))
+    sign = str(row.get("漲跌", "")).strip()
+    change = -points if sign == "-" and points is not None else points if sign == "+" and points is not None else None
+    if close is None or close < 5000:
+        raise ValueError("implausible index close")
+    data["market"]["index"] = {"close": close, "change": change}
+    data["market"]["index_updated_at"] = NOW_ISO
+    success.append("TWSE weighted index")
+except Exception as exc:
+    errors.append("TWSE weighted index: " + str(exc))
 
-# Gold spot and USD/TWD exchange rate
+# Gold spot and FX are independent inputs: preserve each last-good value if one fails.
+gold = data["gold"]
 try:
-    g=get_json("https://api.gold-api.com/price/XAU")
-    fx=get_json("https://open.er-api.com/v6/latest/USD")
-    price=num(g.get("price")); rate=num(fx.get("rates",{}).get("TWD"))
-    if price and rate:
-        data["gold"]={"usd_oz":price,"usd_twd":rate,"twd_g":price*rate/31.1034768,
-                      "updated_at":g.get("updatedAt",""),
-                      "fx_updated_at":fx.get("time_last_update_utc",""),
-                      "fx_next_update_at":fx.get("time_next_update_utc",""),
-                      "fx_provider":fx.get("provider","ExchangeRate-API")}
-except Exception as e: print("Gold/FX error:",e)
+    g = get_json("https://api.gold-api.com/price/XAU")
+    price = num(g.get("price"))
+    if price is None or not 100 <= price <= 20000:
+        raise ValueError("implausible spot gold price")
+    gold["usd_oz"] = price
+    gold["updated_at"] = g.get("updatedAt") or NOW_ISO
+    success.append("gold spot")
+except Exception as exc:
+    errors.append("gold spot: " + str(exc))
+try:
+    fx = get_json("https://open.er-api.com/v6/latest/USD")
+    rate = num(fx.get("rates", {}).get("TWD"))
+    if rate is None or not 10 <= rate <= 100:
+        raise ValueError("implausible USD/TWD rate")
+    gold["usd_twd"] = rate
+    gold["fx_updated_at"] = fx.get("time_last_update_utc", NOW_ISO)
+    gold["fx_next_update_at"] = fx.get("time_next_update_utc", "")
+    gold["fx_provider"] = fx.get("provider", "ExchangeRate-API")
+    success.append("USD/TWD FX")
+except Exception as exc:
+    errors.append("USD/TWD FX: " + str(exc))
+if num(gold.get("usd_oz")) and num(gold.get("usd_twd")):
+    gold["twd_g"] = num(gold["usd_oz"]) * num(gold["usd_twd"]) / 31.1034768
+data["gold"] = gold
 
-# 3-month historical COMEX gold futures series (Yahoo chart endpoint).
-# This is explicitly labeled futures, not spot, to avoid conflating the two.
+# COMEX futures history is deliberately separate from spot.
 try:
-    hist=get_json("https://query1.finance.yahoo.com/v8/finance/chart/GC=F?range=3mo&interval=1d")
-    result=hist.get("chart",{}).get("result") or []
-    if result:
-        q=result[0]; closes=(q.get("indicators",{}).get("quote") or [{}])[0].get("close") or []
-        stamps=q.get("timestamp") or []
-        data["gold"]["history"]=[{"date":datetime.fromtimestamp(t,timezone.utc).strftime("%m-%d"),"price":round(float(v),2)} for t,v in zip(stamps,closes) if v is not None]
-        data["gold"]["history_label"]="COMEX 黃金期貨近 3 個月（非現貨）"
-except Exception as e: print("Gold history error:",e)
-data["news"]["world"],data["news"]["world_updated_at"]=parse_rss("https://news.google.com/rss/search?q=%E5%9C%8B%E9%9A%9B+OR+%E7%BE%8E%E5%9C%8B+OR+%E6%AD%90%E6%B4%B2+OR+%E4%B8%AD%E6%9D%B1+OR+%E6%97%A5%E6%9C%AC+OR+%E4%B8%AD%E5%9C%8B&hl=zh-TW&gl=TW&ceid=TW:zh-Hant", preferred_sources=["Reuters","BBC","Associated Press","AFP","Al Jazeera","The Guardian","DW","NHK"])
-data["news"]["taiwan"],data["news"]["taiwan_updated_at"]=parse_rss("https://news.google.com/rss?hl=zh-TW&gl=TW&ceid=TW:zh-Hant")
-data["news"]["technology"],data["news"]["technology_updated_at"]=parse_rss("https://news.google.com/rss/search?q=AI+OR+%E5%8D%8A%E5%B0%8E%E9%AB%94+OR+NVIDIA+OR+%E5%8F%B0%E7%A9%8D%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant")
-if existing_ai_summaries:
-    data["ai_summaries"] = existing_ai_summaries
-Path("data.json").write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding="utf-8")
-print("Wrote data.json",data["generated_at"])
+    hist = get_json("https://query1.finance.yahoo.com/v8/finance/chart/GC=F?range=3mo&interval=1d")
+    results = hist.get("chart", {}).get("result") or []
+    if not results:
+        raise ValueError("Yahoo chart returned no result")
+    result = results[0]
+    closes = (result.get("indicators", {}).get("quote") or [{}])[0].get("close") or []
+    stamps = result.get("timestamp") or []
+    series = [{"date": datetime.fromtimestamp(stamp, timezone.utc).strftime("%Y-%m-%d"), "price": round(float(value), 2)}
+              for stamp, value in zip(stamps, closes) if value is not None and float(value) > 0]
+    if len(series) < 5:
+        raise ValueError("insufficient futures history")
+    gold["history"] = series
+    gold["history_label"] = "COMEX 黃金期貨近 3 個月（非現貨）"
+    gold["history_updated_at"] = NOW_ISO
+    success.append("COMEX futures history")
+except Exception as exc:
+    errors.append("COMEX futures history: " + str(exc))
+data["gold"] = gold
+
+# News is sorted by publication time, newest first. Keep previous items on feed failure.
+feeds = {
+    "world": "https://news.google.com/rss/search?q=%E5%9C%8B%E9%9A%9B+OR+%E7%BE%8E%E5%9C%8B+OR+%E6%AD%90%E6%B4%B2+OR+%E4%B8%AD%E6%9D%B1+OR+%E6%97%A5%E6%9C%AC+OR+%E4%B8%AD%E5%9C%8B&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "taiwan": "https://news.google.com/rss?hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "technology": "https://news.google.com/rss/search?q=AI+OR+%E5%8D%8A%E5%B0%8E%E9%AB%94+OR+NVIDIA+OR+%E5%8F%B0%E7%A9%8D%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+}
+for category, url in feeds.items():
+    try:
+        items = parse_rss(url)
+        if not items:
+            raise ValueError("feed contained no usable items")
+        data["news"][category] = items
+        data["news"][category + "_updated_at"] = NOW_ISO
+        success.append(category + " news")
+    except Exception as exc:
+        errors.append(category + " news: " + str(exc) + "；保留上一版有效資料")
+
+# Preserve AI summaries verbatim; they are maintained by a separate workflow.
+if isinstance(previous.get("ai_summaries"), dict):
+    data["ai_summaries"] = previous["ai_summaries"]
+
+data["generated_at"] = NOW_ISO
+data["status"] = ("資料更新完成" if not errors else "部分來源更新異常，已保留可用舊資料") + f"；成功 {len(success)} 項，異常 {len(errors)} 項"
+data["source_health"] = {
+    "checked_at": NOW_ISO,
+    "successful": success,
+    "warnings": errors
+}
+
+# Validate before atomic replacement. Never leave a truncated JSON file.
+serialized = json.dumps(data, ensure_ascii=False, indent=2, allow_nan=False)
+json.loads(serialized)
+temp_path = DATA_PATH.with_suffix(".json.tmp")
+temp_path.write_text(serialized + "\n", encoding="utf-8")
+temp_path.replace(DATA_PATH)
+print(json.dumps({"generated_at": NOW_ISO, "success": success, "warnings": errors}, ensure_ascii=False))
