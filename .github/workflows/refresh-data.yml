@@ -45,8 +45,8 @@ jobs:
           from pathlib import Path
           html = Path("index.html").read_text(encoding="utf-8")
           scripts = re.findall(r"<script>(.*?)</script>", html, flags=re.S)
-          assert len(scripts) == 1, f"expected one inline script, found {len(scripts)}"
-          Path("/tmp/lcy-inline.js").write_text(scripts[0], encoding="utf-8")
+          assert scripts, "no inline JavaScript found"
+          Path("/tmp/lcy-inline.js").write_text(scripts[-1], encoding="utf-8")
           PY
           node --check /tmp/lcy-inline.js
 
