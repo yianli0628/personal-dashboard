@@ -31,8 +31,8 @@ def parse_rss(url, limit=5, preferred_sources=None):
             source=item.find("source")
             src=(source.text or "").strip() if source is not None else "Google News"
             # Google News titles often append the publisher after a dash.
-            clean=re.sub(r"\\s+[-–—|]\\s+[^-–—|]{2,50}$","",title).strip()
-            key=re.sub(r"[^a-z0-9\\u4e00-\\u9fff]","",clean.lower())
+            clean=re.sub(r"\s+[-–—|]\s+[^-–—|]{2,50}$","",title).strip()
+            key=re.sub(r"[^a-z0-9\u4e00-\u9fff]","",clean.lower())
             if not title or not link or not key or key in seen_titles:
                 continue
             seen_titles.add(key)
