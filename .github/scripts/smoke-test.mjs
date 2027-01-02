@@ -44,6 +44,10 @@ try {
     }
   }
 
+  await page.locator('.layer-nav a[href="#aiAnalysis"]').click();
+  await page.locator("#aiAnalysis").waitFor({state:"visible"});
+  await page.locator('.layer-nav a[href="#marketHome"]').click();
+  await page.locator("#marketHome").waitFor({state:"visible"});
   const refresh = page.locator("#refreshBtn");
   await refresh.click();
   await page.waitForFunction(() => !document.querySelector("#refreshBtn")?.disabled, { timeout: 30000 });
