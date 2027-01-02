@@ -242,6 +242,8 @@ header p,#clock,footer,.meta{color:var(--muted)}
 .stock-tile{color:var(--text)}
 .stock-tile.selected{background:#e8ebe1;border-color:#7b8972;box-shadow:inset 0 0 0 1px #7b8972}
 .stock-tile:hover{border-color:#7b8972;transform:none}
+.quote-meta{display:block;min-width:0;margin-top:8px;color:var(--muted);font-size:11px;font-weight:400;line-height:1.5;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.quote-meta span{display:block}
 .market-foot span,.tag{background:#efeee6;color:#58654f;border-color:#dedfd3;border-radius:3px}
 .brief,.ai-summary{background:#eeeee6;border:1px solid #d9ddd0;border-radius:4px;box-shadow:none}
 .brief{border-left:3px solid #7b8972;padding:17px 19px}
@@ -320,7 +322,7 @@ li,#worldUpdated,#twUpdated,#techUpdated{border-color:var(--line)}
 <p class="note" id="globalStatus">等待來源更新。</p><p class="note"><a href="https://mis.taifex.com.tw/futures/" target="_blank" rel="noopener noreferrer">期交所官方台指期日／夜盤</a> · 期貨每日行情僅供參考，非即時；日／夜盤請查閱官方。</p>
 </section>
 <div class="dashboard-grid market-grid"><section class="card wide"><div class="bar"><h2>台股正式收盤行情 </h2><button class="btn" id="refreshBtn" type="button" onclick="loadData(true)">↻ 重新載入</button></div>
-<div class="market-hero"><div class="market-main"><div class="label">台積電（2330）</div><div class="value" id="stock">—</div><div class="change neutral" id="stockChange">等待資料</div><div class="market-sub"><span class="label">台股核心權值</span><span class="label">半導體龍頭</span></div></div><div class="market-main"><div class="label">台灣加權指數</div><div class="value" id="index">—</div><div class="change neutral" id="indexChange">等待資料</div><div class="market-sub"><span class="label">上市市場</span><span class="label">大盤指數</span></div></div></div><div class="market-section-title"><strong>科技與半導體觀察清單</strong><span class="label">選擇股票查看 K 線</span></div><div id="watchlist" class="market-cards"><div class="stock-tile muted">等待資料</div></div><p class="note" id="marketNote">追蹤台積電、半導體供應鏈、AI 與台股大盤。行情以可取得的最新官方／公開報價為準。</p></section>
+<div class="market-hero"><div class="market-main"><div class="label">台積電（2330）</div><div class="value" id="stock">—</div><div class="change neutral" id="stockChange">等待資料</div><div class="quote-meta" id="stockSourceTime">來源時間：等待資料</div><div class="market-sub"><span class="label">台股核心權值</span><span class="label">半導體龍頭</span></div></div><div class="market-main"><div class="label">台灣加權指數</div><div class="value" id="index">—</div><div class="change neutral" id="indexChange">等待資料</div><div class="quote-meta" id="indexSourceTime">來源時間：等待資料</div><div class="market-sub"><span class="label">上市市場</span><span class="label">大盤指數</span></div></div></div><div class="market-section-title"><strong>科技與半導體觀察清單</strong><span class="label">選擇股票查看 K 線</span></div><div id="watchlist" class="market-cards"><div class="stock-tile muted">等待資料</div></div><p class="note" id="marketNote">追蹤台積電、半導體供應鏈、AI 與台股大盤。行情以可取得的最新官方／公開報價為準。</p></section>
 <section class="card"><h2>黃金行情 </h2>
 <div class="metric"><div class="label">國際現貨金價（USD／盎司）</div><div class="value" id="goldUsd">—</div><div class="muted" id="goldTime">等待資料</div></div>
 <div style="height:10px"></div><div class="metric"><div class="label">換算新台幣（約／錢，1錢＝3.75克）</div><div class="value" id="goldTwdQian">—</div><div class="muted">依國際現貨金價及 USD/TWD 匯率換算</div></div><div style="height:10px"></div><div class="metric"><div class="label">換算新台幣（約／克）</div><div class="value" id="goldTwd">—</div><div class="muted" id="fxRate">等待匯率</div><div class="muted" id="fxTime">匯率更新時間：等待資料</div></div>
@@ -513,6 +515,23 @@ function renderSessionQuotes(live,global){
  e('globalStatus').textContent='全球參考非台股成交價；來源可能延遲，逐筆以原始報價時間為準。'+(global?.checked_at?' 查詢：'+formatTaipeiTime(global.checked_at):'');
 }
 
+function officialCloseDate(value){return typeof value==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(value)?value.replaceAll('-','/'):'';}
+function renderOfficialQuoteMeta(el, date, fetchedAt, close){
+ const known=close!=null&&Number.isFinite(Number(close))&&Number(close)>0&&officialCloseDate(date);
+ const source=document.createElement('span');
+ source.textContent='證交所｜'+(known?known+' 收盤':'收盤日期待確認');
+ const fetched=document.createElement('span');
+ fetched.textContent='資料抓取：'+(known&&fetchedAt&&Number.isFinite(Date.parse(fetchedAt))?formatTaipeiTime(fetchedAt):'暫無確認時間');
+ el.replaceChildren(source,fetched);
+}
+function watchlistOfficialDate(entry, market){
+ if(entry.code==='2330')return market?.date;
+ if(officialCloseDate(entry.date))return entry.date;
+ // The watchlist has no independent timestamp; confirm its batch date against the latest daily OHLC.
+ const latest=market?.history?.[entry.code]?.data?.at(-1);
+ return latest?.date===market?.date&&entry.close!=null&&Number(latest?.close)===Number(entry.close)?market.date:null;
+}
+
 async function loadData(manual=false){
 const btn=document.getElementById('refreshBtn');
 if(manual&&btn){btn.disabled=true;btn.textContent='讀取中…';}
@@ -520,6 +539,8 @@ if(manual)document.getElementById('status').textContent='正在重新讀取資�
 try{const r=await fetch('./data.json?ts='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('data.json 尚未產生');const d=await r.json();renderSessionQuotes(d.market?.live,d.market?.global);
 document.getElementById('stock').textContent=d.market?.stock?.close?fmt(d.market.stock.close):'—';setChange(document.getElementById('stockChange'),d.market?.stock?.change);
 document.getElementById('index').textContent=d.market?.index?.close?fmt(d.market.index.close,2):'—';setChange(document.getElementById('indexChange'),d.market?.index?.change);
+renderOfficialQuoteMeta(document.getElementById('stockSourceTime'),d.market?.date,d.market?.updated_at,d.market?.stock?.close);
+renderOfficialQuoteMeta(document.getElementById('indexSourceTime'),d.market?.index?.date,d.market?.index_updated_at,d.market?.index?.close);
 document.getElementById('marketDate').textContent='台股收盤日：'+(d.market?.date||'待確認');document.getElementById('marketNote').textContent='行情日期：'+(d.market?.date||'資料日期待確認')+'；加權指數日期：'+(d.market?.index?.date||'未確認')+'；資料來源：臺灣證券交易所公開資料。';
 document.getElementById('goldUsd').textContent=d.gold?.usd_oz?'US$ '+fmt(d.gold.usd_oz):'—';
 document.getElementById('goldTwd').textContent=d.gold?.twd_g?'NT$ '+fmt(d.gold.twd_g):'—';
@@ -536,7 +557,7 @@ setNewsStatus('twUpdated',d.news?.taiwan_status,d.news?.taiwan_updated_at);
 setNewsStatus('techUpdated',d.news?.technology_status,d.news?.technology_updated_at);
 const wl=document.getElementById('watchlist');wl.innerHTML='';
 const tracked=[{code:'2330',name:'台積電',close:d.market?.stock?.close,change:d.market?.stock?.change},...(d.market?.watchlist||[])];
-tracked.forEach(x=>{const tile=document.createElement('button');tile.type='button';tile.className='stock-tile';tile.dataset.code=x.code;tile.style.textAlign='left';tile.style.width='100%';tile.addEventListener('click',()=>{selectedStock=x.code;selectedCandleIndex=-1;navigatePage("deepAnalysis");});const name=document.createElement('div');name.className='stock-name';name.textContent=x.name;const ticker=document.createElement('div');ticker.className='ticker';ticker.textContent=x.code;const price=document.createElement('div');price.className='stock-price';price.textContent=x.close==null?'—':fmt(x.close);const ch=document.createElement('div');ch.className='change '+(Number(x.change)>0?'up':Number(x.change)<0?'down':'neutral');ch.textContent=x.change==null?'漲跌資料暫缺':((Number(x.change)>0?'+':'')+fmt(x.change));tile.append(name,ticker,price,ch);wl.append(tile);});
+tracked.forEach(x=>{const tile=document.createElement('button');tile.type='button';tile.className='stock-tile';tile.dataset.code=x.code;tile.style.textAlign='left';tile.style.width='100%';tile.addEventListener('click',()=>{selectedStock=x.code;selectedCandleIndex=-1;navigatePage("deepAnalysis");});const name=document.createElement('div');name.className='stock-name';name.textContent=x.name;const ticker=document.createElement('div');ticker.className='ticker';ticker.textContent=x.code;const price=document.createElement('div');price.className='stock-price';price.textContent=x.close==null?'—':fmt(x.close);const ch=document.createElement('div');ch.className='change '+(Number(x.change)>0?'up':Number(x.change)<0?'down':'neutral');ch.textContent=x.change==null?'漲跌資料暫缺':((Number(x.change)>0?'+':'')+fmt(x.change));const meta=document.createElement('div');meta.className='quote-meta';renderOfficialQuoteMeta(meta,watchlistOfficialDate(x,d.market),d.market?.updated_at,x.close);tile.append(name,ticker,price,ch,meta);wl.append(tile);});
 if(!wl.children.length)wl.innerHTML='<div class="stock-tile muted">觀察清單資料暫缺，請稍後重新整理。</div>';
 setupStockChart(d.market?.history||{});drawComparison();
 document.getElementById('goldHistoryLabel').textContent=d.gold?.history_label||'黃金歷史走勢資料暫缺';

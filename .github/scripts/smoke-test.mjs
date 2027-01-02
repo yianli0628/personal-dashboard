@@ -52,6 +52,23 @@ try {
   await refresh.click();
   await page.waitForFunction(() => !document.querySelector("#refreshBtn")?.disabled, { timeout: 30000 });
 
+  // Check source-date and retrieval-time labels next to each formal closing quote.
+  const verifyQuoteMeta = async () => {
+    const metas = page.locator("#stockSourceTime, #indexSourceTime, #watchlist .stock-tile[data-code] .quote-meta");
+    const expected = 2 + await page.locator("#watchlist .stock-tile[data-code]").count();
+    if (await metas.count() !== expected) throw new Error("Missing per-card source/time label");
+    for (const meta of await metas.all()) {
+      if (!(await meta.isVisible())) throw new Error("Quote source/time label is hidden");
+      const label = await meta.innerText();
+      if (!label.includes("證交所") || !label.includes("資料抓取：")) throw new Error("Quote source/time label is incomplete: " + label);
+      if (!label.includes("收盤日期待確認") && !/\d{4}\/\d{2}\/\d{2} 收盤/.test(label)) throw new Error("Closing date label has invalid format: " + label);
+      if (!(await meta.evaluate(el => el.scrollWidth <= el.clientWidth + 1))) throw new Error("Quote source/time label overflows its card");
+    }
+  };
+  await verifyQuoteMeta();
+  await page.setViewportSize({ width: 390, height: 844 });
+  await verifyQuoteMeta();
+
   if (pageErrors.length) throw new Error("Browser JavaScript errors: " + pageErrors.join(" | "));
 
   console.log(JSON.stringify({
@@ -61,6 +78,7 @@ try {
     stock_value: stockValue,
     stock_selection: "passed",
     manual_refresh: "passed",
+    quote_source_time_desktop_and_mobile: "passed",
     browser_page_errors: pageErrors.length
   }, null, 2));
 } finally {
