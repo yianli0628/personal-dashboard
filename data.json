@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:38:03Z",
+  "generated_at": "2027-01-02T06:38:29Z",
   "status": "資料更新完成；成功 9 項，異常 0 項",
   "market": {
     "watchlist": [
@@ -835,15 +835,15 @@
       "close": 38835.27,
       "change": -240.64
     },
-    "updated_at": "2027-01-02T06:38:03Z",
-    "history_updated_at": "2027-01-02T06:38:03Z",
-    "index_updated_at": "2027-01-02T06:38:03Z"
+    "updated_at": "2027-01-02T06:38:29Z",
+    "history_updated_at": "2027-01-02T06:38:29Z",
+    "index_updated_at": "2027-01-02T06:38:29Z"
   },
   "gold": {
     "usd_oz": 3577.629883,
     "usd_twd": 33.182384,
     "twd_g": 3816.7530064542843,
-    "updated_at": "2027-01-02T06:38:01Z",
+    "updated_at": "2027-01-02T06:38:31Z",
     "fx_updated_at": "Sat, 02 Jan 2027 00:02:31 +0000",
     "fx_next_update_at": "Sun, 03 Jan 2027 00:14:21 +0000",
     "fx_provider": "https://www.exchangerate-api.com",
@@ -1106,7 +1106,7 @@
       }
     ],
     "history_label": "COMEX 黃金期貨近 3 個月（非現貨）",
-    "history_updated_at": "2027-01-02T06:38:03Z"
+    "history_updated_at": "2027-01-02T06:38:29Z"
   },
   "news": {
     "world": [
@@ -1135,13 +1135,13 @@
         "published": "2027-01-02 06:22 UTC"
       },
       {
-        "title": "美國三度退出教科文組織 欠聯合國逾7.5億會費 - udn",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFByNEZVeTdHRzJZT010eXpmMlBsWFNLazBwUGdob3RsYjJHMDU0QXpqb3IyS28zWWxrMDdmSnpFeVN4SnpRMEFROXpGTGg0UHduc1BwMXdpbFNlUVRPZnpqV0Q0TkFDbDJkM0VPdm9BR0xYTWFGY3JYWmZGZw?oc=5",
-        "source": "udn",
-        "published": "2027-01-02 06:19 UTC"
+        "title": "美國AI產業迎來政治震撼彈！準眾議院議長傑佛瑞斯要求暫停先進AI模型開發科技巨頭面臨新國會監管壓力 - 放言Fount Media",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBURThRZjRhUkc1OFEwanhkUUdrbjFLUklobFY0ZzdoN2o5aTU2c01Bb0RfQURDX2t5VFgyMmR5bzI3ZmswNTJYSXlDVHZ2RFpoSlE?oc=5",
+        "source": "放言Fount Media",
+        "published": "2027-01-02 06:22 UTC"
       }
     ],
-    "world_updated_at": "2027-01-02T06:38:03Z",
+    "world_updated_at": "2027-01-02T06:38:29Z",
     "taiwan": [
       {
         "title": "習近平新年賀詞 冀台灣同胞參與「兩岸和平發展」學者：對台論述轉趨「懷柔」 - BBC",
@@ -1174,7 +1174,7 @@
         "published": "2027-01-02 06:20 UTC"
       }
     ],
-    "taiwan_updated_at": "2027-01-02T06:38:03Z",
+    "taiwan_updated_at": "2027-01-02T06:38:29Z",
     "technology": [
       {
         "title": "開源 AI 編碼工具 Paseo 用戶突破 3 萬 創辦人揭 2027 年輕量化藍圖 - Yahoo股市",
@@ -1207,24 +1207,24 @@
         "published": "2027-01-02 06:25 UTC"
       }
     ],
-    "technology_updated_at": "2027-01-02T06:38:03Z",
+    "technology_updated_at": "2027-01-02T06:38:29Z",
     "world_status": {
-      "checked_at": "2027-01-02T06:38:03Z",
-      "updated_at": "2027-01-02T06:38:03Z",
+      "checked_at": "2027-01-02T06:38:29Z",
+      "updated_at": "2027-01-02T06:38:29Z",
       "source": "Google News RSS",
       "stale": false,
       "warning": ""
     },
     "taiwan_status": {
-      "checked_at": "2027-01-02T06:38:03Z",
-      "updated_at": "2027-01-02T06:38:03Z",
+      "checked_at": "2027-01-02T06:38:29Z",
+      "updated_at": "2027-01-02T06:38:29Z",
       "source": "Google News RSS",
       "stale": false,
       "warning": ""
     },
     "technology_status": {
-      "checked_at": "2027-01-02T06:38:03Z",
-      "updated_at": "2027-01-02T06:38:03Z",
+      "checked_at": "2027-01-02T06:38:29Z",
+      "updated_at": "2027-01-02T06:38:29Z",
       "source": "Google News RSS",
       "stale": false,
       "warning": ""
@@ -1329,7 +1329,7 @@
   },
   "schema_version": 2,
   "source_health": {
-    "checked_at": "2027-01-02T06:38:03Z",
+    "checked_at": "2027-01-02T06:38:29Z",
     "successful": [
       "TWSE daily prices",
       "TWSE OHLC history",
