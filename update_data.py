@@ -203,10 +203,10 @@ try:
 except Exception as exc:
     errors.append("TWSE daily prices: " + str(exc))
 
-# One-month OHLC history. Retain previous valid series per ticker on any failure.
+# Up-to-12-month OHLC history. TWSE public endpoint limits available history; retain valid source data.
 taipei_now = NOW.astimezone(ZoneInfo("Asia/Taipei"))
 months = []
-for offset in range(24, -1, -1):
+for offset in range(12, -1, -1):
     year, month = taipei_now.year, taipei_now.month - offset
     if month <= 0:
         year, month = year - 1, month + 12
