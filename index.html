@@ -204,7 +204,7 @@ function aggregateStockPoints(points,range){
  const groups=[];
  points.forEach(p=>{
   const d=new Date(p.date+"T00:00:00Z"),key=range==="W"?(()=>{const x=new Date(d);x.setUTCDate(x.getUTCDate()-((x.getUTCDay()+6)%7));return x.toISOString().slice(0,10)})():p.date.slice(0,7);
-  let g=groups[groups.length-1];if(!g||g.key!==key){g={key,date:p.date,period_start:p.date,open:p.open,high:p.high,low:p.low,close:p.close,volume:p.volume||0};groups.push(g);}else{g.high=Math.max(g.high,p.high);g.low=Math.min(g.low,p.low);g.close=p.close;g.volume+=(p.volume||0);}
+  let g=groups[groups.length-1];if(!g||g.key!==key){g={key,date:p.date,period_start:p.date,open:p.open,high:p.high,low:p.low,close:p.close,volume:p.volume||0};groups.push(g);}else{g.high=Math.max(g.high,p.high);g.low=Math.min(g.low,p.low);g.close=p.close;g.date=p.date;g.volume+=(p.volume||0);}
  });
  return groups;
 }
@@ -263,8 +263,8 @@ function setupStockChart(history){
  if(!stockHistory[selectedStock])selectedStock=Object.keys(stockHistory)[0]||"2330";
  if(!Object.keys(stockHistory).length){tabs.textContent="歷史資料更新中";document.getElementById("stockChartStats").innerHTML="";document.getElementById("stockChartPeriod").textContent="目前尚無歷史資料";return;}
  drawStockCandles(selectedStock);
- document.querySelectorAll("[data-range]").forEach(b=>b.addEventListener("click",()=>{stockRange=b.dataset.range;selectedCandleIndex=-1;drawStockCandles(selectedStock);}));
- document.querySelectorAll("[data-ma]").forEach(b=>b.addEventListener("change",()=>drawStockCandles(selectedStock)));
+ document.querySelectorAll("[data-range]").forEach(b=>b.onclick=()=>{stockRange=b.dataset.range;selectedCandleIndex=-1;drawStockCandles(selectedStock);});
+ document.querySelectorAll("[data-ma]").forEach(b=>b.onchange=()=>drawStockCandles(selectedStock));
 }
 function renderAiOverview(item){
  const el=document.getElementById('aiOverview');if(!el)return;el.innerHTML='';
