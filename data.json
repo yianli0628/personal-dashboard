@@ -10199,71 +10199,27 @@
   },
   "ai_summaries": {
     "market": {
-      "analyzed_at": "2027-01-02 22:53 Asia/Taipei",
-      "fact": "1/2為週末休市，最近台股12/31正式收盤：加權38,835.27、台積電2,150元；海外最近參考費半跌1.60%。中研院12/29預測2027年台灣實質GDP成長7.16%，主計總處11/27預測6.51%。台積電1/14法說。",
-      "analysis": "AI相關需求支撐出口與資本支出展望，但中東港口停運、晶片出口政策及美國利率使估值風險上升。週一宜觀察正式成交、權值股與類股廣度，而非由 GDP 預測直接推算股價。",
-      "caveat": "台股及海外行情為已標註的最近交易資料，非1/2即時價格。經濟成長率為預測，台指期自動來源暫缺。",
+      "analyzed_at": "2027-01-03 00:52 Asia/Taipei",
+      "fact": "台股1/3休市；12/31正式收盤加權38,835.27、台積電2,150元。央行公布12/31銀行間美元兌台幣收33.088；海外最近參考費半跌1.60%。中央社1/2訪談指出，台股外資持有規模擴大，資產配置變化可能加大匯率波動。",
+      "analysis": "週一宜同時檢視台股成交、外資流動及美元匯率；股市承壓時若外資匯出，可能放大匯市波動，惟並非必然同向。聯準會會議紀要亦指出AI投資速度與企業獲利預期曾壓抑科技估值。",
+      "caveat": "台股與央行匯率是12/31收盤；Yahoo參考匯價33.114與資料檔換算匯率33.182384有不同來源和基準，非新的銀行間成交；台指期自動資料暫缺。",
       "sources": [
         {
-          "name": "中央研究院",
-          "title": "2027年臺灣經濟情勢總展望",
-          "url": "https://www.sinica.edu.tw/tw/news_content/55/4117",
-          "published_at": "2026-12-29"
-        },
-        {
-          "name": "行政院主計總處",
-          "title": "2026年第3季經濟成長及2027年展望",
-          "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236908",
-          "published_at": "2026-11-27"
+          "name": "中央銀行",
+          "title": "新臺幣／美元銀行間收盤匯率",
+          "url": "https://www.cbc.gov.tw/tw/lp-645-1.html09/",
+          "published_at": "2026-12-31"
         },
         {
           "name": "中央社",
-          "title": "AI續撐2027年經濟成長：投資效益和資安風險",
-          "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
+          "title": "2027年首季新台幣匯率展望",
+          "url": "https://www.cna.com.tw/news/afe/202701020040.aspx",
           "published_at": "2027-01-02"
         },
         {
-          "name": "台積電",
-          "title": "2026 Q4 營運報告及法說會日期",
-          "url": "https://investor.tsmc.com/chinese/quarterly-results/2026/q4",
-          "published_at": "未標示發布日期"
-        },
-        {
-          "name": "QatarEnergy",
-          "title": "港口營運暫停公告",
-          "url": "https://www.qatarenergy.qa/en/MediaCenter/Pages/newsdetails.aspx?ItemId=3934",
-          "published_at": "2027-01-02"
-        },
-        {
-          "name": "Reuters",
-          "title": "中東港口營運與能源供應風險",
-          "url": "https://www.reuters.com/world/middle-east/middle-east-ports-order-vessels-leave-after-iran-threats-2027-01-02/",
-          "published_at": "2027-01-02"
-        }
-      ]
-    },
-    "gold": {
-      "analyzed_at": "2027-01-02 22:53 Asia/Taipei",
-      "fact": "22:35資料檔列現貨參考US$3,577.63/盎司，美元兌台幣33.182384（匯率來源1/2更新），折合NT$3,816.75/克、NT$14,312.82/錢。QatarEnergy公告暫停港口營運；聯準會12月會議利率目標為4.00%–4.25%。",
-      "analysis": "能源供應不確定性可增加避險需求，但能源通膨若推升利率及美元，可能提高持有無息黃金的機會成本。兩種力量並存；台幣匯率亦會改變台幣金價。",
-      "caveat": "資料抓取時間不是實際成交時間；換算為參考，非銀樓買賣報價。週末不能據此推定下次開盤價格。",
-      "sources": [
-        {
-          "name": "QatarEnergy",
-          "title": "港口營運暫停公告",
-          "url": "https://www.qatarenergy.qa/en/MediaCenter/Pages/newsdetails.aspx?ItemId=3934",
-          "published_at": "2027-01-02"
-        },
-        {
-          "name": "Reuters",
-          "title": "中東港口營運與能源供應風險",
-          "url": "https://www.reuters.com/world/middle-east/middle-east-ports-order-vessels-leave-after-iran-threats-2027-01-02/",
-          "published_at": "2027-01-02"
-        },
-        {
-          "name": "Reuters",
-          "title": "國際油價與供應風險",
-          "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+          "name": "中央社",
+          "title": "台股市值與外匯市場深度",
+          "url": "https://www.cna.com.tw/news/afe/202701020023.aspx",
           "published_at": "2027-01-02"
         },
         {
@@ -10271,14 +10227,58 @@
           "title": "2026年12月FOMC會議紀要",
           "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
           "published_at": "2026-12-30"
+        },
+        {
+          "name": "台積電",
+          "title": "2026年第四季法說會",
+          "url": "https://investor.tsmc.com/english/quarterly-results/2026/q4",
+          "published_at": "未標示發布日期"
+        }
+      ]
+    },
+    "gold": {
+      "analyzed_at": "2027-01-03 00:52 Asia/Taipei",
+      "fact": "00:37資料檔列現貨參考US$3,577.63/盎司，依資料檔美元兌台幣33.182384換算NT$3,816.75/克、NT$14,312.82/錢。央行正式12/31匯率33.088；中東港口營運暫停，華爾街日報指出亞洲及歐洲冬季天然氣供給風險。",
+      "analysis": "供應不確定性可能提高黃金避險需求，但能源通膨也可能延長高利率及美元強勢，增加持有黃金機會成本。台幣貶值時，美元金價不變亦會推高台幣換算價。",
+      "caveat": "資料檔抓取時間不是成交時間；匯率來源不同、非銀樓牌價；週末休市，不能據此預測下次開盤價。",
+      "sources": [
+        {
+          "name": "QatarEnergy",
+          "title": "港口營運暫停公告",
+          "url": "https://www.qatarenergy.qa/en/MediaCenter/Pages/newsdetails.aspx?ItemId=3934",
+          "published_at": "2027-01-02"
+        },
+        {
+          "name": "華爾街日報",
+          "title": "中東局勢使全球天然氣供應再受考驗",
+          "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/renewed-war-puts-global-gas-markets-back-on-edge-oL1oOUqWClNoZ0zJj5UV",
+          "published_at": "2027-01-02"
+        },
+        {
+          "name": "Reuters",
+          "title": "中東港口營運及能源運輸風險",
+          "url": "https://www.reuters.com/world/middle-east/middle-east-ports-order-vessels-leave-after-iran-threats-2027-01-02/",
+          "published_at": "2027-01-02"
+        },
+        {
+          "name": "美國聯準會",
+          "title": "2026年12月FOMC會議紀要",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+          "published_at": "2026-12-30"
+        },
+        {
+          "name": "中央銀行",
+          "title": "新臺幣／美元銀行間收盤匯率",
+          "url": "https://www.cbc.gov.tw/tw/lp-645-1.html09/",
+          "published_at": "2026-12-31"
         }
       ]
     },
     "world": {
-      "analyzed_at": "2027-01-02 22:53 Asia/Taipei",
-      "fact": "QatarEnergy 1/2發布港口營運暫停公告；Reuters同日核對並報導波斯灣能源運輸受影響的風險。國際油品基準市場週末休市，Reuters引述價格預期並非正式結算行情。",
-      "analysis": "實際港口作業暫停比單純地緣風險預期更直接，若影響延長，可能使亞洲LNG與原油供應、運費及企業能源成本承壓；影響程度仍取決於復運及替代供應能力。",
-      "caveat": "未能確認實際供給缺口與持續時間，不將場外參考或分析師預測當市場收盤。",
+      "analyzed_at": "2027-01-03 00:52 Asia/Taipei",
+      "fact": "QatarEnergy 1/2公告暫停兩港營運，Reuters核對報導；華爾街日報1/2最新分析指出，天然氣供給復甦面臨新壓力。中央社1/1報導12/31布倫特期貨收每桶US$90.33、WTI US$80.87。",
+      "analysis": "冬季天然氣需求使運輸中斷可能更快反映在亞洲、歐洲替代採購成本。油價去年已大幅波動，企業面對的是既有成本壓力疊加新的供應不確定性。",
+      "caveat": "油價屬12/31正式期貨收盤，非週末即時報價；目前未證實新的實際供貨缺口或復運時間。",
       "sources": [
         {
           "name": "QatarEnergy",
@@ -10288,47 +10288,53 @@
         },
         {
           "name": "Reuters",
-          "title": "中東港口營運與能源供應風險",
+          "title": "中東港口營運及能源運輸風險",
           "url": "https://www.reuters.com/world/middle-east/middle-east-ports-order-vessels-leave-after-iran-threats-2027-01-02/",
           "published_at": "2027-01-02"
         },
         {
-          "name": "Reuters",
-          "title": "國際油價與供應風險",
-          "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+          "name": "華爾街日報",
+          "title": "中東局勢使全球天然氣供應再受考驗",
+          "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/renewed-war-puts-global-gas-markets-back-on-edge-oL1oOUqWClNoZ0zJj5UV",
           "published_at": "2027-01-02"
+        },
+        {
+          "name": "中央社",
+          "title": "2026年國際原油期貨年度漲幅",
+          "url": "https://www.cna.com.tw/news/afe/202701010017.aspx",
+          "published_at": "2027-01-01"
         }
       ]
     },
     "taiwan": {
-      "analyzed_at": "2027-01-02 22:53 Asia/Taipei",
-      "fact": "中央社1/2整理各研究機構2027年經濟預測，指出AI投資效益、出口政策及資安是重要變數。中研院原始報告預測2027年GDP成長7.16%，主計總處為6.51%，台積電公告1/14 14:00法說會、1/4–13緘默。",
-      "analysis": "台灣企業獲利不僅取決於AI需求總量，也受資本支出持續性、成本與出口管制實施細節影響。國際能源供應不確定性亦可能影響進口成本；需等正式數據確認。",
-      "caveat": "機構預測並非已實現GDP。未有新證據證實台積電特定客戶報價或本週新成交。",
+      "analyzed_at": "2027-01-03 00:52 Asia/Taipei",
+      "fact": "央行12/31美元兌台幣正式收盤33.088。中央社1/2引述經濟學家，指出台股市值擴張、外匯市場深度及外資資金流是穩匯的重要議題；經濟部長12/29表示AI訂單仍有需求，新出口限制可能增加查核責任。",
+      "analysis": "企業面臨匯率、能源進口及合規三項成本變數。台幣偏弱可能增加以美元計價的進口成本，但不同產業因外幣營收與避險程度不同，毛利影響不一。",
+      "caveat": "匯率展望與部長產業看法均非保證；等待週一實際市場資料及企業正式公告。",
       "sources": [
         {
+          "name": "中央銀行",
+          "title": "新臺幣／美元銀行間收盤匯率",
+          "url": "https://www.cbc.gov.tw/tw/lp-645-1.html09/",
+          "published_at": "2026-12-31"
+        },
+        {
           "name": "中央社",
-          "title": "AI續撐2027年經濟成長：投資效益和資安風險",
-          "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
+          "title": "2027年首季新台幣匯率展望",
+          "url": "https://www.cna.com.tw/news/afe/202701020040.aspx",
           "published_at": "2027-01-02"
         },
         {
-          "name": "中央研究院",
-          "title": "2027年臺灣經濟情勢總展望",
-          "url": "https://www.sinica.edu.tw/tw/news_content/55/4117",
+          "name": "中央社",
+          "title": "台股市值與外匯市場深度",
+          "url": "https://www.cna.com.tw/news/afe/202701020023.aspx",
+          "published_at": "2027-01-02"
+        },
+        {
+          "name": "中央社",
+          "title": "經濟部長談新制與台灣訂單",
+          "url": "https://www.cna.com.tw/news/afe/202612290033.aspx",
           "published_at": "2026-12-29"
-        },
-        {
-          "name": "行政院主計總處",
-          "title": "2026年第3季經濟成長及2027年展望",
-          "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236908",
-          "published_at": "2026-11-27"
-        },
-        {
-          "name": "台積電",
-          "title": "2026 Q4 營運報告及法說會日期",
-          "url": "https://investor.tsmc.com/chinese/quarterly-results/2026/q4",
-          "published_at": "未標示發布日期"
         },
         {
           "name": "QatarEnergy",
@@ -10339,57 +10345,57 @@
       ]
     },
     "technology": {
-      "analyzed_at": "2027-01-02 22:53 Asia/Taipei",
-      "fact": "Reuters報導美國對中國先進AI晶片及設備限制法案進展；中央社1/2引述國內展望，指出既有資料中心訂單有能見度，但新申請和雲端業者投資計畫仍需觀察。另報導低軌衛星與太空算力新興布局。",
-      "analysis": "短期既有訂單與長期新增資本支出須分開。出口限制或使部分地區客戶採購路徑改變；太空算力屬新興布局，不代表已新增可確認的大額營收。台積電1/14展望可提供較直接的驗證。",
-      "caveat": "法案細節仍需正式實施規則與企業公告，太空算力商業化、成本和訂單時間未明。",
+      "analyzed_at": "2027-01-03 00:52 Asia/Taipei",
+      "fact": "中央社1/2援引Reuters報導美國先進AI晶片出口管制新法已生效，實施規則仍待追蹤。NVIDIA先前正式公告與三星電機、揖斐電、欣興等擴大基板及封裝測試合作；中央社1/1報導韓媒提出潛在投資規模。",
+      "analysis": "供應鏈擴產可降低單一供應來源風險，但政策與新增資料中心投資仍可能影響產能利用率。應以正式訂單、投資支出與台積電1/14法說驗證，而非將媒體報導金額直接計入台廠收入。",
+      "caveat": "新法生效為媒體報導，尚未核實全部實施細節；韓媒投資金額未由企業本輪正式確認，不能視為已落地。",
       "sources": [
         {
+          "name": "中央社",
+          "title": "美國加強先進AI晶片出口限制",
+          "url": "https://www.cna.com.tw/news/aopl/202701020104.aspx",
+          "published_at": "2027-01-02"
+        },
+        {
           "name": "Reuters",
-          "title": "美國對中先進晶片限制法案進展",
+          "title": "先進晶片出口限制及美中貿易緊張",
           "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
           "published_at": "2027-01-01"
         },
         {
-          "name": "Reuters",
-          "title": "中國半導體設備依賴與出口限制",
-          "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
-          "published_at": "2026-12-31"
+          "name": "NVIDIA",
+          "title": "全球供應鏈產能擴張公告",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout",
+          "published_at": "2026-10（公告月份）"
         },
         {
           "name": "中央社",
-          "title": "AI續撐2027年經濟成長：投資效益和資安風險",
-          "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
-          "published_at": "2027-01-02"
+          "title": "韓媒報導AI封裝基板合作布局",
+          "url": "https://www.cna.com.tw/news/afe/202701013003.aspx",
+          "published_at": "2027-01-01"
         },
         {
-          "name": "中央研究院",
-          "title": "2027年臺灣經濟情勢總展望",
-          "url": "https://www.sinica.edu.tw/tw/news_content/55/4117",
+          "name": "中央社",
+          "title": "經濟部長談新制與台灣訂單",
+          "url": "https://www.cna.com.tw/news/afe/202612290033.aspx",
           "published_at": "2026-12-29"
         },
         {
-          "name": "中央社",
-          "title": "太空資料中心與低軌衛星市場展望",
-          "url": "https://www.cna.com.tw/news/afe/202701020099.aspx",
-          "published_at": "2027-01-02"
-        },
-        {
           "name": "台積電",
-          "title": "2026 Q4 營運報告及法說會日期",
-          "url": "https://investor.tsmc.com/chinese/quarterly-results/2026/q4",
+          "title": "2026年第四季法說會",
+          "url": "https://investor.tsmc.com/english/quarterly-results/2026/q4",
           "published_at": "未標示發布日期"
         }
       ]
     },
     "overview": {
-      "analyzed_at": "2027-01-02 22:53 Asia/Taipei",
-      "fact": "22:35資料檔正常更新；台股週末休市，維持12/31正式收盤。QatarEnergy正式公告暫停港口營運，Reuters已核對；台灣AI需求支持經濟預測，但出口限制與投資效益仍不確定。",
-      "key_events": "1. QatarEnergy公告港口作業暫停，能源運輸風險由預期轉為部分實際作業中止。2. 中央社1/2整理台灣經濟展望；中研院及主計總處分別預測2027年成長7.16%、6.51%。3. Reuters報導美國先進晶片出口限制法案進展。4. 台積電1/14法說、Fed下次會議1/26–27。",
-      "cross_market_links": "能源供應受阻可能透過進口成本及通膨影響台灣製造與AI資料中心；若利率與美元偏強，科技估值與美元金價可能面臨壓力，避險需求則可能支持黃金。AI投資延續能支撐半導體接單，但出口政策及投資報酬率影響新增需求。",
-      "market_implications": "週一以正式台股成交、海外油價與美元實際走勢驗證風險，而非以週末價格預期推算漲跌。觀察成本是否傳導到企業毛利、AI業者資本支出是否調整，及台積電法說提供哪些新資訊。",
-      "watchlist": "1. 港口復運、LNG與油價正式交易。2. 1/4台股開市六標的報價、外資流量。3. 1/14台積電法說及企業公告。4. 1/26–27聯準會會議；晶片限制實施細節與雲端資本支出。",
-      "caveat": "週末台股無有效當日成交；海外延遲資料、台指期自動來源暫缺。港口作業暫停不等於已知供給損失，GDP與市場傳導皆不保證結果。非個人化投資建議。",
+      "analyzed_at": "2027-01-03 00:52 Asia/Taipei",
+      "fact": "00:37行情資料更新，台股1/3休市、12/31收盤維持有效。1/2中東港口停運已由官方及媒體交叉核對，天然氣供應重新面臨壓力；央行正式年末匯率33.088，另有晶片出口新制及封裝供應鏈布局新報導。",
+      "key_events": "1. QatarEnergy港口停運，華爾街日報最新報導冬季天然氣風險。2. 央行年末匯率33.088，中央社訪談指出外資流動及匯市深度問題。3. 中央社援引Reuters稱美國晶片出口新法生效；NVIDIA先前已公告多地供應鏈擴產。4. 台積電1/14法說。",
+      "cross_market_links": "能源供應受限可能提高進口及企業營運成本，若推升通膨及利率預期，科技估值承壓；外資若調整台股部位，美元兌台幣波動也可能放大台幣金價及部分製造成本。AI供應鏈擴產代表企業規劃，不能直接證明需求或盈利已實現。",
+      "market_implications": "以週一正式交易檢驗油氣、美元與台股的實際反應，不把週末事件直接換算為漲跌。觀察新管制對新增訂單、合規費用及資本支出影響；台積電法說是下一項直接公司資訊。",
+      "watchlist": "1. 港口復運、亞洲LNG與國際油價正式交易。2. 1/4台股六標的成交、外資交易與正式台幣匯率。3. AI出口新法實施規則及供應鏈公司公告。4. 1/14台積電法說、Fed下一次會議。",
+      "caveat": "台股週末無盤中成交，全球參考有延遲，台指期自動來源暫缺。官方銀行間匯率與網站換算匯率分屬不同來源；未確認新的供給缺口及企業新增訂單。非投資建議。",
       "sources": [
         {
           "name": "QatarEnergy",
@@ -10399,57 +10405,75 @@
         },
         {
           "name": "Reuters",
-          "title": "中東港口營運與能源供應風險",
+          "title": "中東港口營運及能源運輸風險",
           "url": "https://www.reuters.com/world/middle-east/middle-east-ports-order-vessels-leave-after-iran-threats-2027-01-02/",
           "published_at": "2027-01-02"
         },
         {
-          "name": "Reuters",
-          "title": "國際油價與供應風險",
-          "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+          "name": "華爾街日報",
+          "title": "中東局勢使全球天然氣供應再受考驗",
+          "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/renewed-war-puts-global-gas-markets-back-on-edge-oL1oOUqWClNoZ0zJj5UV",
           "published_at": "2027-01-02"
         },
         {
           "name": "中央社",
-          "title": "AI續撐2027年經濟成長：投資效益和資安風險",
-          "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
-          "published_at": "2027-01-02"
-        },
-        {
-          "name": "中央研究院",
-          "title": "2027年臺灣經濟情勢總展望",
-          "url": "https://www.sinica.edu.tw/tw/news_content/55/4117",
-          "published_at": "2026-12-29"
-        },
-        {
-          "name": "行政院主計總處",
-          "title": "2026年第3季經濟成長及2027年展望",
-          "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236908",
-          "published_at": "2026-11-27"
-        },
-        {
-          "name": "Reuters",
-          "title": "美國對中先進晶片限制法案進展",
-          "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
+          "title": "2026年國際原油期貨年度漲幅",
+          "url": "https://www.cna.com.tw/news/afe/202701010017.aspx",
           "published_at": "2027-01-01"
         },
         {
-          "name": "Reuters",
-          "title": "中國半導體設備依賴與出口限制",
-          "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
+          "name": "中央銀行",
+          "title": "新臺幣／美元銀行間收盤匯率",
+          "url": "https://www.cbc.gov.tw/tw/lp-645-1.html09/",
           "published_at": "2026-12-31"
         },
         {
-          "name": "台積電",
-          "title": "2026 Q4 營運報告及法說會日期",
-          "url": "https://investor.tsmc.com/chinese/quarterly-results/2026/q4",
-          "published_at": "未標示發布日期"
+          "name": "中央社",
+          "title": "台股市值與外匯市場深度",
+          "url": "https://www.cna.com.tw/news/afe/202701020023.aspx",
+          "published_at": "2027-01-02"
+        },
+        {
+          "name": "中央社",
+          "title": "2027年首季新台幣匯率展望",
+          "url": "https://www.cna.com.tw/news/afe/202701020040.aspx",
+          "published_at": "2027-01-02"
         },
         {
           "name": "美國聯準會",
           "title": "2026年12月FOMC會議紀要",
           "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
           "published_at": "2026-12-30"
+        },
+        {
+          "name": "中央社",
+          "title": "美國加強先進AI晶片出口限制",
+          "url": "https://www.cna.com.tw/news/aopl/202701020104.aspx",
+          "published_at": "2027-01-02"
+        },
+        {
+          "name": "Reuters",
+          "title": "先進晶片出口限制及美中貿易緊張",
+          "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "NVIDIA",
+          "title": "全球供應鏈產能擴張公告",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout",
+          "published_at": "2026-10（公告月份）"
+        },
+        {
+          "name": "中央社",
+          "title": "韓媒報導AI封裝基板合作布局",
+          "url": "https://www.cna.com.tw/news/afe/202701013003.aspx",
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "台積電",
+          "title": "2026年第四季法說會",
+          "url": "https://investor.tsmc.com/english/quarterly-results/2026/q4",
+          "published_at": "未標示發布日期"
         }
       ]
     }
