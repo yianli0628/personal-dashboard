@@ -194,7 +194,7 @@ h1{font-size:clamp(25px,5vw,36px);color:#172333;letter-spacing:-.045em}
  header{padding-top:23px} .meta{justify-content:flex-start;gap:4px 13px}
  .layer-nav>div{padding:0 12px}
  .workspace-section{margin-top:23px}
- .dashboard-grid,.market-grid,.news-grid{grid-template-columns:1fr;gap:12px}
+ .dashboard-grid,.market-grid,.news-grid{grid-template-columns:minmax(0,1fr);gap:12px}
  .market-grid>section:first-child,.market-grid>section:nth-child(2){grid-column:1}
  .card,section.card.wide:last-child{padding:15px}
  .market-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -244,6 +244,16 @@ header p,#clock,footer,.meta{color:var(--muted)}
 .stock-tile:hover{border-color:#7b8972;transform:none}
 .quote-meta{display:block;min-width:0;margin-top:8px;color:var(--muted);font-size:11px;font-weight:400;line-height:1.5;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
 .quote-meta span{display:block}
+/* Diagnostics must never expand the layout viewport on mobile (including encoded RSS URLs). */
+html,body{min-width:0;max-width:100%}
+header,main,footer,.layer-nav{width:100%;min-width:0}
+.workspace-section,.dashboard-grid,.news-grid,#dataStatus .card{min-width:0;max-width:100%}
+#updated,#sourceDiagnostics,#sourceDiagnosticList,#sourceDiagnosticList li{min-width:0;max-width:100%;overflow-wrap:anywhere;word-break:break-word}
+#sourceDiagnostics{margin-top:10px;font-size:12px;color:var(--muted)}
+#sourceDiagnostics[hidden]{display:none!important}
+#sourceDiagnostics summary{cursor:pointer;color:var(--blue);padding:8px 0}
+#sourceDiagnosticList{margin:4px 0 0;padding-left:18px;list-style:disc}
+#sourceDiagnosticList li{padding:6px 0;white-space:normal}
 .market-foot span,.tag{background:#efeee6;color:#58654f;border-color:#dedfd3;border-radius:3px}
 .brief,.ai-summary{background:#eeeee6;border:1px solid #d9ddd0;border-radius:4px;box-shadow:none}
 .brief{border-left:3px solid #7b8972;padding:17px 19px}
@@ -357,7 +367,7 @@ li,#worldUpdated,#twUpdated,#techUpdated{border-color:var(--line)}
 </section>
 <section class="card"><h2>股市觀察</h2><div id="aiMarket"></div></section><section class="card"><h2>黃金觀察</h2><div id="aiGold"></div></section><section class="card"><h2>國際局勢</h2><div id="aiWorld"></div></section><section class="card"><h2>台灣局勢</h2><div id="aiTaiwan"></div></section><section class="card"><h2>科技產業</h2><div id="aiTechnology"></div></section></div>
 </section>
-<section class="workspace-section" id="dataStatus" aria-label="資料來源與更新狀態"><div class="dashboard-grid"><section class="card wide"><h2>資料來源與更新狀態</h2><div class="muted" id="updated">尚未取得資料</div><p class="note">台股個股與加權指數：臺灣證券交易所（TWSE）官方公開資料，上市市場日收盤資料，非盤中即時報價。國際現貨黃金：Gold API；匯率：ExchangeRate-API（每日更新，非即時匯率）。黃金歷史線圖：Yahoo Finance 的 COMEX 黃金期貨 GC=F，非現貨。新聞：優先使用 Google News RSS；來源異常時改用 BBC 中文及中央社分類 RSS 備援。若新聞資料超過 6 小時未更新或來源抓取失敗，新聞區會明確標示沿用舊資料；標題與分類仍須讀者點入原文核對。資料更新排程：每 30 分鐘由 GitHub Actions 自動執行；網站頁面每 5 分鐘重新讀取資料檔，但不代表來源資料每 5 分鐘更新。自動排程可能因資料來源或執行狀況延遲，請以資料檔更新時間為準。此看板僅供資訊參考，不構成投資建議。匯率資料來源：<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">ExchangeRate-API</a>。</p></section>
+<section class="workspace-section" id="dataStatus" aria-label="資料來源與更新狀態"><div class="dashboard-grid"><section class="card wide"><h2>資料來源與更新狀態</h2><div class="muted" id="updated">尚未取得資料</div><details id="sourceDiagnostics" hidden><summary id="sourceDiagnosticSummary">詳細來源紀錄</summary><ul id="sourceDiagnosticList"></ul></details><p class="note">台股個股與加權指數：臺灣證券交易所（TWSE）官方公開資料，上市市場日收盤資料，非盤中即時報價。國際現貨黃金：Gold API；匯率：ExchangeRate-API（每日更新，非即時匯率）。黃金歷史線圖：Yahoo Finance 的 COMEX 黃金期貨 GC=F，非現貨。新聞：優先使用 Google News RSS；來源異常時改用 BBC 中文及中央社分類 RSS 備援。若新聞資料超過 6 小時未更新或來源抓取失敗，新聞區會明確標示沿用舊資料；標題與分類仍須讀者點入原文核對。資料更新排程：每 30 分鐘由 GitHub Actions 自動執行；網站頁面每 5 分鐘重新讀取資料檔，但不代表來源資料每 5 分鐘更新。自動排程可能因資料來源或執行狀況延遲，請以資料檔更新時間為準。此看板僅供資訊參考，不構成投資建議。匯率資料來源：<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">ExchangeRate-API</a>。</p></section>
 </div></section>
 </main><footer class="note" style="padding-bottom:25px">個人使用｜若資料來源暫時無法連線，畫面會保留最近一次成功更新的資料。<br><span>© 2027 LCY金融資訊網｜本網站之原創程式碼、版面設計及文字內容，未經授權不得重製、散布或改作。</span></footer>
 <script>
@@ -532,6 +542,15 @@ function watchlistOfficialDate(entry, market){
  return latest?.date===market?.date&&entry.close!=null&&Number(latest?.close)===Number(entry.close)?market.date:null;
 }
 
+function renderSourceDiagnostics(warnings){
+ const details=document.getElementById('sourceDiagnostics'),list=document.getElementById('sourceDiagnosticList');
+ const messages=Array.isArray(warnings)?warnings.map(w=>String(w)).filter(Boolean):[];
+ list.replaceChildren(...messages.map(message=>{const item=document.createElement('li');item.textContent=message;return item;}));
+ details.hidden=!messages.length;
+ if(!messages.length)details.open=false;
+ document.getElementById('sourceDiagnosticSummary').textContent='詳細來源紀錄（'+messages.length+' 項）';
+}
+
 async function loadData(manual=false){
 const btn=document.getElementById('refreshBtn');
 if(manual&&btn){btn.disabled=true;btn.textContent='讀取中…';}
@@ -563,9 +582,9 @@ setupStockChart(d.market?.history||{});drawComparison();
 document.getElementById('goldHistoryLabel').textContent=d.gold?.history_label||'黃金歷史走勢資料暫缺';
 drawGold(d.gold?.history||[]);document.getElementById('goldChart').dataset.points=JSON.stringify(d.gold?.history||[]);
 document.getElementById('updated').textContent='資料檔更新時間（台灣）：'+formatTaipeiTime(d.generated_at)+'；'+(d.status||'');
-const warnings=Array.isArray(d.source_health?.warnings)?d.source_health.warnings:[];const generated=Date.parse(d.generated_at||'');const stale=!Number.isFinite(generated)||(Date.now()-generated)>90*60*1000;document.getElementById('lastUpdate').textContent='資料更新：'+formatTaipeiTime(d.generated_at);document.getElementById('status').dataset.warning=String(warnings.length>0||stale);document.getElementById('status').textContent=warnings.length?'部分來源異常｜保留舊資料':stale?'資料檔更新延遲':manual?'重新讀取完成':'資料讀取成功';document.getElementById('status').title=warnings.join('；')||'資料檔載入成功';document.getElementById('updated').textContent+=warnings.length?'；來源警示：'+warnings.join('；'):'';
+const warnings=Array.isArray(d.source_health?.warnings)?d.source_health.warnings:[];const generated=Date.parse(d.generated_at||'');const stale=!Number.isFinite(generated)||(Date.now()-generated)>90*60*1000;document.getElementById('lastUpdate').textContent='資料更新：'+formatTaipeiTime(d.generated_at);document.getElementById('status').dataset.warning=String(warnings.length>0||stale);document.getElementById('status').textContent=warnings.length?'部分來源異常｜保留舊資料':stale?'資料檔更新延遲':manual?'重新讀取完成':'資料讀取成功';document.getElementById('status').title=warnings.join('；')||'資料檔載入成功';document.getElementById('updated').textContent+=warnings.length?'；來源警示 '+warnings.length+' 項，可展開查看詳細紀錄。':'';renderSourceDiagnostics(warnings);
 if(manual){document.getElementById('updated').textContent+='；本次手動讀取：'+new Date().toLocaleString('zh-TW',{timeZone:'Asia/Taipei',hour12:false});}
-}catch(e){document.getElementById('status').dataset.warning='true';document.getElementById('status').textContent='資料讀取失敗：'+e.message;document.getElementById('updated').textContent='本次讀取失敗；如有既有數據，以下保留最後一次成功讀取結果。請稍後再試。';}
+}catch(e){document.getElementById('status').dataset.warning='true';document.getElementById('status').textContent='資料讀取失敗：'+e.message;document.getElementById('updated').textContent='本次讀取失敗；如有既有數據，以下保留最後一次成功讀取結果。請稍後再試。';renderSourceDiagnostics([e.message||String(e)]);}
 finally{if(manual&&btn){btn.disabled=false;btn.textContent='↻ 重新載入';}}
 }
 function parseAnalysisTime(s){if(!s)return NaN;return Date.parse(String(s).replace(/^([0-9-]+) ([0-9:]+) Asia\/Taipei$/, "$1T$2+08:00"));}
