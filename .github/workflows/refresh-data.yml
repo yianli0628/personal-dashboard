@@ -8,7 +8,7 @@ on:
       - "test_market_quotes.py"
       - ".github/workflows/refresh-data.yml"
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "7,37 * * * *"
   workflow_dispatch:
 
 permissions:
