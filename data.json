@@ -10199,66 +10199,72 @@
   },
   "ai_summaries": {
     "market": {
-      "analyzed_at": "2027-01-02 19:52 Asia/Taipei",
-      "fact": "12/31台股正式收盤：加權38,835.27點（-240.64）、台積電2,150元（-25）。海外最近參考價：ADR 339.09美元（-0.67%）、費半9,339.92（-1.60%）。央行銀行間美元匯率33.088，與海外參考33.114不同。",
-      "analysis": "聯準會12月會議紀要反映能源與AI需求對物價的壓力，政策利率區間4.00–4.25%；台股新年度首日應分辨匯率、外資流向與產業訂單三個訊號，勿將海外年末下跌直接視為週一結果。",
-      "caveat": "週六休市，台指期自動資料暫缺；12/31台股數值及海外延遲參考均非即時。",
+      "analyzed_at": "2027-01-02 20:52 Asia/Taipei",
+      "fact": "台股1/2休市，12/31正式收盤加權38,835.27、台積電2,150元。海外費半最近參考下跌1.60%；韓國產業通商部公布2026年出口約1.193兆美元，年增約68%。台積電官網公告1/14法說會。",
+      "analysis": "韓國出口顯示AI相關需求與記憶體價格對出口值的拉動，但股價與估值仍受利率、能源價格、訂單能見度影響。台灣首個交易日可觀察台積電與其他半導體是否同向，以及漲跌是否伴隨外資流量變化。",
+      "caveat": "台股數值為休市前收盤，海外為延遲參考；台指期自動來源暫缺，非即時。",
       "sources": [
         {
-          "name": "美國聯準會",
-          "title": "2026年12月FOMC會議紀要",
-          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
-          "published_at": "2026-12-30"
-        },
-        {
-          "name": "中央銀行",
-          "title": "新臺幣/美元銀行間收盤匯率",
-          "url": "https://www.cbc.gov.tw/tw/lp-645-1-1-60.html",
-          "published_at": "2026-12-31"
-        },
-        {
-          "name": "中央社",
-          "title": "2027年首季新台幣難脫偏弱格局　AI前景成升貶關鍵",
-          "url": "https://www.cna.com.tw/news/afe/202701020040.aspx",
-          "published_at": "2027-01-02"
+          "name": "韓國產業通商部",
+          "title": "2026年12月及全年出口入動向",
+          "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?pageIndex=1&rowPageC=0&schClear=on&searchCategory=0&searchCondition=1",
+          "published_at": "2027-01-01"
         },
         {
           "name": "Reuters",
-          "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
-          "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
-          "published_at": "2027-01-02"
+          "title": "South Korea exports post best year in more than half a century on AI boom",
+          "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "台積電",
+          "title": "2026 Q4 營運報告",
+          "url": "https://investor.tsmc.com/chinese/quarterly-results/2026/q4",
+          "published_at": "未標示發布日期"
+        },
+        {
+          "name": "中央社",
+          "title": "台積電法說會1/14登場　聚焦營運展望與資本支出",
+          "url": "https://www.cna.com.tw/news/afe/202701010062.aspx",
+          "published_at": "2027-01-01"
         },
         {
           "name": "臺灣證券交易所",
           "title": "116年市場開休市日期",
           "url": "https://www.twse.com.tw/zh/trading/holiday.html",
           "published_at": "未標示發布日期"
+        },
+        {
+          "name": "Reuters",
+          "title": "國際油價及供應風險報導",
+          "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+          "published_at": "2027-01-02"
         }
       ]
     },
     "gold": {
-      "analyzed_at": "2027-01-02 19:52 Asia/Taipei",
-      "fact": "本輪資料檔現貨參考US$3,577.63/金衡盎司（19:07擷取），匯率33.182384為每日匯率；折合NT$3,816.75/克、NT$14,312.82/錢。12/31 COMEX期貨US$3,596.70/盎司。",
-      "analysis": "Reuters年末報導指出升息與美元偏強曾壓抑2026金價；新一輪能源不確定性未必只帶來金價上漲，若油價帶動實質利率及美元上升，可能抵銷部分避險需求。新台幣偏弱也可能使台幣金價與美元金價表現分歧。",
-      "caveat": "休市參考、現貨與期貨及銀行間匯率時間不同；換算不是實際銀樓賣價。",
+      "analyzed_at": "2027-01-02 20:52 Asia/Taipei",
+      "fact": "截至20:45自動資料，現貨參考US$3,577.63/盎司，匯率33.182384，折合NT$3,816.75/克、NT$14,312.82/錢。央行12/31銀行間收盤匯率33.088，並非上述換算來源。",
+      "analysis": "Reuters與AP所報中東局勢使能源供給風險增加；聯準會紀要曾指出能源價格對通膨的影響。若通膨推升利率或美元，黃金避險動能可能被部分抵銷。若台幣貶值，台幣金價可能相對抗跌。",
+      "caveat": "週末參考值及每日匯率非連續成交；期貨與現貨不同、換算非銀樓牌價。",
       "sources": [
         {
-          "name": "Reuters（Fidelity轉載）",
-          "title": "12月31日國際黃金市場報導",
-          "url": "https://www.fidelity.com/news/article/default/202612310027RTRSNEWSCOMBINED_L1N48603V_1",
-          "published_at": "2026-12-31"
+          "name": "Reuters",
+          "title": "國際油價及供應風險報導",
+          "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+          "published_at": "2027-01-02"
+        },
+        {
+          "name": "Associated Press",
+          "title": "中東局勢升溫報導",
+          "url": "https://apnews.com/article/d9b59bdb470d0c2389b49999b4b51876",
+          "published_at": "2027-01-02"
         },
         {
           "name": "美國聯準會",
           "title": "2026年12月FOMC會議紀要",
           "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
           "published_at": "2026-12-30"
-        },
-        {
-          "name": "Reuters",
-          "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
-          "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
-          "published_at": "2027-01-02"
         },
         {
           "name": "中央銀行",
@@ -10269,157 +10275,157 @@
       ]
     },
     "world": {
-      "analyzed_at": "2027-01-02 19:52 Asia/Taipei",
-      "fact": "Reuters和AP均確認中東局勢再度升溫，航運與能源供應風險增加。Reuters報導年末國際能源市場已反映部分不確定性。",
-      "analysis": "核心變數是實際供應、庫存及運輸成本，不是單憑事件強度推估油價。聯準會12月紀要已將能源市場尚未正常化列為通膨風險；若供應再受限，全球進口成本及金融條件面臨額外壓力。",
-      "caveat": "目前尚未核實最新實際供應減量；市場休市期間不能將報價預期當作正式成交。",
+      "analyzed_at": "2027-01-02 20:52 Asia/Taipei",
+      "fact": "韓國官方2026年進出口報告顯示，12月出口約1,413億美元，年增約103%；Reuters交叉核對增幅103.3%。中東局勢仍帶來能源運輸及庫存疑慮。",
+      "analysis": "兩種全球經濟訊號須同時考量：AI相關資本支出支撐亞洲部分出口，但能源成本上升和金融環境緊縮可能抑制其他產業需求。出口金額增長亦受單價影響，不能直接認定實體需求成長同比例。",
+      "caveat": "韓國排名是官方預估，最新實際能源流量尚未核實；週末場外價格非全球正式期貨收盤。",
       "sources": [
         {
+          "name": "韓國產業通商部",
+          "title": "2026年12月及全年出口入動向",
+          "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?pageIndex=1&rowPageC=0&schClear=on&searchCategory=0&searchCondition=1",
+          "published_at": "2027-01-01"
+        },
+        {
           "name": "Reuters",
-          "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+          "title": "South Korea exports post best year in more than half a century on AI boom",
+          "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "Reuters",
+          "title": "國際油價及供應風險報導",
           "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
           "published_at": "2027-01-02"
         },
         {
           "name": "Associated Press",
-          "title": "報導中東局勢再度升溫",
+          "title": "中東局勢升溫報導",
           "url": "https://apnews.com/article/d9b59bdb470d0c2389b49999b4b51876",
           "published_at": "2027-01-02"
-        },
-        {
-          "name": "美國聯準會",
-          "title": "2026年12月FOMC會議紀要",
-          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
-          "published_at": "2026-12-30"
         }
       ]
     },
     "taiwan": {
-      "analyzed_at": "2027-01-02 19:52 Asia/Taipei",
-      "fact": "央行資料確認12/31銀行間新台幣兌美元收33.088；中央社1/2報導外資流向及AI前景是首季匯市重要變數，另報導主要經濟預測機構對今年成長估5.9%至7.2%。",
-      "analysis": "AI出口增加可能帶來結匯需求，但海外投資、機器設備進口及外資撤出也可能增加美元需求。檢驗重點是外資淨買賣、出口接單與實際匯率是否同方向，而非單看GDP預測。",
-      "caveat": "首季匯率與GDP數字屬預測，不是保證；週末沒有新台股成交。",
+      "analyzed_at": "2027-01-02 20:52 Asia/Taipei",
+      "fact": "台積電公告1/14 14:00舉行第四季法說會，1/4–13為緘默期。中央社報導先進製程報價傳聞；台積電對特定價格不予評論。",
+      "analysis": "法說會將是核對2027年營運成長、資本支出、2奈米折舊與海外成本的主要時點。若先進製程需求強而售價改善，可能支撐毛利；但產能爬坡和海外廠成本有抵銷效果。",
+      "caveat": "報價傳聞及研究者估計未獲公司正式確認；勿將市場傳聞視為已公告營收。",
       "sources": [
         {
-          "name": "中央銀行",
-          "title": "新臺幣/美元銀行間收盤匯率",
-          "url": "https://www.cbc.gov.tw/tw/lp-645-1-1-60.html",
-          "published_at": "2026-12-31"
-        },
-        {
-          "name": "中央社",
-          "title": "2027年首季新台幣難脫偏弱格局　AI前景成升貶關鍵",
-          "url": "https://www.cna.com.tw/news/afe/202701020040.aspx",
-          "published_at": "2027-01-02"
-        },
-        {
-          "name": "中央社",
-          "title": "AI續撐2027年經濟成長　投資效益待檢驗與資安風險成變數",
-          "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
-          "published_at": "2027-01-02"
-        },
-        {
-          "name": "臺灣證券交易所",
-          "title": "116年市場開休市日期",
-          "url": "https://www.twse.com.tw/zh/trading/holiday.html",
+          "name": "台積電",
+          "title": "2026 Q4 營運報告",
+          "url": "https://investor.tsmc.com/chinese/quarterly-results/2026/q4",
           "published_at": "未標示發布日期"
+        },
+        {
+          "name": "中央社",
+          "title": "台積電法說會1/14登場　聚焦營運展望與資本支出",
+          "url": "https://www.cna.com.tw/news/afe/202701010062.aspx",
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "中央社",
+          "title": "傳明年先進製程漲價　台積電：與客戶合作提供價值",
+          "url": "https://www.cna.com.tw/news/afe/202612290042.aspx",
+          "published_at": "2026-12-29"
         }
       ]
     },
     "technology": {
-      "analyzed_at": "2027-01-02 19:52 Asia/Taipei",
-      "fact": "中央社與Via Satellite報導，FCC於2026年底核准Starcloud最高8.8萬枚低軌衛星的太空資料中心計畫。Reuters另報導投資者關注太空作為AI基礎設施延伸。",
-      "analysis": "地面資料中心面臨電力與建置限制，太空算力是長期替代或互補方向；短期仍須驗證散熱、傳輸、可靠性與成本。台灣光通訊、半導體及設備可能有長期需求機會，但現有地面訂單與新技術應分開估計。",
-      "caveat": "核准上限不等於已部署數量或採購訂單，未核實任何指定台灣公司新增營收。",
+      "analyzed_at": "2027-01-02 20:52 Asia/Taipei",
+      "fact": "韓國2026年半導體出口5,342億美元、年增208%，韓國官方與Reuters及中央社報導確認AI相關需求拉動出口。Reuters亦指出記憶體漲價使部分非AI電子產品需求受壓。",
+      "analysis": "記憶體營收增加可能由價格、品項組合與出貨量共同推動；台灣AI伺服器及先進封裝可觀察相關採購是否延續，手機及消費性電子則需觀察成本轉嫁與庫存。不能把記憶體價格與晶圓代工價格混為一談。",
+      "caveat": "韓國出口數據不等於台灣特定企業營收；先進製程價格未經台積電確認。",
       "sources": [
         {
-          "name": "中央社",
-          "title": "AI資料中心邁向太空　低軌衛星市場2027年持續擴張",
-          "url": "https://www.cna.com.tw/news/afe/202701020099.aspx",
-          "published_at": "2027-01-02"
-        },
-        {
-          "name": "Via Satellite",
-          "title": "FCC approves Starcloud orbital data center constellation",
-          "url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/",
-          "published_at": "2026-12-31"
+          "name": "韓國產業通商部",
+          "title": "2026年12月及全年出口入動向",
+          "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?pageIndex=1&rowPageC=0&schClear=on&searchCategory=0&searchCondition=1",
+          "published_at": "2027-01-01"
         },
         {
           "name": "Reuters",
-          "title": "Investors eye space as extension of AI infrastructure bets",
-          "url": "https://www.reuters.com/legal/government/investors-eye-space-extension-ai-infrastructure-bets-2026-12-30/",
-          "published_at": "2026-12-30"
+          "title": "South Korea exports post best year in more than half a century on AI boom",
+          "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
+          "published_at": "2027-01-01"
         },
         {
           "name": "中央社",
-          "title": "AI續撐2027年經濟成長　投資效益待檢驗與資安風險成變數",
-          "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
-          "published_at": "2027-01-02"
+          "title": "AI帶動韓國2026年出口首破1兆美元　估躍全球第4",
+          "url": "https://www.cna.com.tw/news/aopl/202701010073.aspx",
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "中央社",
+          "title": "傳明年先進製程漲價　台積電：與客戶合作提供價值",
+          "url": "https://www.cna.com.tw/news/afe/202612290042.aspx",
+          "published_at": "2026-12-29"
         }
       ]
     },
     "overview": {
-      "analyzed_at": "2027-01-02 19:52 Asia/Taipei",
-      "fact": "台股週末休市，最近正式收盤加權38,835.27、台積電2,150元。央行年末銀行間美元匯率33.088。國際能源風險升溫，聯準會維持抗通膨立場；太空資料中心取得新許可，AI算力投資出現長期新方向。",
-      "key_events": "1. Reuters、AP確認中東局勢升溫。2. 聯準會12月紀要指出能源與AI需求等因素可能延續物價壓力，政策利率4.00–4.25%。3. 央行銀行間收盤匯率33.088。4. 中央社與Via Satellite報導Starcloud取得最高8.8萬枚衛星部署許可。",
-      "cross_market_links": "能源供應壓力可能經由通膨及利率影響美元、黃金估值與台灣進口成本；科技出口與外資交易帶來相反的台幣資金流。AI基建電力需求也是能源與科技市場相互關聯的實例，太空算力的許可並不能證明短期地面建置需求改變。",
-      "market_implications": "若能源實際供應下降，關注成本與利率預期，而非逕自推斷股票或金價方向；若外資回流與出口接單改善，台幣匯率壓力可能減輕。太空AI計畫尚屬長期選項，需由實際部署與訂單確認。",
-      "watchlist": "1. 1/4台股開盤後六標的與外資流向。2. 油運、庫存、美元、實質利率與金價。3. 1/26–27聯準會會議。4. 雲端資本支出、資料中心電力及太空算力商用驗證。",
-      "caveat": "股市及全球參考價格均為休市前或延遲行情；台指期自動資料暫缺。AI與能源市場傳導是條件式推論，非投資建議。",
+      "analyzed_at": "2027-01-02 20:52 Asia/Taipei",
+      "fact": "20:45自動行情資料已更新，台股休市維持12/31正式收盤。韓國官方公布2026年出口首度突破1兆美元，AI和半導體帶動；台積電已公告1/14法說會。中東能源供給風險仍受關注。",
+      "key_events": "1. 韓國官方公布2026年出口1.193兆美元、年增約68%，半導體為主要動能。2. 台積電官網公告法說會時間，報價傳聞尚未獲正式確認。3. Reuters及AP報導能源供給與航運風險。4. 聯準會12月紀要顯示能源價格通膨壓力。",
+      "cross_market_links": "AI基建推動記憶體、運算及相關設備需求，但出口金額也受價格上升影響。能源成本可能影響台灣製造、運輸及資料中心；若推升通膨與利率，金融估值及美元金價會出現不同方向的力量。台幣匯率亦影響台幣黃金換算。",
+      "market_implications": "1/4開市後，檢驗科技股成交與外資流量，而不是直接用韓國出口幅度推估台股漲幅。1/14台積電實際營運、資本支出與毛利率展望更能釐清需求與成本。能源供給若未明顯縮減，價格風險預期亦可能改變。",
+      "watchlist": "1. 週一台股及海外正式開市行情。2. 油價、美元、實質利率與黃金。3. 台積電1/14法說會與正式營收公告。4. 韓國及台灣後續出口接單、記憶體合約價與實際AI投資。",
+      "caveat": "週末無當日台股有效成交；台指期自動參考暫缺。供應鏈傳導為分析推論，不能由新聞預測確定漲跌，不構成投資建議。",
       "sources": [
         {
-          "name": "美國聯準會",
-          "title": "2026年12月FOMC會議紀要",
-          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
-          "published_at": "2026-12-30"
-        },
-        {
-          "name": "中央銀行",
-          "title": "新臺幣/美元銀行間收盤匯率",
-          "url": "https://www.cbc.gov.tw/tw/lp-645-1-1-60.html",
-          "published_at": "2026-12-31"
-        },
-        {
-          "name": "中央社",
-          "title": "2027年首季新台幣難脫偏弱格局　AI前景成升貶關鍵",
-          "url": "https://www.cna.com.tw/news/afe/202701020040.aspx",
-          "published_at": "2027-01-02"
+          "name": "韓國產業通商部",
+          "title": "2026年12月及全年出口入動向",
+          "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?pageIndex=1&rowPageC=0&schClear=on&searchCategory=0&searchCondition=1",
+          "published_at": "2027-01-01"
         },
         {
           "name": "Reuters",
-          "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+          "title": "South Korea exports post best year in more than half a century on AI boom",
+          "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "中央社",
+          "title": "AI帶動韓國2026年出口首破1兆美元　估躍全球第4",
+          "url": "https://www.cna.com.tw/news/aopl/202701010073.aspx",
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "台積電",
+          "title": "2026 Q4 營運報告",
+          "url": "https://investor.tsmc.com/chinese/quarterly-results/2026/q4",
+          "published_at": "未標示發布日期"
+        },
+        {
+          "name": "中央社",
+          "title": "台積電法說會1/14登場　聚焦營運展望與資本支出",
+          "url": "https://www.cna.com.tw/news/afe/202701010062.aspx",
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "中央社",
+          "title": "傳明年先進製程漲價　台積電：與客戶合作提供價值",
+          "url": "https://www.cna.com.tw/news/afe/202612290042.aspx",
+          "published_at": "2026-12-29"
+        },
+        {
+          "name": "Reuters",
+          "title": "國際油價及供應風險報導",
           "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
           "published_at": "2027-01-02"
         },
         {
           "name": "Associated Press",
-          "title": "報導中東局勢再度升溫",
+          "title": "中東局勢升溫報導",
           "url": "https://apnews.com/article/d9b59bdb470d0c2389b49999b4b51876",
           "published_at": "2027-01-02"
         },
         {
-          "name": "中央社",
-          "title": "AI資料中心邁向太空　低軌衛星市場2027年持續擴張",
-          "url": "https://www.cna.com.tw/news/afe/202701020099.aspx",
-          "published_at": "2027-01-02"
-        },
-        {
-          "name": "Via Satellite",
-          "title": "FCC approves Starcloud orbital data center constellation",
-          "url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/",
-          "published_at": "2026-12-31"
-        },
-        {
-          "name": "Reuters",
-          "title": "Investors eye space as extension of AI infrastructure bets",
-          "url": "https://www.reuters.com/legal/government/investors-eye-space-extension-ai-infrastructure-bets-2026-12-30/",
+          "name": "美國聯準會",
+          "title": "2026年12月FOMC會議紀要",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
           "published_at": "2026-12-30"
-        },
-        {
-          "name": "臺灣證券交易所",
-          "title": "116年市場開休市日期",
-          "url": "https://www.twse.com.tw/zh/trading/holiday.html",
-          "published_at": "未標示發布日期"
         }
       ]
     }
