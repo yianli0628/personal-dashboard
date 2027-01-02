@@ -10199,65 +10199,71 @@
   },
   "ai_summaries": {
     "market": {
-      "analyzed_at": "2027-01-02 20:52 Asia/Taipei",
-      "fact": "台股1/2休市，12/31正式收盤加權38,835.27、台積電2,150元。海外費半最近參考下跌1.60%；韓國產業通商部公布2026年出口約1.193兆美元，年增約68%。台積電官網公告1/14法說會。",
-      "analysis": "韓國出口顯示AI相關需求與記憶體價格對出口值的拉動，但股價與估值仍受利率、能源價格、訂單能見度影響。台灣首個交易日可觀察台積電與其他半導體是否同向，以及漲跌是否伴隨外資流量變化。",
-      "caveat": "台股數值為休市前收盤，海外為延遲參考；台指期自動來源暫缺，非即時。",
+      "analyzed_at": "2027-01-02 22:53 Asia/Taipei",
+      "fact": "1/2為週末休市，最近台股12/31正式收盤：加權38,835.27、台積電2,150元；海外最近參考費半跌1.60%。中研院12/29預測2027年台灣實質GDP成長7.16%，主計總處11/27預測6.51%。台積電1/14法說。",
+      "analysis": "AI相關需求支撐出口與資本支出展望，但中東港口停運、晶片出口政策及美國利率使估值風險上升。週一宜觀察正式成交、權值股與類股廣度，而非由 GDP 預測直接推算股價。",
+      "caveat": "台股及海外行情為已標註的最近交易資料，非1/2即時價格。經濟成長率為預測，台指期自動來源暫缺。",
       "sources": [
         {
-          "name": "韓國產業通商部",
-          "title": "2026年12月及全年出口入動向",
-          "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?pageIndex=1&rowPageC=0&schClear=on&searchCategory=0&searchCondition=1",
-          "published_at": "2027-01-01"
+          "name": "中央研究院",
+          "title": "2027年臺灣經濟情勢總展望",
+          "url": "https://www.sinica.edu.tw/tw/news_content/55/4117",
+          "published_at": "2026-12-29"
         },
         {
-          "name": "Reuters",
-          "title": "South Korea exports post best year in more than half a century on AI boom",
-          "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
-          "published_at": "2027-01-01"
+          "name": "行政院主計總處",
+          "title": "2026年第3季經濟成長及2027年展望",
+          "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236908",
+          "published_at": "2026-11-27"
+        },
+        {
+          "name": "中央社",
+          "title": "AI續撐2027年經濟成長：投資效益和資安風險",
+          "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
+          "published_at": "2027-01-02"
         },
         {
           "name": "台積電",
-          "title": "2026 Q4 營運報告",
+          "title": "2026 Q4 營運報告及法說會日期",
           "url": "https://investor.tsmc.com/chinese/quarterly-results/2026/q4",
           "published_at": "未標示發布日期"
         },
         {
-          "name": "中央社",
-          "title": "台積電法說會1/14登場　聚焦營運展望與資本支出",
-          "url": "https://www.cna.com.tw/news/afe/202701010062.aspx",
-          "published_at": "2027-01-01"
-        },
-        {
-          "name": "臺灣證券交易所",
-          "title": "116年市場開休市日期",
-          "url": "https://www.twse.com.tw/zh/trading/holiday.html",
-          "published_at": "未標示發布日期"
+          "name": "QatarEnergy",
+          "title": "港口營運暫停公告",
+          "url": "https://www.qatarenergy.qa/en/MediaCenter/Pages/newsdetails.aspx?ItemId=3934",
+          "published_at": "2027-01-02"
         },
         {
           "name": "Reuters",
-          "title": "國際油價及供應風險報導",
-          "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+          "title": "中東港口營運與能源供應風險",
+          "url": "https://www.reuters.com/world/middle-east/middle-east-ports-order-vessels-leave-after-iran-threats-2027-01-02/",
           "published_at": "2027-01-02"
         }
       ]
     },
     "gold": {
-      "analyzed_at": "2027-01-02 20:52 Asia/Taipei",
-      "fact": "截至20:45自動資料，現貨參考US$3,577.63/盎司，匯率33.182384，折合NT$3,816.75/克、NT$14,312.82/錢。央行12/31銀行間收盤匯率33.088，並非上述換算來源。",
-      "analysis": "Reuters與AP所報中東局勢使能源供給風險增加；聯準會紀要曾指出能源價格對通膨的影響。若通膨推升利率或美元，黃金避險動能可能被部分抵銷。若台幣貶值，台幣金價可能相對抗跌。",
-      "caveat": "週末參考值及每日匯率非連續成交；期貨與現貨不同、換算非銀樓牌價。",
+      "analyzed_at": "2027-01-02 22:53 Asia/Taipei",
+      "fact": "22:35資料檔列現貨參考US$3,577.63/盎司，美元兌台幣33.182384（匯率來源1/2更新），折合NT$3,816.75/克、NT$14,312.82/錢。QatarEnergy公告暫停港口營運；聯準會12月會議利率目標為4.00%–4.25%。",
+      "analysis": "能源供應不確定性可增加避險需求，但能源通膨若推升利率及美元，可能提高持有無息黃金的機會成本。兩種力量並存；台幣匯率亦會改變台幣金價。",
+      "caveat": "資料抓取時間不是實際成交時間；換算為參考，非銀樓買賣報價。週末不能據此推定下次開盤價格。",
       "sources": [
         {
-          "name": "Reuters",
-          "title": "國際油價及供應風險報導",
-          "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+          "name": "QatarEnergy",
+          "title": "港口營運暫停公告",
+          "url": "https://www.qatarenergy.qa/en/MediaCenter/Pages/newsdetails.aspx?ItemId=3934",
           "published_at": "2027-01-02"
         },
         {
-          "name": "Associated Press",
-          "title": "中東局勢升溫報導",
-          "url": "https://apnews.com/article/d9b59bdb470d0c2389b49999b4b51876",
+          "name": "Reuters",
+          "title": "中東港口營運與能源供應風險",
+          "url": "https://www.reuters.com/world/middle-east/middle-east-ports-order-vessels-leave-after-iran-threats-2027-01-02/",
+          "published_at": "2027-01-02"
+        },
+        {
+          "name": "Reuters",
+          "title": "國際油價與供應風險",
+          "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
           "published_at": "2027-01-02"
         },
         {
@@ -10265,161 +10271,179 @@
           "title": "2026年12月FOMC會議紀要",
           "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
           "published_at": "2026-12-30"
-        },
-        {
-          "name": "中央銀行",
-          "title": "新臺幣/美元銀行間收盤匯率",
-          "url": "https://www.cbc.gov.tw/tw/lp-645-1-1-60.html",
-          "published_at": "2026-12-31"
         }
       ]
     },
     "world": {
-      "analyzed_at": "2027-01-02 20:52 Asia/Taipei",
-      "fact": "韓國官方2026年進出口報告顯示，12月出口約1,413億美元，年增約103%；Reuters交叉核對增幅103.3%。中東局勢仍帶來能源運輸及庫存疑慮。",
-      "analysis": "兩種全球經濟訊號須同時考量：AI相關資本支出支撐亞洲部分出口，但能源成本上升和金融環境緊縮可能抑制其他產業需求。出口金額增長亦受單價影響，不能直接認定實體需求成長同比例。",
-      "caveat": "韓國排名是官方預估，最新實際能源流量尚未核實；週末場外價格非全球正式期貨收盤。",
+      "analyzed_at": "2027-01-02 22:53 Asia/Taipei",
+      "fact": "QatarEnergy 1/2發布港口營運暫停公告；Reuters同日核對並報導波斯灣能源運輸受影響的風險。國際油品基準市場週末休市，Reuters引述價格預期並非正式結算行情。",
+      "analysis": "實際港口作業暫停比單純地緣風險預期更直接，若影響延長，可能使亞洲LNG與原油供應、運費及企業能源成本承壓；影響程度仍取決於復運及替代供應能力。",
+      "caveat": "未能確認實際供給缺口與持續時間，不將場外參考或分析師預測當市場收盤。",
       "sources": [
         {
-          "name": "韓國產業通商部",
-          "title": "2026年12月及全年出口入動向",
-          "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?pageIndex=1&rowPageC=0&schClear=on&searchCategory=0&searchCondition=1",
-          "published_at": "2027-01-01"
-        },
-        {
-          "name": "Reuters",
-          "title": "South Korea exports post best year in more than half a century on AI boom",
-          "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
-          "published_at": "2027-01-01"
-        },
-        {
-          "name": "Reuters",
-          "title": "國際油價及供應風險報導",
-          "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+          "name": "QatarEnergy",
+          "title": "港口營運暫停公告",
+          "url": "https://www.qatarenergy.qa/en/MediaCenter/Pages/newsdetails.aspx?ItemId=3934",
           "published_at": "2027-01-02"
         },
         {
-          "name": "Associated Press",
-          "title": "中東局勢升溫報導",
-          "url": "https://apnews.com/article/d9b59bdb470d0c2389b49999b4b51876",
+          "name": "Reuters",
+          "title": "中東港口營運與能源供應風險",
+          "url": "https://www.reuters.com/world/middle-east/middle-east-ports-order-vessels-leave-after-iran-threats-2027-01-02/",
+          "published_at": "2027-01-02"
+        },
+        {
+          "name": "Reuters",
+          "title": "國際油價與供應風險",
+          "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
           "published_at": "2027-01-02"
         }
       ]
     },
     "taiwan": {
-      "analyzed_at": "2027-01-02 20:52 Asia/Taipei",
-      "fact": "台積電公告1/14 14:00舉行第四季法說會，1/4–13為緘默期。中央社報導先進製程報價傳聞；台積電對特定價格不予評論。",
-      "analysis": "法說會將是核對2027年營運成長、資本支出、2奈米折舊與海外成本的主要時點。若先進製程需求強而售價改善，可能支撐毛利；但產能爬坡和海外廠成本有抵銷效果。",
-      "caveat": "報價傳聞及研究者估計未獲公司正式確認；勿將市場傳聞視為已公告營收。",
+      "analyzed_at": "2027-01-02 22:53 Asia/Taipei",
+      "fact": "中央社1/2整理各研究機構2027年經濟預測，指出AI投資效益、出口政策及資安是重要變數。中研院原始報告預測2027年GDP成長7.16%，主計總處為6.51%，台積電公告1/14 14:00法說會、1/4–13緘默。",
+      "analysis": "台灣企業獲利不僅取決於AI需求總量，也受資本支出持續性、成本與出口管制實施細節影響。國際能源供應不確定性亦可能影響進口成本；需等正式數據確認。",
+      "caveat": "機構預測並非已實現GDP。未有新證據證實台積電特定客戶報價或本週新成交。",
       "sources": [
         {
+          "name": "中央社",
+          "title": "AI續撐2027年經濟成長：投資效益和資安風險",
+          "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
+          "published_at": "2027-01-02"
+        },
+        {
+          "name": "中央研究院",
+          "title": "2027年臺灣經濟情勢總展望",
+          "url": "https://www.sinica.edu.tw/tw/news_content/55/4117",
+          "published_at": "2026-12-29"
+        },
+        {
+          "name": "行政院主計總處",
+          "title": "2026年第3季經濟成長及2027年展望",
+          "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236908",
+          "published_at": "2026-11-27"
+        },
+        {
           "name": "台積電",
-          "title": "2026 Q4 營運報告",
+          "title": "2026 Q4 營運報告及法說會日期",
           "url": "https://investor.tsmc.com/chinese/quarterly-results/2026/q4",
           "published_at": "未標示發布日期"
         },
         {
-          "name": "中央社",
-          "title": "台積電法說會1/14登場　聚焦營運展望與資本支出",
-          "url": "https://www.cna.com.tw/news/afe/202701010062.aspx",
-          "published_at": "2027-01-01"
-        },
-        {
-          "name": "中央社",
-          "title": "傳明年先進製程漲價　台積電：與客戶合作提供價值",
-          "url": "https://www.cna.com.tw/news/afe/202612290042.aspx",
-          "published_at": "2026-12-29"
+          "name": "QatarEnergy",
+          "title": "港口營運暫停公告",
+          "url": "https://www.qatarenergy.qa/en/MediaCenter/Pages/newsdetails.aspx?ItemId=3934",
+          "published_at": "2027-01-02"
         }
       ]
     },
     "technology": {
-      "analyzed_at": "2027-01-02 20:52 Asia/Taipei",
-      "fact": "韓國2026年半導體出口5,342億美元、年增208%，韓國官方與Reuters及中央社報導確認AI相關需求拉動出口。Reuters亦指出記憶體漲價使部分非AI電子產品需求受壓。",
-      "analysis": "記憶體營收增加可能由價格、品項組合與出貨量共同推動；台灣AI伺服器及先進封裝可觀察相關採購是否延續，手機及消費性電子則需觀察成本轉嫁與庫存。不能把記憶體價格與晶圓代工價格混為一談。",
-      "caveat": "韓國出口數據不等於台灣特定企業營收；先進製程價格未經台積電確認。",
+      "analyzed_at": "2027-01-02 22:53 Asia/Taipei",
+      "fact": "Reuters報導美國對中國先進AI晶片及設備限制法案進展；中央社1/2引述國內展望，指出既有資料中心訂單有能見度，但新申請和雲端業者投資計畫仍需觀察。另報導低軌衛星與太空算力新興布局。",
+      "analysis": "短期既有訂單與長期新增資本支出須分開。出口限制或使部分地區客戶採購路徑改變；太空算力屬新興布局，不代表已新增可確認的大額營收。台積電1/14展望可提供較直接的驗證。",
+      "caveat": "法案細節仍需正式實施規則與企業公告，太空算力商業化、成本和訂單時間未明。",
       "sources": [
         {
-          "name": "韓國產業通商部",
-          "title": "2026年12月及全年出口入動向",
-          "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?pageIndex=1&rowPageC=0&schClear=on&searchCategory=0&searchCondition=1",
+          "name": "Reuters",
+          "title": "美國對中先進晶片限制法案進展",
+          "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
           "published_at": "2027-01-01"
         },
         {
           "name": "Reuters",
-          "title": "South Korea exports post best year in more than half a century on AI boom",
-          "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
-          "published_at": "2027-01-01"
+          "title": "中國半導體設備依賴與出口限制",
+          "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
+          "published_at": "2026-12-31"
         },
         {
           "name": "中央社",
-          "title": "AI帶動韓國2026年出口首破1兆美元　估躍全球第4",
-          "url": "https://www.cna.com.tw/news/aopl/202701010073.aspx",
-          "published_at": "2027-01-01"
+          "title": "AI續撐2027年經濟成長：投資效益和資安風險",
+          "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
+          "published_at": "2027-01-02"
         },
         {
-          "name": "中央社",
-          "title": "傳明年先進製程漲價　台積電：與客戶合作提供價值",
-          "url": "https://www.cna.com.tw/news/afe/202612290042.aspx",
+          "name": "中央研究院",
+          "title": "2027年臺灣經濟情勢總展望",
+          "url": "https://www.sinica.edu.tw/tw/news_content/55/4117",
           "published_at": "2026-12-29"
+        },
+        {
+          "name": "中央社",
+          "title": "太空資料中心與低軌衛星市場展望",
+          "url": "https://www.cna.com.tw/news/afe/202701020099.aspx",
+          "published_at": "2027-01-02"
+        },
+        {
+          "name": "台積電",
+          "title": "2026 Q4 營運報告及法說會日期",
+          "url": "https://investor.tsmc.com/chinese/quarterly-results/2026/q4",
+          "published_at": "未標示發布日期"
         }
       ]
     },
     "overview": {
-      "analyzed_at": "2027-01-02 20:52 Asia/Taipei",
-      "fact": "20:45自動行情資料已更新，台股休市維持12/31正式收盤。韓國官方公布2026年出口首度突破1兆美元，AI和半導體帶動；台積電已公告1/14法說會。中東能源供給風險仍受關注。",
-      "key_events": "1. 韓國官方公布2026年出口1.193兆美元、年增約68%，半導體為主要動能。2. 台積電官網公告法說會時間，報價傳聞尚未獲正式確認。3. Reuters及AP報導能源供給與航運風險。4. 聯準會12月紀要顯示能源價格通膨壓力。",
-      "cross_market_links": "AI基建推動記憶體、運算及相關設備需求，但出口金額也受價格上升影響。能源成本可能影響台灣製造、運輸及資料中心；若推升通膨與利率，金融估值及美元金價會出現不同方向的力量。台幣匯率亦影響台幣黃金換算。",
-      "market_implications": "1/4開市後，檢驗科技股成交與外資流量，而不是直接用韓國出口幅度推估台股漲幅。1/14台積電實際營運、資本支出與毛利率展望更能釐清需求與成本。能源供給若未明顯縮減，價格風險預期亦可能改變。",
-      "watchlist": "1. 週一台股及海外正式開市行情。2. 油價、美元、實質利率與黃金。3. 台積電1/14法說會與正式營收公告。4. 韓國及台灣後續出口接單、記憶體合約價與實際AI投資。",
-      "caveat": "週末無當日台股有效成交；台指期自動參考暫缺。供應鏈傳導為分析推論，不能由新聞預測確定漲跌，不構成投資建議。",
+      "analyzed_at": "2027-01-02 22:53 Asia/Taipei",
+      "fact": "22:35資料檔正常更新；台股週末休市，維持12/31正式收盤。QatarEnergy正式公告暫停港口營運，Reuters已核對；台灣AI需求支持經濟預測，但出口限制與投資效益仍不確定。",
+      "key_events": "1. QatarEnergy公告港口作業暫停，能源運輸風險由預期轉為部分實際作業中止。2. 中央社1/2整理台灣經濟展望；中研院及主計總處分別預測2027年成長7.16%、6.51%。3. Reuters報導美國先進晶片出口限制法案進展。4. 台積電1/14法說、Fed下次會議1/26–27。",
+      "cross_market_links": "能源供應受阻可能透過進口成本及通膨影響台灣製造與AI資料中心；若利率與美元偏強，科技估值與美元金價可能面臨壓力，避險需求則可能支持黃金。AI投資延續能支撐半導體接單，但出口政策及投資報酬率影響新增需求。",
+      "market_implications": "週一以正式台股成交、海外油價與美元實際走勢驗證風險，而非以週末價格預期推算漲跌。觀察成本是否傳導到企業毛利、AI業者資本支出是否調整，及台積電法說提供哪些新資訊。",
+      "watchlist": "1. 港口復運、LNG與油價正式交易。2. 1/4台股開市六標的報價、外資流量。3. 1/14台積電法說及企業公告。4. 1/26–27聯準會會議；晶片限制實施細節與雲端資本支出。",
+      "caveat": "週末台股無有效當日成交；海外延遲資料、台指期自動來源暫缺。港口作業暫停不等於已知供給損失，GDP與市場傳導皆不保證結果。非個人化投資建議。",
       "sources": [
         {
-          "name": "韓國產業通商部",
-          "title": "2026年12月及全年出口入動向",
-          "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?pageIndex=1&rowPageC=0&schClear=on&searchCategory=0&searchCondition=1",
-          "published_at": "2027-01-01"
+          "name": "QatarEnergy",
+          "title": "港口營運暫停公告",
+          "url": "https://www.qatarenergy.qa/en/MediaCenter/Pages/newsdetails.aspx?ItemId=3934",
+          "published_at": "2027-01-02"
         },
         {
           "name": "Reuters",
-          "title": "South Korea exports post best year in more than half a century on AI boom",
-          "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
-          "published_at": "2027-01-01"
-        },
-        {
-          "name": "中央社",
-          "title": "AI帶動韓國2026年出口首破1兆美元　估躍全球第4",
-          "url": "https://www.cna.com.tw/news/aopl/202701010073.aspx",
-          "published_at": "2027-01-01"
-        },
-        {
-          "name": "台積電",
-          "title": "2026 Q4 營運報告",
-          "url": "https://investor.tsmc.com/chinese/quarterly-results/2026/q4",
-          "published_at": "未標示發布日期"
-        },
-        {
-          "name": "中央社",
-          "title": "台積電法說會1/14登場　聚焦營運展望與資本支出",
-          "url": "https://www.cna.com.tw/news/afe/202701010062.aspx",
-          "published_at": "2027-01-01"
-        },
-        {
-          "name": "中央社",
-          "title": "傳明年先進製程漲價　台積電：與客戶合作提供價值",
-          "url": "https://www.cna.com.tw/news/afe/202612290042.aspx",
-          "published_at": "2026-12-29"
+          "title": "中東港口營運與能源供應風險",
+          "url": "https://www.reuters.com/world/middle-east/middle-east-ports-order-vessels-leave-after-iran-threats-2027-01-02/",
+          "published_at": "2027-01-02"
         },
         {
           "name": "Reuters",
-          "title": "國際油價及供應風險報導",
+          "title": "國際油價與供應風險",
           "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
           "published_at": "2027-01-02"
         },
         {
-          "name": "Associated Press",
-          "title": "中東局勢升溫報導",
-          "url": "https://apnews.com/article/d9b59bdb470d0c2389b49999b4b51876",
+          "name": "中央社",
+          "title": "AI續撐2027年經濟成長：投資效益和資安風險",
+          "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
           "published_at": "2027-01-02"
+        },
+        {
+          "name": "中央研究院",
+          "title": "2027年臺灣經濟情勢總展望",
+          "url": "https://www.sinica.edu.tw/tw/news_content/55/4117",
+          "published_at": "2026-12-29"
+        },
+        {
+          "name": "行政院主計總處",
+          "title": "2026年第3季經濟成長及2027年展望",
+          "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236908",
+          "published_at": "2026-11-27"
+        },
+        {
+          "name": "Reuters",
+          "title": "美國對中先進晶片限制法案進展",
+          "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "Reuters",
+          "title": "中國半導體設備依賴與出口限制",
+          "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
+          "published_at": "2026-12-31"
+        },
+        {
+          "name": "台積電",
+          "title": "2026 Q4 營運報告及法說會日期",
+          "url": "https://investor.tsmc.com/chinese/quarterly-results/2026/q4",
+          "published_at": "未標示發布日期"
         },
         {
           "name": "美國聯準會",
