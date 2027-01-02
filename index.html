@@ -91,7 +91,7 @@ footer{color:#99958b}
 .stock-chart-stat{background:#fff;border:1px solid #eeece6;border-radius:5px;padding:9px}
 .stock-chart-stat .label{font-size:10px}
 .stock-chart-stat strong{display:block;font-size:14px;margin-top:3px;font-variant-numeric:tabular-nums}
-#stockCandleChart{display:block;width:100%;height:245px}
+#stockCandleChart{display:block;width:100%;height:265px;cursor:crosshair}
 .stock-chart-controls{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:10px 0;color:#89877f;font-size:11px}.stock-chart-controls .stock-chart-ma{margin-left:auto}.stock-chart-ma label{margin-left:5px;white-space:nowrap}.stock-chart-ma input{accent-color:#9a8063;vertical-align:middle}#stockVolumeChart{display:block;width:100%;height:82px;margin-top:3px}
 .stock-candle-detail{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin-top:10px;padding:10px;background:#fff;border:1px solid #eeece6;border-radius:6px}.candle-detail-item{min-width:0}.candle-detail-item span{display:block;color:#89877f;font-size:10px;margin-bottom:4px}.candle-detail-item strong{font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap}.candle-detail-date{grid-column:1/-1;color:#625640;font-size:11px;font-weight:700;margin-bottom:2px}@media(max-width:520px){.stock-candle-detail{grid-template-columns:repeat(3,minmax(0,1fr))}.candle-detail-item strong{font-size:12px}}
 .stock-chart-legend{font-size:10px;color:#89877f;display:flex;gap:14px;flex-wrap:wrap;margin-top:5px}
@@ -139,11 +139,12 @@ footer{color:#99958b}
 <div class="market-hero"><div class="market-main"><div class="label">台積電（2330）</div><div class="value" id="stock">—</div><div class="change neutral" id="stockChange">等待資料</div><div class="market-sub"><span class="label">台股核心權值</span><span class="label">半導體龍頭</span></div></div><div class="market-main"><div class="label">台灣加權指數</div><div class="value" id="index">—</div><div class="change neutral" id="indexChange">等待資料</div><div class="market-sub"><span class="label">上市市場</span><span class="label">大盤指數</span></div></div></div><div class="market-section-title"><strong>科技與半導體觀察清單</strong><span class="label">最新可取得收盤資料</span></div><div id="watchlist" class="market-cards"><div class="stock-tile muted">等待資料</div></div><div class="stock-chart-panel" id="stockChartPanel">
 <div class="stock-chart-head"><div class="stock-chart-title" id="stockChartTitle">個股近一個月日 K 線</div><span class="label" id="stockChartPeriod">點選上方股票查看走勢</span></div>
 <div class="stock-chart-tabs" id="stockChartTabs"></div>
-<div class="stock-chart-stats" id="stockChartStats"></div>
-<canvas id="stockCandleChart" height="245"></canvas>
-<div id="stockCandleDetail" class="stock-candle-detail" aria-live="polite"></div>
 <div class="stock-chart-controls"><span>週期</span><button type="button" class="stock-chart-tab active" data-range="D">日K</button><button type="button" class="stock-chart-tab" data-range="W">週K</button><button type="button" class="stock-chart-tab" data-range="M">月K</button><span class="stock-chart-ma">均線 <label><input type="checkbox" data-ma="5" checked> MA5</label> <label><input type="checkbox" data-ma="10" checked> MA10</label> <label><input type="checkbox" data-ma="20" checked> MA20</label></span></div>
+<div id="stockCandleDetail" class="stock-candle-detail" aria-live="polite"></div>
+<div class="stock-chart-stats" id="stockChartStats"></div>
+<canvas id="stockCandleChart" height="265" aria-label="個股 K 線圖，可點選查看 OHLC"></canvas>
 <canvas id="stockVolumeChart" height="82" aria-label="成交量圖"></canvas><p id="stockChartMaNote" class="note" style="margin:5px 0 0">均線依目前 K 線週期計算；歷史根數不足時不顯示。</p>
+<p class="note" style="margin-bottom:0">操作提示：點選 K 棒可查看該交易日的開盤、最高、最低、收盤與成交量。日 K 顯示近 66 個交易日；週 K、月 K 依可取得歷史資料彙整。</p>
 <div class="stock-chart-legend"><span><span style="color:#bd776d">■</span> 上漲（紅）</span><span><span style="color:#668b72">■</span> 下跌（綠）</span><span>每根代表一個交易日</span></div>
 <p class="note" style="margin-bottom:0">資料來源：臺灣證券交易所個股日成交資訊。近一個月以最近約 22 個交易日呈現；休市日不會產生 K 棒。</p>
 </div><div class="market-foot"><span>半導體</span><span>AI 供應鏈</span><span>電子權值</span><span>台股核心</span></div><p class="note" id="marketNote">追蹤台積電、半導體供應鏈、AI 與台股大盤。行情以可取得的最新官方／公開報價為準。</p><div id="aiMarket"></div></section>
@@ -224,7 +225,7 @@ function drawStockCandles(code){
  const canvas=document.getElementById("stockCandleChart"),stats=document.getElementById("stockChartStats");
  const title=document.getElementById("stockChartTitle"),period=document.getElementById("stockChartPeriod");
  if(!canvas||!stats||!title||!period)return;
- title.textContent=(entry?.name||"個股")+"（"+code+"）"+({D:"日K",W:"週K",M:"月K"}[stockRange]||"日K");
+ title.textContent=(entry?.name||"個股")+"（"+code+"）"+({D:"近三個月日K",W:"週K",M:"月K"}[stockRange]||"日K");
  document.querySelectorAll(".stock-chart-tab[data-code]").forEach(b=>b.classList.toggle("active",b.dataset.code===code));
  document.querySelectorAll(".stock-tile[data-code]").forEach(b=>b.classList.toggle("selected",b.dataset.code===code));
  document.querySelectorAll("[data-range]").forEach(b=>b.classList.toggle("active",b.dataset.range===stockRange));
