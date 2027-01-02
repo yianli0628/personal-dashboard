@@ -209,6 +209,9 @@ h1{font-size:clamp(25px,5vw,36px);color:#172333;letter-spacing:-.045em}
 
 
 /* LCY Japanese warm-white editorial theme — presentation only */
+/* Three independently displayed dashboard views. */
+[data-page-view][hidden]{display:none!important}
+html{scroll-behavior:auto}
 :root{
   color-scheme:light;
   --bg:#f5f3ee;--panel:#fcfbf8;--line:#dedbd2;--muted:#6d6b62;
@@ -303,9 +306,9 @@ li,#worldUpdated,#twUpdated,#techUpdated{border-color:var(--line)}
 </head>
 <body>
 <header><div class="brand-row"><h1>LCY金融資訊網</h1><a class="health-link" href="#dataStatus"><span id="status" role="status">正在讀取資料…</span></a></div><div class="meta"><span id="lastUpdate">資料更新時間：等待資料</span><span>台灣時間 <span id="clock">--</span></span></div></header>
-<nav class="layer-nav" aria-label="主要功能"><div><a href="#marketHome" aria-current="location">市場總覽</a><a href="#deepAnalysis">深入分析</a><a href="#aiAnalysis">AI 研判</a></div></nav>
+<nav class="layer-nav" aria-label="主要功能"><div><a href="#marketHome" aria-current="page">市場總覽</a><a href="#deepAnalysis">深入分析</a><a href="#aiAnalysis">AI 研判</a></div></nav>
 <main>
-<section class="workspace-section" id="marketHome" aria-labelledby="marketHeading">
+<section class="workspace-section" id="marketHome" data-page-view aria-labelledby="marketHeading">
 <div class="section-head"><h2 id="marketHeading">快速掌握市場</h2><span id="marketDate" class="label">交易日期待確認</span></div>
 <div class="brief"><div class="brief-head"><strong>今日市場焦點</strong><span id="briefTime" class="label"></span></div><p id="briefText">正在讀取市場研判…</p><a href="#aiAnalysis">查看完整 AI 研判 →</a></div>
 <section class="card quote-panel" aria-labelledby="liveHeading">
@@ -326,7 +329,7 @@ li,#worldUpdated,#twUpdated,#techUpdated{border-color:var(--line)}
 <section class="card"><h2>台灣新聞 <span class="tag">最新五則</span></h2><div class="news-meta" id="twUpdated">來源更新時間：等待資料</div><ul id="twNews"><li class="muted">正在載入…</li></ul></section><section class="card"><h2>國際科技焦點 <span class="tag">AI・半導體・科技</span></h2><div class="news-meta" id="techUpdated">來源更新時間：等待資料</div><ul id="techNews"><li class="muted">正在載入…</li></ul></section>
 </div></div>
 </section>
-<section class="workspace-section" id="deepAnalysis" aria-labelledby="deepHeading">
+<section class="workspace-section" id="deepAnalysis" data-page-view aria-labelledby="deepHeading" hidden>
 <div class="section-head"><h2 id="deepHeading">深入分析</h2></div>
 <div class="dashboard-grid">
 <section class="card wide"><h2>個股技術走勢</h2><div class="stock-chart-panel" id="stockChartPanel">
@@ -344,7 +347,7 @@ li,#worldUpdated,#twUpdated,#techUpdated{border-color:var(--line)}
 <section class="card wide"><div class="bar"><h2>五檔個股相對表現</h2><div class="comparison-controls" aria-label="比較期間"><button class="btn active" data-compare="20" type="button">近20日</button><button class="btn" data-compare="60" type="button">近60日</button><button class="btn" data-compare="240" type="button">近240日</button></div></div><p class="note" id="comparePeriod"></p><canvas id="compareChart" aria-label="五檔股票標準化收盤走勢"></canvas><div id="compareLegend" class="compare-legend"></div><p class="note">起始共同交易日收盤價標準化為 100；比較價格表現，未計入股利、交易費用及公司行動調整，不代表因果關係。來源：臺灣證券交易所。</p></section>
 <section class="card wide"><h2>黃金歷史走勢</h2><div class="label" id="goldHistoryLabel" style="margin-top:14px">黃金歷史走勢</div><canvas id="goldChart" height="130" style="width:100%;margin-top:5px"></canvas><p class="note">歷史走勢採 COMEX 黃金期貨作為參考，並非國際現貨報價；即時現貨與歷史期貨請勿混為同一報價。</p></section>
 </div></section>
-<section class="workspace-section" id="aiAnalysis" aria-labelledby="aiHeading">
+<section class="workspace-section" id="aiAnalysis" data-page-view aria-labelledby="aiHeading" hidden>
 <div class="section-head"><h2 id="aiHeading">AI 市場研判</h2><span id="aiFreshness" class="label">等待更新</span></div>
 <div class="dashboard-grid"><section class="card wide" id="aiOverviewSection">
   <div class="bar"><h2>今日綜合研判</h2></div>
@@ -533,7 +536,7 @@ setNewsStatus('twUpdated',d.news?.taiwan_status,d.news?.taiwan_updated_at);
 setNewsStatus('techUpdated',d.news?.technology_status,d.news?.technology_updated_at);
 const wl=document.getElementById('watchlist');wl.innerHTML='';
 const tracked=[{code:'2330',name:'台積電',close:d.market?.stock?.close,change:d.market?.stock?.change},...(d.market?.watchlist||[])];
-tracked.forEach(x=>{const tile=document.createElement('button');tile.type='button';tile.className='stock-tile';tile.dataset.code=x.code;tile.style.textAlign='left';tile.style.width='100%';tile.addEventListener('click',()=>{selectedStock=x.code;selectedCandleIndex=-1;drawStockCandles(x.code);document.getElementById("deepAnalysis").scrollIntoView({behavior:"auto"});});const name=document.createElement('div');name.className='stock-name';name.textContent=x.name;const ticker=document.createElement('div');ticker.className='ticker';ticker.textContent=x.code;const price=document.createElement('div');price.className='stock-price';price.textContent=x.close==null?'—':fmt(x.close);const ch=document.createElement('div');ch.className='change '+(Number(x.change)>0?'up':Number(x.change)<0?'down':'neutral');ch.textContent=x.change==null?'漲跌資料暫缺':((Number(x.change)>0?'+':'')+fmt(x.change));tile.append(name,ticker,price,ch);wl.append(tile);});
+tracked.forEach(x=>{const tile=document.createElement('button');tile.type='button';tile.className='stock-tile';tile.dataset.code=x.code;tile.style.textAlign='left';tile.style.width='100%';tile.addEventListener('click',()=>{selectedStock=x.code;selectedCandleIndex=-1;navigatePage("deepAnalysis");});const name=document.createElement('div');name.className='stock-name';name.textContent=x.name;const ticker=document.createElement('div');ticker.className='ticker';ticker.textContent=x.code;const price=document.createElement('div');price.className='stock-price';price.textContent=x.close==null?'—':fmt(x.close);const ch=document.createElement('div');ch.className='change '+(Number(x.change)>0?'up':Number(x.change)<0?'down':'neutral');ch.textContent=x.change==null?'漲跌資料暫缺':((Number(x.change)>0?'+':'')+fmt(x.change));tile.append(name,ticker,price,ch);wl.append(tile);});
 if(!wl.children.length)wl.innerHTML='<div class="stock-tile muted">觀察清單資料暫缺，請稍後重新整理。</div>';
 setupStockChart(d.market?.history||{});drawComparison();
 document.getElementById('goldHistoryLabel').textContent=d.gold?.history_label||'黃金歷史走勢資料暫缺';
@@ -573,6 +576,48 @@ function drawComparison(){
  ctx.textBaseline="top";ctx.fillStyle="#6d6b62";ctx.textAlign="left";ctx.fillText(dates[0].slice(5),l,h-b+8);ctx.textAlign="right";ctx.fillText(dates.at(-1).slice(5),w-rr,h-b+8);
 }
 document.querySelectorAll("[data-compare]").forEach(b=>b.addEventListener("click",()=>{compareRange=Number(b.dataset.compare);document.querySelectorAll("[data-compare]").forEach(x=>x.classList.toggle("active",x===b));drawComparison();}));
-const navLinks=[...document.querySelectorAll(".layer-nav a")];function navActive(){let active=navLinks[0];for(const a of navLinks){if(document.querySelector(a.hash).getBoundingClientRect().top<130)active=a;}navLinks.forEach(a=>{if(a===active)a.setAttribute("aria-current","location");else a.removeAttribute("aria-current");});}window.addEventListener("scroll",navActive,{passive:true});navActive();
-const chartResizeObserver=new ResizeObserver(()=>{drawComparison();if(Object.keys(stockHistory).length)drawStockCandles(selectedStock);const goldCanvas=document.getElementById('goldChart');if(goldCanvas&&goldCanvas.dataset.points){drawGold(JSON.parse(goldCanvas.dataset.points));}});chartResizeObserver.observe(document.getElementById('stockChartPanel'));chartResizeObserver.observe(document.getElementById('goldChart').parentElement);function clock(){document.getElementById('clock').textContent=new Date().toLocaleString('zh-TW',{timeZone:'Asia/Taipei',hour12:false});}clock();setInterval(clock,1000);loadData();setInterval(loadData,5*60*1000);
+// Route tab links into separate views while retaining a single shared data snapshot.
+const navLinks=[...document.querySelectorAll(".layer-nav a")];
+const pageViews=[...document.querySelectorAll("[data-page-view]")];
+const pageIds=new Set(pageViews.map(section=>section.id));
+let activePage=null;
+function redrawAnalysisPage(){
+ if(activePage!=="deepAnalysis")return;
+ if(Object.keys(stockHistory).length)drawStockCandles(selectedStock);
+ drawComparison();
+ const goldCanvas=document.getElementById("goldChart");
+ if(goldCanvas?.dataset.points)drawGold(JSON.parse(goldCanvas.dataset.points));
+}
+function showPage(id,{scroll=true,force=false}={}){
+ if(!pageIds.has(id))id="marketHome";
+ const changed=activePage!==id;
+ activePage=id;
+ pageViews.forEach(section=>{section.hidden=section.id!==id;});
+ navLinks.forEach(link=>{if(link.hash==="#"+id)link.setAttribute("aria-current","page");else link.removeAttribute("aria-current");});
+ if((changed||force)&&scroll)window.scrollTo({top:0,left:0,behavior:"auto"});
+ if(id==="deepAnalysis"&&(changed||force))requestAnimationFrame(redrawAnalysisPage);
+}
+function navigatePage(id){
+ if(!pageIds.has(id))return;
+ const hash="#"+id;
+ if(location.hash!==hash)history.pushState(null,"",hash);
+ showPage(id,{force:true});
+}
+function routeFromLocation(){
+ const id=location.hash.slice(1);
+ if(id==="dataStatus"){
+  showPage(activePage||"marketHome",{scroll:false});
+  requestAnimationFrame(()=>document.getElementById("dataStatus").scrollIntoView({block:"start",behavior:"auto"}));
+ }else{showPage(pageIds.has(id)?id:"marketHome");}
+}
+document.addEventListener("click",event=>{
+ if(event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+ const link=event.target.closest('a[href^="#"]');
+ if(!link||link.target||!pageIds.has(link.hash.slice(1)))return;
+ event.preventDefault();navigatePage(link.hash.slice(1));
+});
+window.addEventListener("popstate",routeFromLocation);
+window.addEventListener("hashchange",routeFromLocation);
+routeFromLocation();
+const chartResizeObserver=new ResizeObserver(redrawAnalysisPage);chartResizeObserver.observe(document.getElementById('stockChartPanel'));chartResizeObserver.observe(document.getElementById('goldChart').parentElement);function clock(){document.getElementById('clock').textContent=new Date().toLocaleString('zh-TW',{timeZone:'Asia/Taipei',hour12:false});}clock();setInterval(clock,1000);loadData();setInterval(loadData,5*60*1000);
 </script></body></html>
