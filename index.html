@@ -331,7 +331,7 @@ li,#worldUpdated,#twUpdated,#techUpdated{border-color:var(--line)}
 </script>
 </head>
 <body>
-<header><div class="brand-row"><h1>LCY金融資訊網</h1><a class="health-link" href="#dataStatus"><span id="status" role="status">正在讀取資料…</span></a></div><div class="meta"><span id="lastUpdate">資料更新時間：等待資料</span><span>台灣時間 <span id="clock">--</span></span></div></header>
+<header><div class="brand-row"><h1>LCY金融資訊網</h1><a class="health-link" href="#dataStatus"><span id="status" role="status">正在讀取資料…</span></a></div><div class="meta"><span id="lastUpdate">自動資料更新：等待資料</span><span>台灣時間 <span id="clock">--</span></span></div></header>
 <nav class="layer-nav" aria-label="主要功能"><div><a href="#marketHome" aria-current="page">市場總覽</a><a href="#deepAnalysis">深入分析</a><a href="#aiAnalysis">AI 研判</a></div></nav>
 <main>
 <section class="workspace-section" id="marketHome" data-page-view aria-labelledby="marketHeading">
@@ -727,7 +727,7 @@ setupStockChart(d.market?.history||{});drawComparison();
 document.getElementById('goldHistoryLabel').textContent=d.gold?.history_label||'黃金歷史走勢資料暫缺';
 drawGold(d.gold?.history||[]);document.getElementById('goldChart').dataset.points=JSON.stringify(d.gold?.history||[]);
 document.getElementById('updated').textContent='資料檔更新時間（台灣）：'+formatTaipeiTime(d.generated_at)+'；'+(d.status||'');
-const warnings=Array.isArray(d.source_health?.warnings)?d.source_health.warnings:[];const generated=Date.parse(d.generated_at||'');const stale=!Number.isFinite(generated)||(Date.now()-generated)>90*60*1000;document.getElementById('lastUpdate').textContent='資料更新：'+formatTaipeiTime(d.generated_at);document.getElementById('status').dataset.warning=String(warnings.length>0||stale);document.getElementById('status').textContent=warnings.length?'部分來源異常｜保留舊資料':stale?'資料檔更新延遲':manual?'重新讀取完成':'資料讀取成功';document.getElementById('status').title=warnings.join('；')||'資料檔載入成功';document.getElementById('updated').textContent+=warnings.length?'；來源警示 '+warnings.length+' 項，可展開查看詳細紀錄。':'';renderSourceDiagnostics(warnings);
+const warnings=Array.isArray(d.source_health?.warnings)?d.source_health.warnings:[];const generated=Date.parse(d.generated_at||'');const stale=!Number.isFinite(generated)||(Date.now()-generated)>90*60*1000;document.getElementById('lastUpdate').textContent='自動資料更新：'+formatTaipeiTime(d.generated_at);document.getElementById('status').dataset.warning=String(warnings.length>0||stale);document.getElementById('status').textContent=warnings.length?'部分來源異常｜保留舊資料':stale?'資料檔更新延遲':manual?'重新讀取完成':'資料讀取成功';document.getElementById('status').title=warnings.join('；')||'資料檔載入成功';document.getElementById('updated').textContent+=warnings.length?'；來源警示 '+warnings.length+' 項，可展開查看詳細紀錄。':'';renderSourceDiagnostics(warnings);
 if(manual&&manualQuoteOverlay){document.getElementById('updated').textContent+='；最後成功手動行情查詢：'+formatTaipeiTime(manualQuoteOverlay.checked_at);}
 }catch(e){if(requestId!==loadSequence)return;if(manual)manualStatus('本次資料讀取失敗；保留已有畫面，請稍後再試。',true);document.getElementById('status').dataset.warning='true';document.getElementById('status').textContent='資料讀取失敗：'+e.message;document.getElementById('updated').textContent='本次讀取失敗；如有既有數據，以下保留最後一次成功讀取結果。請稍後再試。';renderSourceDiagnostics([e.message||String(e)]);}
 finally{if(manual){manualInProgress=false;if(btn){btn.disabled=false;btn.textContent='↻ 重新整理';}}}
