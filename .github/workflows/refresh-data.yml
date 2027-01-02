@@ -4,6 +4,8 @@ on:
   push:
     paths:
       - "update_data.py"
+      - "market_quotes.py"
+      - "test_market_quotes.py"
       - ".github/workflows/refresh-data.yml"
   schedule:
     - cron: "*/30 * * * *"
@@ -35,7 +37,9 @@ jobs:
         run: pip install requests
 
       - name: Validate updater syntax
-        run: python -m py_compile update_data.py
+        run: |
+          python -m py_compile update_data.py market_quotes.py
+          python -m unittest -v test_market_quotes
 
       - name: Validate inline JavaScript syntax
         run: |
@@ -64,6 +68,8 @@ jobs:
           assert isinstance(data.get("gold"), dict)
           assert isinstance(data.get("news"), dict)
           assert isinstance(data.get("source_health"), dict)
+          assert isinstance(data["market"].get("live", {}).get("quotes"), list)
+          assert isinstance(data["market"].get("global", {}).get("quotes"), list)
           for section in ("world", "taiwan", "technology"):
               assert isinstance(data["news"].get(section, []), list)
           if data.get("market", {}).get("history"):
@@ -117,8 +123,15 @@ jobs:
           for attempt in 1 2 3 4 5; do
             git add data.json
             if git diff --cached --quiet; then
-              echo "No data changes to commit."
-              exit 0
+              echo "No newly staged changes; checking whether a rebased commit needs pushing."
+              if git push origin HEAD:main; then exit 0; fi
+              git fetch origin main
+              if ! git rebase origin/main; then
+                git rebase --abort || true
+                git reset --hard origin/main
+                python update_data.py
+              fi
+              continue
             fi
 
             git commit -m "Auto update dashboard data"

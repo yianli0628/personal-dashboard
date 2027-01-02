@@ -9,6 +9,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import requests
+from market_quotes import collect, phase
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
@@ -47,6 +48,8 @@ def parse_twse_date(value):
     text = str(value or "").strip()
     if re.fullmatch(r"\d{7}", text):
         return f"{int(text[:3]) + 1911:04d}-{text[3:5]}-{text[5:7]}"
+    if re.fullmatch(r"\d{8}", text):
+        return f"{text[:4]}-{text[4:6]}-{text[6:8]}"
     return text
 
 def valid_ohlc(point):
@@ -186,6 +189,8 @@ try:
     market_date = parse_twse_date(first(stock_row, ["Date", "資料日期"]))
     if close is None or close <= 0 or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", market_date):
         raise ValueError("invalid 2330 close/date")
+    if market_date > NOW.astimezone(ZoneInfo("Asia/Taipei")).date().isoformat() or (market_date == NOW.astimezone(ZoneInfo("Asia/Taipei")).date().isoformat() and phase(NOW) != "after_close"):
+        raise ValueError("daily close not yet confirmed")
     data["market"]["stock"] = {"close": close, "change": change, "name": first(stock_row, ["Name", "證券名稱"]) or "台積電"}
     data["market"]["date"] = market_date
     data["market"]["updated_at"] = NOW_ISO
@@ -215,9 +220,16 @@ history_codes = {"2330": "台積電", "2454": "聯發科", "2317": "鴻海", "23
 old_history = data["market"].get("history", {})
 new_history = {}
 for code, name in history_codes.items():
-    points_by_date = {}
+    old_entry = old_history.get(code, {})
+    is_valid = valid_history({code:old_entry})
+    target = data["market"].get("date")
+    if is_valid and target and old_entry["data"][-1]["date"] == target:
+        new_history[code] = old_entry
+        continue
+    points_by_date = {p["date"]:p for p in old_entry.get("data", [])} if is_valid else {}
+    fetch_months = months[-2:] if is_valid else months
     try:
-        for month_date in months:
+        for month_date in fetch_months:
             url = f"https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date={month_date}&stockNo={code}"
             payload = get_json(url)
             if payload.get("stat") != "OK":
@@ -235,10 +247,10 @@ for code, name in history_codes.items():
                     point = {"date": day, "open": values[0], "high": values[1], "low": values[2], "close": values[3]}
                     if volume is not None and volume >= 0:
                         point["volume"] = volume
-                    if valid_ohlc(point):
+                    if valid_ohlc(point) and (not target or day <= target):
                         points_by_date[day] = point
             time.sleep(0.2)
-        points = sorted(points_by_date.values(), key=lambda p: p["date"])
+        points = sorted((p for p in points_by_date.values() if p["date"] >= months[0][:4]+"-"+months[0][4:6]+"-01" and (not target or p["date"] <= target)), key=lambda p: p["date"])
         if len(points) >= 5:
             new_history[code] = {"name": name, "data": points}
         elif code in old_history and valid_history({code: old_history[code]}):
@@ -252,27 +264,26 @@ for code, name in history_codes.items():
         errors.append(f"{code} OHLC: {exc}")
 if new_history:
     data["market"]["history"] = new_history
-    data["market"]["history_updated_at"] = NOW_ISO
+    if new_history != old_history:
+        data["market"]["history_updated_at"] = NOW_ISO
     success.append("TWSE OHLC history")
 
-# TWSE weighted index, guarded against missing or malformed values.
+# Dated official daily index report, separate from cash intraday.
 try:
-    payload = get_json("https://openapi.twse.com.tw/v1/exchangeReport/MI_INDEX")
-    rows = payload if isinstance(payload, list) else []
-    row = next((x for x in rows if str(x.get("指數", "")).strip() in ("發行量加權股價指數", "發行量加權股價指數(臺灣證券交易所)")), None)
-    if not row:
-        raise ValueError("weighted index row not found")
-    close = num(row.get("收盤指數"))
-    points = num(row.get("漲跌點數"))
-    sign = str(row.get("漲跌", "")).strip()
-    change = -points if sign == "-" and points is not None else points if sign == "+" and points is not None else None
-    if close is None or close < 5000:
-        raise ValueError("implausible index close")
-    data["market"]["index"] = {"close": close, "change": change}
+    target = data["market"].get("date")
+    if not target:
+        raise ValueError("stock session date missing")
+    payload = get_json("https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?response=json&date="+target.replace("-",""))
+    rows = payload.get("data", [])
+    row = next((r for r in rows if len(r)>=6 and parse_twse_date(str(r[0]).replace("/",""))==target),None)
+    if row is None: raise ValueError("dated index row unavailable")
+    close, change = num(row[4]),num(row[5])
+    if close is None or close < 5000: raise ValueError("invalid index close")
+    data["market"]["index"] = {"close":close,"change":change,"date":target}
     data["market"]["index_updated_at"] = NOW_ISO
     success.append("TWSE weighted index")
 except Exception as exc:
-    errors.append("TWSE weighted index: " + str(exc))
+    errors.append("TWSE weighted index: "+str(exc))
 
 # Gold spot and FX are independent inputs: preserve each last-good value if one fails.
 gold = data["gold"]
@@ -422,6 +433,18 @@ for category, feed in feeds.items():
 if isinstance(previous.get("ai_summaries"), dict):
     data["ai_summaries"] = previous["ai_summaries"]
 
+# Fetch time-sensitive quotes after slower daily/news sources; keep separate from formal close.
+data["market"]["live"], data["market"]["global"] = collect(data["market"])
+live = data["market"]["live"]
+if live["phase"] == "intraday" and live["missing"]:
+    errors.append("TWSE 盤中有效行情缺少：" + ", ".join(live["missing"]))
+elif live["quotes"]:
+    success.append("TWSE matched quotes")
+if live["phase"] == "after_close" and data["market"].get("date") != live["session_date"]:
+    errors.append("TWSE 當日正式收盤資料尚未確認")
+if any(q["kind"] in ("unavailable","cached_reference") for q in data["market"]["global"]["quotes"]):
+    errors.append("部分全球盤前參考來源未更新")
+NOW_ISO = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 data["generated_at"] = NOW_ISO
 data["status"] = ("資料更新完成" if not errors else "部分來源更新異常，已保留可用舊資料") + f"；成功 {len(success)} 項，異常 {len(errors)} 項"
 data["source_health"] = {
