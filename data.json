@@ -1232,48 +1232,15 @@
   },
   "ai_summaries": {
     "market": {
-      "analyzed_at": "2027-01-02 14:40 Asia/Taipei",
-      "fact": "最新行情資料更新至台灣時間約14:38，但台股最近交易日仍為2026-12-31：加權指數38,835.27（-240.64），台積電2,150元（-25），聯發科3,740元（+20），鴻海224.5元（-1），台達電1,115元（+25），日月光投控511元（-3）。台股下一交易日為1月4日。",
-      "analysis": "不能將12月31日收盤變動解讀為1月2日中東衝突的市場反應。外部風險主要有兩條：中東衝突可能推升油價與航運成本；美國晶片出口新法規可能增加晶片追蹤、終端客戶查核及設備出口限制。中央社指出台灣2027年AI需求仍具支撐，但投資效益、CSP資本支出、供電與資安是關鍵檢驗。推論：台股下週開市需觀察能源價格、美元/利率與半導體供應鏈消息是否形成實質成本或訂單變化。",
-      "caveat": "台股報價為2026-12-31最近交易日收盤，並非即時盤中價格；TWSE公告1月4日為國曆新年開始交易日。不得將週末國際新聞與前一交易日台股漲跌建立因果關係。"
-    },
-    "gold": {
-      "analyzed_at": "2027-01-02 14:40 Asia/Taipei",
-      "fact": "資料檔最新黃金現貨參考值約US$3,577.63/金衡盎司，USD/TWD約33.1824，換算約NT$3,816.75/克（純數學換算，非銀樓牌價）。黃金與匯率資料更新時間不同；資料檔COMEX期貨歷史最新日期為2026-12-31，收盤US$3,596.7/盎司。",
-      "analysis": "美以對伊朗的新一輪攻擊由Reuters與AP分別報導，Reuters報導週末IG平台WTI期貨一度上升近8%，但這不是正式交易所結算價。推論上，地緣風險可能提高避險需求；若油價上升進一步推高通膨及實質利率，則可能抵銷部分黃金避險買盤。美元走勢及美債實質殖利率缺乏同步資料，因此不能單憑衝突推斷黃金必然上漲。",
-      "caveat": "現貨參考值、COMEX期貨與台幣換算必須分開看；USD/TWD更新時間早於黃金資料，匯率非同步。台幣每克換算不含溢價、工資、稅費及買賣價差；應以資料源時間戳為準。"
-    },
-    "world": {
-      "analyzed_at": "2027-01-02 14:40 Asia/Taipei",
-      "fact": "Reuters與美聯社均報導美國與以色列對伊朗發動新一輪大規模攻擊，伊朗隨後對區域目標發動反擊，衝突升級並使荷莫茲海峽及區域能源運輸風險受到關注。另有美國晶片出口管制新法於1月1日生效的報導。",
-      "analysis": "目前國際風險主軸為中東能源供應/運輸風險與美中科技管制。Reuters報導週末IG平台WTI期貨曾上升近8%，但正式市場開盤後的價格與供應中斷程度仍待確認。若能源設施或航運持續受阻，可能透過原油、保險與運費推高通膨及企業成本；若衝突快速降溫，週末風險溢價也可能回落。出口管制則可能使美中科技摩擦延伸至晶片追蹤及盟國設備供應鏈。",
-      "caveat": "事件仍在發展，雙方軍事聲明、攻擊成果與個別傷亡細節不可一概視為獨立核實。本文僅採Reuters與AP均報導的攻擊升級與區域反擊等共通資訊；週末交易平台報價不等於正式期貨收盤價。"
-    },
-    "taiwan": {
-      "analyzed_at": "2027-01-02 14:40 Asia/Taipei",
-      "fact": "中央社1月2日報導，國內主要機構預估台灣2027年經濟成長率約5.9%至7.2%，AI仍是重要動能，但投資效益、CSP資本支出、供電與資安風險將影響後續表現。總統元旦談話提出每年250億元協助中小微企業導入AI、2040年前至少協助100萬家企業等政策目標。",
-      "analysis": "台灣同時面對AI出口動能與外部政策風險。美國晶片出口新法可能提高晶片流向追蹤、KYC與轉運合規成本；AI資料中心建置及應用需求仍可支撐半導體、伺服器與電力設備，但若CSP資本支出下修、應用收益不符預期或供電延誤，台灣出口與投資動能可能受影響。中東衝突若推升油價及航運保險成本，也可能增加能源進口與出口物流成本，實際幅度仍待數據確認。",
-      "caveat": "AI補助與企業導入數量屬政策目標，仍須追蹤預算、法規與執行細節；中央社所列成長預測是機構估計，不是已實現結果。台股行情為2026-12-31收盤。"
-    },
-    "technology": {
-      "analyzed_at": "2027-01-02 14:40 Asia/Taipei",
-      "fact": "Reuters報導，美國收緊中國取得先進晶片及晶片製造技術的法律於2027-01-01生效，要求加強晶片追蹤並擴大對部分設備出口的限制。中央社指出，台灣2027年AI產業仍具成長動能，但AI投資效益、雲端業者資本支出、供電與資安風險將成為觀察重點。",
-      "analysis": "美國新規可能增加晶片供應鏈終端客戶審查、產品流向追蹤與設備出口合規成本，影響範圍可能跨及晶片設計、製造設備及盟國供應商。另一方面，AI資料中心建置仍支撐台灣晶片、伺服器、先進封裝、電力與散熱需求；然而，若CSP自由現金流承壓或AI應用收益未能支撐持續擴張，採購與資本支出可能放緩。中東衝突亦增加能源與物流成本的不確定性。",
-      "caveat": "出口管制的具體適用範圍仍應以正式法條及主管機關執行規則為準。AI投資回報與企業採購尚需以CSP正式財報、資本支出指引及訂單數據驗證。"
-    },
-    "overview": {
-      "analyzed_at": "2027-01-02 14:40 Asia/Taipei",
-      "fact": "截至2027-01-02 14:40（台灣時間），台股最近交易日為2026-12-31；加權指數38,835.27，台積電2,150元，均非盤中即時報價。國際風險升高：Reuters與AP均報導美國、以色列對伊朗發動新一輪攻擊及伊朗反擊。能源方面Reuters指出週末IG平台WTI期貨一度上升近8%。科技方面，美國晶片出口管制新法已於1月1日生效；台灣AI需求仍有支撐，但投資效益、CSP資本支出、供電與資安將是2027年關鍵檢驗。",
-      "key_events": "1. 中東衝突：Reuters與AP均報導美國、以色列對伊朗發動新一輪攻擊，伊朗亦展開區域反擊，能源設施及荷莫茲海峽航運風險受到關注。2. 能源市場：Reuters報導週末IG平台WTI期貨一度上升近8%，但屬週末平台報價，正式市場開盤走勢仍待確認。3. 美國科技政策：美國收緊中國取得先進晶片及晶片製造技術的法律於1月1日生效，要求加強晶片追蹤並收緊部分設備出口。4. 台灣景氣：中央社整理國內機構預估2027年經濟成長約5.9%至7.2%，AI仍是主要動能，但投資回報、CSP資本支出、供電及資安是風險。5. 台灣AI政策：政府提出每年250億元協助中小微企業導入AI、2040年前協助至少100萬家企業，仍須追蹤預算與執行。",
-      "cross_market_links": "中東衝突→能源設施及荷莫茲海峽運輸風險→原油、保險及運費可能上升→通膨與利率預期變化→全球股市與企業成本。Reuters的週末WTI平台報價支持市場風險溢價上升，但正式市場價格與實際供應影響尚待確認。美國晶片出口管制→終端客戶審查、晶片追蹤及設備出口合規成本→台灣半導體供應鏈的行政與交易成本。AI資料中心需求→晶片、伺服器、先進封裝、電力與散熱需求；但CSP資本支出及AI應用收益決定需求能否持續。現有資料未提供同步美元指數、美債實質殖利率及完整油價期限結構，因此黃金、美元與台股的即時傳導幅度仍資料不足。",
-      "market_implications": "以下為分析推論，不是確定漲跌預測或個人化投資建議：一、若中東衝突延長並實際影響能源設施或航運，油價、保險與運費可能上升，透過通膨預期及企業成本壓抑風險資產評價。二、若航運與能源供應維持正常，週末油價風險溢價可能在正式市場開盤後回落。三、美國晶片管制可能增加台灣供應鏈合規成本，但AI建置需求仍可形成支撐；兩者淨影響須看新規適用範圍及企業訂單。四、若CSP資本支出下修或AI應用變現不如預期，台灣半導體及伺服器出口成長可能放緩。五、黃金可能同時受到避險需求、美元及實質利率影響，現有同步資料不足以判斷單一方向。",
-      "watchlist": "1. 美國、以色列與伊朗後續行動，以及荷莫茲海峽、區域能源設施和油輪航運是否受到實質干擾。2. 週一正式市場開盤後Brent、WTI價格、期限結構及運費/保險報價。3. 美國新晶片出口管制的正式法條、BIS執行細則、適用晶片與設備範圍，以及中國是否採取反制。4. 台灣CSP 2027年資本支出、AI服務營收、自由現金流及資料中心建置進度。5. 台灣AI基本法、每年250億元政策的預算與實際執行辦法。6. 電力供應、電網建設與資料中心審查進度。7. 2027-01-04台股開市後，台積電及AI供應鏈是否出現對新事件的價格反應；不得預設方向。8. 美元指數、美債實質殖利率、黃金現貨、COMEX期貨與USD/TWD的同步變化。",
-      "caveat": "分析時間2027-01-02 14:40（台灣時間）。台股最近收盤日為2026-12-31；TWSE公告2027-01-04為新年開始交易日。週末IG平台WTI報價不是正式交易所結算價。黃金現貨、COMEX期貨及USD/TWD時間戳不完全一致；換算台幣每克非銀樓買賣價。中東事件仍在發展，未核實的軍事細節不作事實陳述。政策目標及經濟成長預測不等於已實現成果。",
+      "analyzed_at": "2027-01-02 15:15 Asia/Taipei",
+      "fact": "data.json行情更新至台灣時間約14:38，但台股最近交易日仍為2026-12-31：加權指數38,835.27點（-240.64），台積電2,150元（-25），聯發科3,740元（+20），鴻海224.5元（-1），台達電1,115元（+25），日月光投控511元（-3）。1月2日為週末，非台股交易日。",
+      "analysis": "台股數據是前一交易日收盤，不能視為本輪中東衝突後的價格反應。推論：下個交易日市場可能同時評估能源價格、避險情緒、美元與利率，以及半導體出口合規成本；AI需求與企業資本支出則是產業基本面另一條主線。應以開市後成交與公司公告驗證，不能從週末新聞推定台股方向。",
+      "caveat": "行情資料時間戳更新至約14:38，但市場日期仍是2026-12-31；非盤中即時報價。資料檔沒有同步的美元指數、美債殖利率及正式開市後原油價格。",
       "sources": [
         {
           "name": "Reuters",
-          "title": "US, Israel strike Iran in major escalation of 10-month-old war",
-          "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+          "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+          "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
           "published_at": "2027-01-02"
         },
         {
@@ -1283,40 +1250,191 @@
           "published_at": "2027-01-02"
         },
         {
-          "name": "Reuters",
-          "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
-          "url": "https://www.marketscreener.com/news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices-ce7959d9df8efe25",
-          "published_at": "2027-01-02"
-        },
-        {
-          "name": "Reuters",
-          "title": "US restricts China's access to AI chips following Nvidia scandal",
-          "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
-          "published_at": "2027-01-01"
+          "name": "中央社",
+          "title": "美晶片出口管制法案將生效　經長：AI趨勢不變、訂單持續",
+          "url": "https://www.cna.com.tw/news/afe/202612290033.aspx",
+          "published_at": "2026-12-29 09:54（更新10:02）"
         },
         {
           "name": "中央社",
           "title": "AI續撐2027年經濟成長　投資效益待檢驗與資安風險成變數",
           "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
-          "published_at": "2027-01-02 09:21（09:52更新）"
+          "published_at": "2027-01-02 09:21（更新09:52）"
+        },
+        {
+          "name": "經濟日報／中央社",
+          "title": "台積電法說會1/14登場　聚焦營運展望與資本支出",
+          "url": "https://money.udn.com/money/story/5612/9974593",
+          "published_at": "2027-01-01 10:45"
+        }
+      ]
+    },
+    "gold": {
+      "analyzed_at": "2027-01-02 15:15 Asia/Taipei",
+      "fact": "資料檔黃金現貨參考值約US$3,577.63/金衡盎司，USD/TWD約33.1824，換算約NT$3,816.75/克；此為數學換算，非銀樓牌價。COMEX期貨歷史最新日期為2026-12-31，價格US$3,596.7/盎司，與現貨不可混用。",
+      "analysis": "Reuters報導中東衝突升級並推升週末交易平台原油價格，AP亦報導區域反擊與能源運輸風險。推論：地緣風險可能增加黃金避險需求；但若能源價格推高通膨及實質利率，或美元走強，可能抵銷部分支撐。現有資料缺少同一時間點的美元指數與實質殖利率，無法確認當下黃金變動由何因素主導。",
+      "caveat": "現貨金價、COMEX期貨與USD/TWD分屬不同價格/時間序列；匯率更新時間為2027-01-02 00:02:31 UTC，早於黃金資料。台幣每克換算不含溢價、工資、稅費及買賣價差。",
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+          "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+          "published_at": "2027-01-02"
+        },
+        {
+          "name": "Associated Press",
+          "title": "US and Israel relaunch campaign against Iran and target key leaders, as unpopular war escalates anew",
+          "url": "https://apnews.com/article/d9b59bdb470d0c2389b49999b4b51876",
+          "published_at": "2027-01-02"
         },
         {
           "name": "中央社",
-          "title": "賴總統：每年250億挺中小微企業　目標助百萬家導入AI",
-          "url": "https://www.cna.com.tw/news/aipl/202701010031.aspx",
-          "published_at": "2027-01-01 08:51（11:28更新）"
+          "title": "AI續撐2027年經濟成長　投資效益待檢驗與資安風險成變數",
+          "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
+          "published_at": "2027-01-02 09:21（更新09:52）"
+        }
+      ]
+    },
+    "world": {
+      "analyzed_at": "2027-01-02 15:15 Asia/Taipei",
+      "fact": "Reuters與AP均報導美國、以色列對伊朗發動新一輪攻擊，伊朗隨後反擊，區域衝突升級；Reuters另報導週末IG平台WTI期貨一度上升近8%，能源設施與荷莫茲海峽航運風險受關注。",
+      "analysis": "Reuters與AP對美以新一輪攻擊及伊朗反擊的報導可交叉核對；Reuters指出能源基礎設施與荷莫茲海峽航運是油市關注焦點。推論：若供應或航運實際中斷，原油、運費及保險成本可能上升，傳導至通膨與企業成本；若衝突未擴大，週末風險溢價也可能回落。美國晶片管制則是另一條中美科技及供應鏈風險線。",
+      "caveat": "衝突仍在發展，軍事目標、戰果及傷亡等細節未一律獨立核實；週末IG平台價格不是正式交易所結算價。",
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+          "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+          "published_at": "2027-01-02"
         },
         {
-          "name": "臺灣證券交易所",
-          "title": "116年市場開休市日期",
-          "url": "https://www.twse.com.tw/zh/trading/holiday.html",
-          "published_at": "2027-01-02（查核）"
+          "name": "Associated Press",
+          "title": "US and Israel relaunch campaign against Iran and target key leaders, as unpopular war escalates anew",
+          "url": "https://apnews.com/article/d9b59bdb470d0c2389b49999b4b51876",
+          "published_at": "2027-01-02"
         },
         {
-          "name": "Bullion Price Check",
-          "title": "Gold spot price, Jan 1 2027 10:51 PM ET",
-          "url": "https://bullionpricecheck.com/spot-prices/gold",
-          "published_at": "2027-01-01 22:51 ET"
+          "name": "中央社",
+          "title": "美晶片出口管制法案將生效　經長：AI趨勢不變、訂單持續",
+          "url": "https://www.cna.com.tw/news/afe/202612290033.aspx",
+          "published_at": "2026-12-29 09:54（更新10:02）"
+        }
+      ]
+    },
+    "taiwan": {
+      "analyzed_at": "2027-01-02 15:15 Asia/Taipei",
+      "fact": "中央社報導國內主要機構預估台灣2027年經濟成長率約5.9%至7.2%，AI仍為重要動能，但投資效益、CSP資本支出、供電及資安是觀察變數。總統元旦談話提出每年250億元協助中小微企業導入AI的政策目標，仍待修法與預算落實。",
+      "analysis": "台灣同時面對AI出口需求與外部成本/合規風險。美國晶片管制可能增加終端客戶查證、晶片流向追蹤及轉運合規成本；AI資料中心需求則可能支撐晶片、伺服器、封裝與電力設備。中東若造成能源與物流成本持續上升，可能增加台灣能源進口及出口運輸成本，但現有資料不足以量化對台灣的實際衝擊。",
+      "caveat": "經濟成長率為機構預測而非已實現數據；每年250億元及百萬家企業導入AI為政策目標，仍待法規、預算與執行細節。台股數據為2026-12-31收盤。",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "美晶片出口管制法案將生效　經長：AI趨勢不變、訂單持續",
+          "url": "https://www.cna.com.tw/news/afe/202612290033.aspx",
+          "published_at": "2026-12-29 09:54（更新10:02）"
+        },
+        {
+          "name": "中央社",
+          "title": "AI續撐2027年經濟成長　投資效益待檢驗與資安風險成變數",
+          "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
+          "published_at": "2027-01-02 09:21（更新09:52）"
+        },
+        {
+          "name": "中央社",
+          "title": "總統新年談話　工商團體肯定轉型方向籲細分產業需求",
+          "url": "https://www.cna.com.tw/news/afe/202701010131.aspx",
+          "published_at": "2027-01-01 14:29（更新20:52）"
+        },
+        {
+          "name": "Reuters",
+          "title": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
+          "url": "https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/",
+          "published_at": "2027-01-01"
+        }
+      ]
+    },
+    "technology": {
+      "analyzed_at": "2027-01-02 15:15 Asia/Taipei",
+      "fact": "美國晶片出口管制新法已於2027-01-01生效，中央社引述經濟部長指出，台灣業者需加強KYC及轉運流向查核，可能增加行政與合規成本；AI需求仍是支撐訂單的重要因素。",
+      "analysis": "出口管制可能提高晶片供應鏈KYC、終端用途審查、轉運追蹤與部分設備出口合規負擔；影響需依產品分類、客戶與法規細則判斷。AI伺服器、先進製程與封裝需求仍提供產業支撐，但CSP資本支出、AI應用回報、資安及資料中心供電將決定需求能否延續。",
+      "caveat": "法規適用範圍與執行程序應以正式法條及主管機關公告為準；產業需求及投資回報需後續企業財報、資本支出指引與訂單驗證。",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "美晶片出口管制法案將生效　經長：AI趨勢不變、訂單持續",
+          "url": "https://www.cna.com.tw/news/afe/202612290033.aspx",
+          "published_at": "2026-12-29 09:54（更新10:02）"
+        },
+        {
+          "name": "中央社",
+          "title": "AI續撐2027年經濟成長　投資效益待檢驗與資安風險成變數",
+          "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
+          "published_at": "2027-01-02 09:21（更新09:52）"
+        },
+        {
+          "name": "經濟日報／中央社",
+          "title": "台積電法說會1/14登場　聚焦營運展望與資本支出",
+          "url": "https://money.udn.com/money/story/5612/9974593",
+          "published_at": "2027-01-01 10:45"
+        },
+        {
+          "name": "Reuters",
+          "title": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
+          "url": "https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/",
+          "published_at": "2027-01-01"
+        }
+      ]
+    },
+    "overview": {
+      "analyzed_at": "2027-01-02 15:15 Asia/Taipei",
+      "fact": "截至2027-01-02 15:15（台灣時間），台股最近交易日為2026-12-31，非盤中即時報價；國際風險焦點為美以對伊朗新一輪攻擊及伊朗反擊，Reuters報導週末IG平台WTI期貨一度上升近8%。台灣科技面則同時面對美國晶片出口管制合規要求與AI投資效益檢驗。",
+      "key_events": "1. 中東：Reuters與AP均報導美國、以色列對伊朗新一輪攻擊及伊朗反擊，區域緊張升高。2. 能源：Reuters報導週末IG平台WTI期貨一度上升近8%，正式市場價格與實際供應中斷程度仍待觀察。3. 科技政策：美國晶片出口管制新法於1月1日生效；中央社引述經濟部長指出台灣業者需加強KYC與轉運查核。4. 台灣AI：中央社報導2027年經濟預測仍看好AI動能，但投資效益、CSP資本支出、供電及資安是風險變數。5. 台積電：1月14日法說會將是觀察營運展望與資本支出的重要節點。",
+      "cross_market_links": "中東衝突可能透過能源設施、荷莫茲海峽航運、保險與運費影響原油供應及通膨預期；若成本持續，可能影響台灣能源進口與出口供應鏈，但目前缺乏可量化的台灣曝險資料。美國晶片管制透過KYC、終端用途與轉運追蹤增加台灣半導體供應鏈合規負擔，這一點有中央社經濟部長說法支持。AI需求可能支撐晶片、伺服器、先進封裝及電力設備，但CSP資本支出與AI應用收益仍待企業數據驗證。黃金避險需求、美元與實質利率可能互相抵銷；資料檔缺少同步美元指數與殖利率，不能斷言黃金方向。台股收盤早於本輪衝突，不能把12月31日漲跌歸因於1月2日事件。",
+      "market_implications": "以下為分析推論，非確定漲跌預測或個人化投資建議：若中東能源運輸持續受阻，油價、運費與保險成本可能推高通膨預期並壓縮企業利潤；若供應未實質中斷，週末風險溢價可能回落。晶片管制可能增加台灣供應鏈行政與合規成本，但AI訂單是否足以抵銷，取決於客戶需求、CSP資本支出及終端應用變現。黃金仍須同時觀察美元及實質利率，單憑地緣政治不能推定價格必然上漲。",
+      "watchlist": "1. 伊朗後續反擊及區域能源設施、荷莫茲海峽航運是否受影響。2. 正式市場重新開市後Brent、WTI、油輪運費與戰爭保險報價。3. 美國晶片出口管制執行細則、BIS公告及台灣業者KYC/轉運查核指引。4. 台積電1月14日法說會：2027營收展望、先進製程需求、毛利率與資本支出。5. CSP業者資本支出、AI應用收入及資安事件。6. 台灣AI補助修法、預算與執行細節。7. 美元指數、美債實質殖利率、黃金現貨、COMEX期貨與USD/TWD同步變化。",
+      "caveat": "分析時間2027-01-02 15:15（台灣時間）。data.json行情更新至約14:38 UTC+8；台股最近交易日仍為2026-12-31，非即時報價。週末IG平台WTI價格非正式交易所結算價。黃金現貨、COMEX期貨及USD/TWD時間戳不同；台幣每克為換算值而非銀樓牌價。中東衝突仍在發展，未獨立核實的軍事細節不作事實陳述。經濟預測與AI政策目標不等於已實現成果。",
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+          "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+          "published_at": "2027-01-02"
+        },
+        {
+          "name": "Associated Press",
+          "title": "US and Israel relaunch campaign against Iran and target key leaders, as unpopular war escalates anew",
+          "url": "https://apnews.com/article/d9b59bdb470d0c2389b49999b4b51876",
+          "published_at": "2027-01-02"
+        },
+        {
+          "name": "中央社",
+          "title": "美晶片出口管制法案將生效　經長：AI趨勢不變、訂單持續",
+          "url": "https://www.cna.com.tw/news/afe/202612290033.aspx",
+          "published_at": "2026-12-29 09:54（更新10:02）"
+        },
+        {
+          "name": "中央社",
+          "title": "AI續撐2027年經濟成長　投資效益待檢驗與資安風險成變數",
+          "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
+          "published_at": "2027-01-02 09:21（更新09:52）"
+        },
+        {
+          "name": "中央社",
+          "title": "總統新年談話　工商團體肯定轉型方向籲細分產業需求",
+          "url": "https://www.cna.com.tw/news/afe/202701010131.aspx",
+          "published_at": "2027-01-01 14:29（更新20:52）"
+        },
+        {
+          "name": "Reuters",
+          "title": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
+          "url": "https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/",
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "經濟日報／中央社",
+          "title": "台積電法說會1/14登場　聚焦營運展望與資本支出",
+          "url": "https://money.udn.com/money/story/5612/9974593",
+          "published_at": "2027-01-01 10:45"
         }
       ]
     }
