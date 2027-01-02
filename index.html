@@ -529,7 +529,7 @@ document.getElementById('fxRate').textContent=d.gold?.usd_twd?'USD/TWD '+fmt(d.g
 document.getElementById('fxTime').textContent='匯率更新時間：'+formatTaipeiTime(d.gold?.fx_updated_at)+'（台灣時間）';
 newsList('worldNews',d.news?.world);newsList('twNews',d.news?.taiwan);
 newsList('techNews',d.news?.technology);
-renderAiOverview(d.ai_summaries?.overview);renderBrief(d.ai_summaries?.overview);
+renderAiOverview(d.ai_summaries?.overview);renderBrief(d.ai_summaries);
 renderAiSummary('aiMarket',d.ai_summaries?.market);renderAiSummary('aiGold',d.ai_summaries?.gold);renderAiSummary('aiWorld',d.ai_summaries?.world);renderAiSummary('aiTaiwan',d.ai_summaries?.taiwan);renderAiSummary('aiTechnology',d.ai_summaries?.technology);
 setNewsStatus('worldUpdated',d.news?.world_status,d.news?.world_updated_at);
 setNewsStatus('twUpdated',d.news?.taiwan_status,d.news?.taiwan_updated_at);
@@ -548,11 +548,14 @@ if(manual){document.getElementById('updated').textContent+='；本次手動讀�
 finally{if(manual&&btn){btn.disabled=false;btn.textContent='↻ 重新載入';}}
 }
 function parseAnalysisTime(s){if(!s)return NaN;return Date.parse(String(s).replace(/^([0-9-]+) ([0-9:]+) Asia\/Taipei$/, "$1T$2+08:00"));}
-function renderBrief(item){
- const time=item?.analyzed_at,stamp=parseAnalysisTime(time),stale=!Number.isFinite(stamp)||Date.now()-stamp>130*60000;
+function renderBrief(summaries){
+ const item=summaries?.overview,time=item?.analyzed_at;
+ const keys=["market","gold","world","taiwan","technology","overview"];
+ const overdue=keys.filter(k=>{const stamp=parseAnalysisTime(summaries?.[k]?.analyzed_at);return !Number.isFinite(stamp)||stamp>Date.now()||Date.now()-stamp>65*60000;});
+ const stale=overdue.length>0;
  document.getElementById("briefText").textContent=item?.fact||"尚無 AI 綜合研判，請先參考下方行情與新聞。";
  document.getElementById("briefTime").textContent=time?"分析："+time:"尚無分析";
- document.getElementById("aiFreshness").textContent=stale?"AI 更新逾期或時間未知；沿用既有分析":"AI 分析已更新";
+ document.getElementById("aiFreshness").textContent=stale?("AI "+(overdue.length===6?"全部逾期或時間未知":"部分逾期或時間未知")+"（"+overdue.length+"/6）；沿用既有分析"):"AI 六區塊分析已更新";
  document.getElementById("aiFreshness").style.color=stale?"#81541a":"#38603e";
 }
 const seriesColors=["#58654f","#b2642e","#27734f","#75559d","#a54f78"];
