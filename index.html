@@ -130,7 +130,7 @@ h1{font-size:clamp(25px,5vw,36px);color:#172333;letter-spacing:-.045em}
 #status{color:#287255;background:#e9f5ee;border-color:#d2eadb;white-space:normal;font-size:12px}
 #status[data-warning="true"]{color:#8d4e12;background:#fff5df;border-color:#ebd7b8}
 #status[data-warning="true"]:before{background:#c0802c;flex-shrink:0}
-.health-link{text-decoration:none}
+.health-link{display:none}
 .layer-nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.98);border-block:1px solid var(--line);box-shadow:0 3px 12px #14243a07}
 .layer-nav>div{display:flex;max-width:1120px;padding:0 25px;margin:auto;gap:4px}
 .layer-nav a{flex:1;text-align:center;color:#64748b;padding:13px 4px 11px;font-size:14px;font-weight:650;border-bottom:3px solid transparent}
@@ -267,16 +267,15 @@ li,#worldUpdated,#twUpdated,#techUpdated{border-color:var(--line)}
 .quote-panel a{color:var(--blue)}
 .quote-panel h3{font-size:14px;margin:17px 0 9px;color:var(--blue)}
 @media(max-width:760px){
-  html{scroll-padding-top:16px;scroll-padding-bottom:calc(75px + env(safe-area-inset-bottom,0px))}
-  body{padding-bottom:calc(75px + env(safe-area-inset-bottom,0px))}
+  html{scroll-padding-top:75px}
   header,main,footer{padding-left:16px;padding-right:16px}
-  header{padding-top:26px;padding-bottom:6px}
+  header{padding-top:26px;padding-bottom:16px}
   .brand-row{gap:8px}
   .meta{margin-top:13px;gap:4px 13px}
-  .layer-nav{position:fixed;top:auto;bottom:0;left:0;right:0;z-index:20;padding-bottom:env(safe-area-inset-bottom,0px);border-bottom:0}
+  .layer-nav{position:sticky;top:0;z-index:20}
   .layer-nav>div{gap:5px;padding:0 10px}
-  .layer-nav a{padding:12px 3px 11px;border-bottom:0;border-top:3px solid transparent;min-height:52px;font-size:14px}
-  .layer-nav a[aria-current]{background:#eeeee6}
+  .layer-nav a{padding:12px 3px 11px;border-bottom:3px solid transparent;min-height:46px;font-size:14px}
+  .layer-nav a[aria-current]{color:var(--blue);border-color:var(--blue)}
   .workspace-section{margin-top:25px;scroll-margin-top:8px}
   .section-head{margin-bottom:13px}
   .section-head h2{font-size:20px}
