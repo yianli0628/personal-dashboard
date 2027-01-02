@@ -10199,11 +10199,17 @@
   },
   "ai_summaries": {
     "market": {
-      "analyzed_at": "2027-01-02 16:14 Asia/Taipei",
-      "fact": "data.json最近行情日期為2026-12-31：加權指數38,835.27點（-240.64），台積電2,150元（-25）；聯發科3,740元（+20）、鴻海224.5元（-1）、台達電1,115元（+25）、日月光投控511元（-3）。2027-01-02為週末，以上不是盤中報價。",
-      "analysis": "本輪新增查核顯示，中東衝突升級令能源風險溢價受到關注；Reuters報導週末IG平台WTI期貨一度近升8%，但這不是正式交易所結算價。聯合報引述分析師認為台股核心仍需觀察AI實質需求。推論：下個交易日可能同時反映地緣風險、能源成本與AI基本面，現有收盤資料早於事件，不能歸因。",
-      "caveat": "行情日期停留在2026-12-31，非即時。週末IG報價非正式期貨結算價；資料未提供同步美元指數、美債殖利率及台股開市後反應。",
+      "analyzed_at": "2027-01-02 17:52 Asia/Taipei",
+      "fact": "資料檔最近正式收盤日 2026-12-31：加權指數 38,835.27（-240.64 點）、台積電 2,150 元（-25 元）；聯發科 3740 元（+20）、鴻海 224.5 元（-1）、台達電 1115 元（+25）、日月光投控 511 元（-3）。 中央社週報亦確認台股封關指數。證交所新年首個交易日為1月4日。",
+      "analysis": "週末新出現的航運保障不確定性與晶片管制生效訊息，將是開市後需要檢驗的兩個因素；若油價及運輸成本持續走高，企業利潤與通膨壓力可能上升；AI供應鏈的政策風險與需求韌性需分開評估。",
+      "caveat": "目前無台股盤中報價；既有收盤行情早於本輪事件，不能將其漲跌歸因於最新新聞。全球參考報價亦非台股成交。",
       "sources": [
+        {
+          "name": "中央社",
+          "title": "1227-0102一週大事",
+          "url": "https://www.cna.com.tw/news/ahel/202701025002.aspx",
+          "published_at": "2027-01-02"
+        },
         {
           "name": "Reuters",
           "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
@@ -10212,29 +10218,35 @@
         },
         {
           "name": "Associated Press",
-          "title": "US and Israel relaunch campaign against Iran and target key leaders, as unpopular war escalates anew",
-          "url": "https://apnews.com/article/d9b59bdb470d0c2389b49999b4b51876",
+          "title": "Here's where things stand as US and Israel attack Iran and Tehran responds",
+          "url": "https://apnews.com/article/3a8d6e7932bd765ac519cd7775c17223",
           "published_at": "2027-01-02"
         },
         {
-          "name": "經濟日報",
-          "title": "美國再打伊朗 分析師：政治因素影響有限 股市關鍵仍在AI",
-          "url": "https://money.udn.com/money/story/5607/9976082",
-          "published_at": "2027-01-02 12:24"
+          "name": "Reuters",
+          "title": "US restricts China's access to AI chips following Nvidia scandal",
+          "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
+          "published_at": "2027-01-02（報導更新日）"
         },
         {
           "name": "中央社",
           "title": "AI續撐2027年經濟成長　投資效益待檢驗與資安風險成變數",
           "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
-          "published_at": "2027-01-02 09:21（更新09:52）"
+          "published_at": "2027-01-02"
+        },
+        {
+          "name": "Associated Press",
+          "title": "Global markets are closed, set to reopen next week for the new year",
+          "url": "https://apnews.com/article/336451e25b4884a601ec0e85366b7543",
+          "published_at": "2027-01-01"
         }
       ]
     },
     "gold": {
-      "analyzed_at": "2027-01-02 16:14 Asia/Taipei",
-      "fact": "資料檔黃金現貨參考值US$3,577.63/金衡盎司，換算約NT$3,816.75/克；USD/TWD為33.182384。COMEX期貨歷史最新日期2026-12-31，價格US$3,596.7/盎司，與現貨不同。",
-      "analysis": "Reuters與AP報導中東衝突升級，可能提高避險需求；但能源價格上升若推高通膨與實質利率，或美元走強，可能抵銷黃金支撐。上述是傳導推論，不能據此判定金價必漲。現有資料沒有同步美元指數與實質殖利率，無法拆解當下價格驅動因素。",
-      "caveat": "現貨、COMEX期貨及匯率資料時間戳不同；USD/TWD更新時間早於現貨金價。台幣每克是匯率與重量換算，非銀樓牌價，未含溢價、工資及買賣價差。",
+      "analyzed_at": "2027-01-02 17:52 Asia/Taipei",
+      "fact": "資料檔現貨參考 US$3,577.63/金衡盎司，匯率 USD/TWD 33.182384；換算 NT$3,816.75/克、NT$14,312.82/錢。COMEX 期貨歷史 2026-12-31 為 US$3,596.70/盎司，非現貨。",
+      "analysis": "Reuters報導能源供應疑慮升高，AP亦確認區域衝突加劇。推論：避險需求或支持金價，但若油價推動通膨與利率預期上行，美元或實質利率的變動可能抵銷黃金避險效應。下週比較同期美元與美債實質殖利率再驗證。",
+      "caveat": "現貨和匯率的來源及更新時間不同；目前為週末參考值，換算價不含銀樓工資、溢價與買賣價差，非實際牌價。",
       "sources": [
         {
           "name": "Reuters",
@@ -10244,17 +10256,23 @@
         },
         {
           "name": "Associated Press",
-          "title": "US and Israel relaunch campaign against Iran and target key leaders, as unpopular war escalates anew",
-          "url": "https://apnews.com/article/d9b59bdb470d0c2389b49999b4b51876",
+          "title": "Here's where things stand as US and Israel attack Iran and Tehran responds",
+          "url": "https://apnews.com/article/3a8d6e7932bd765ac519cd7775c17223",
           "published_at": "2027-01-02"
+        },
+        {
+          "name": "Associated Press",
+          "title": "Global markets are closed, set to reopen next week for the new year",
+          "url": "https://apnews.com/article/336451e25b4884a601ec0e85366b7543",
+          "published_at": "2027-01-01"
         }
       ]
     },
     "world": {
-      "analyzed_at": "2027-01-02 16:14 Asia/Taipei",
-      "fact": "Reuters與AP於1月2日均報導美國、以色列對伊朗發動新一輪攻擊及伊朗反擊，顯示區域衝突升高。Reuters報導週末IG平台WTI期貨一度近升8%，市場關注能源設施與航運風險。",
-      "analysis": "兩家獨立媒體對新一輪攻擊及衝突升級交叉報導。傳導推論：若能源設施或荷莫茲海峽航運實際受阻，原油、運費及保險成本可能上升，進而影響通膨與企業成本；若供應未受實質干擾，週末風險溢價可能回落。未核實軍事細節不作定論。",
-      "caveat": "衝突持續發展，軍事目標、戰果及各方說法需持續交叉核對。週末IG平台報價不是正式交易所結算價。",
+      "analyzed_at": "2027-01-02 17:52 Asia/Taipei",
+      "fact": "Reuters及AP皆報導中東衝突再度升級，原油供應與荷莫茲海峽通航風險受到關注。Reuters轉述Bloomberg稱部分商業船舶取得通航保障面臨新限制。另Reuters報導美國加強對中國先進AI晶片及相關設備的出口管制。",
+      "analysis": "若商船通行或能源供應受到實質干擾，可能增加油價風險溢價、航運保險及企業成本。晶片政策則透過出口許可和供應鏈查核增加不確定性，兩項風險可能同時影響亞洲科技股，但需要開市後數據確認。",
+      "caveat": "航運保障消息屬媒體轉述，未獨立確認實際船舶通行及供應中斷程度；避免將未核實的軍事消息視為事實。",
       "sources": [
         {
           "name": "Reuters",
@@ -10264,78 +10282,102 @@
         },
         {
           "name": "Associated Press",
-          "title": "US and Israel relaunch campaign against Iran and target key leaders, as unpopular war escalates anew",
-          "url": "https://apnews.com/article/d9b59bdb470d0c2389b49999b4b51876",
+          "title": "Here's where things stand as US and Israel attack Iran and Tehran responds",
+          "url": "https://apnews.com/article/3a8d6e7932bd765ac519cd7775c17223",
           "published_at": "2027-01-02"
+        },
+        {
+          "name": "Reuters（轉述 Bloomberg）",
+          "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
+          "url": "https://www.investing.com/news/world-news/us-military-suspends-hormuz-transit-for-shipping-companies-bloomberg-news-reports-5109738",
+          "published_at": "2027-01-02"
+        },
+        {
+          "name": "Reuters",
+          "title": "US restricts China's access to AI chips following Nvidia scandal",
+          "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
+          "published_at": "2027-01-02（報導更新日）"
         }
       ]
     },
     "taiwan": {
-      "analyzed_at": "2027-01-02 16:14 Asia/Taipei",
-      "fact": "中央社1月2日報導，AI仍支撐台灣2027年經濟展望，但投資效益、CSP資本支出、供電與資安是變數。Reuters及AP報導賴清德元旦談話強調兩岸和平與維持現狀；Reuters另報導其回應美方對台灣與晶片產業的描述。",
-      "analysis": "台灣科技產業同時面臨AI需求與美國晶片出口管制合規成本。中東能源風險若擴大，可能增加能源進口、運輸及保險成本，但目前缺少量化曝險資料。兩岸及美台政策訊號可能影響市場風險評估，仍需以正式政策與後續行動判斷。",
-      "caveat": "經濟展望屬預測而非已實現數據；總統談話為政策表述，不等同政策變更。台股最近收盤日為2026-12-31，不能視為本輪事件後反應。",
+      "analyzed_at": "2027-01-02 17:52 Asia/Taipei",
+      "fact": "央行12月17日預測2027年台灣GDP成長7.08%，CPI成長2.02%；中央社1月2日報導AI投資效益及資安風險為景氣變數。經濟部長日前表示晶片出口管制增加業者查核責任，但AI需求仍在。",
+      "analysis": "已核對央行原始公告：高基期下出口、民間投資的支撐仍取決於AI需求。若國際油價及海運成本走高，台灣進口成本與通膨可能承壓。需觀察央行預測假設是否因新事件改變。",
+      "caveat": "央行數值是12月預測，非已實現數據，亦未必納入本輪中東新情勢；經長說法為政策評估，並不代表每家公司訂單一定成長。",
       "sources": [
+        {
+          "name": "中央銀行",
+          "title": "中央銀行理監事聯席會議決議新聞稿",
+          "url": "https://www.cbc.gov.tw/tw/cp-302-197347-b0c83-1.html",
+          "published_at": "2026-12-17"
+        },
         {
           "name": "中央社",
           "title": "AI續撐2027年經濟成長　投資效益待檢驗與資安風險成變數",
           "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
-          "published_at": "2027-01-02 09:21（更新09:52）"
-        },
-        {
-          "name": "Reuters",
-          "title": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
-          "url": "https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/",
-          "published_at": "2027-01-01"
-        },
-        {
-          "name": "Associated Press",
-          "title": "Taiwan's Lai calls for peace with China as Xi urges reunification",
-          "url": "https://apnews.com/article/fa20009cd3acf4046fdb10996effae67",
-          "published_at": "2027-01-01"
+          "published_at": "2027-01-02"
         },
         {
           "name": "中央社",
           "title": "美晶片出口管制法案將生效　經長：AI趨勢不變、訂單持續",
           "url": "https://www.cna.com.tw/news/afe/202612290033.aspx",
-          "published_at": "2026-12-29 09:54（更新10:02）"
-        }
-      ]
-    },
-    "technology": {
-      "analyzed_at": "2027-01-02 16:14 Asia/Taipei",
-      "fact": "中央社指出AI仍為台灣經濟及出口的重要支撐，但AI投資回報、CSP資本支出、供電與資安風險待檢驗。美國晶片出口管制新法及相關合規要求是台灣供應鏈需關注的政策變數。",
-      "analysis": "晶片管制可能提高終端用途查核、KYC與轉運追蹤成本；影響依產品分類、客戶及法規細則而異。AI需求可支撐先進製程、封裝、伺服器與電力設備，但能否延續取決於CSP資本支出、應用變現及供電。中東能源成本若長期上升，亦可能增加資料中心與製造業營運成本。",
-      "caveat": "不得將媒體對監管提案或市場傳聞視為已生效法規；法規適用範圍以正式法條與主管機關公告為準。AI需求需以企業財報、訂單與資本支出驗證。",
-      "sources": [
-        {
-          "name": "中央社",
-          "title": "AI續撐2027年經濟成長　投資效益待檢驗與資安風險成變數",
-          "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
-          "published_at": "2027-01-02 09:21（更新09:52）"
-        },
-        {
-          "name": "中央社",
-          "title": "美晶片出口管制法案將生效　經長：AI趨勢不變、訂單持續",
-          "url": "https://www.cna.com.tw/news/afe/202612290033.aspx",
-          "published_at": "2026-12-29 09:54（更新10:02）"
+          "published_at": "2026-12-29"
         },
         {
           "name": "Reuters",
           "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
           "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+          "published_at": "2027-01-02"
+        }
+      ]
+    },
+    "technology": {
+      "analyzed_at": "2027-01-02 17:52 Asia/Taipei",
+      "fact": "Reuters報導美國新法加強限制中國取得先進AI晶片，涉及流向追蹤及設備出口限制；中央社亦報導法案今日生效（其消息引自Reuters）。台灣央行及中央社分別指出AI投資支撐出口，同時需關注資本支出、監管與資安。",
+      "analysis": "新法可能增加終端客戶審查和轉運合規成本；影響依產品與執行細則而異。對台積電及封裝、伺服器、電力設備供應鏈，應同時核對雲端大廠資本支出、訂單交付以及新規適用範圍，不單以法案新聞判斷需求。",
+      "caveat": "中央社新法報導引用Reuters，非獨立的第二來源；本輪未取得可讀正式法條，因此法律細節以主管機關公告為準。對公司影響是推論。",
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "US restricts China's access to AI chips following Nvidia scandal",
+          "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
+          "published_at": "2027-01-02（報導更新日）"
+        },
+        {
+          "name": "中央社",
+          "title": "輝達風波後新法上路　美限制中國取得AI晶片",
+          "url": "https://www.cna.com.tw/news/aopl/202701020104.aspx",
+          "published_at": "2027-01-02"
+        },
+        {
+          "name": "中央社",
+          "title": "美晶片出口管制法案將生效　經長：AI趨勢不變、訂單持續",
+          "url": "https://www.cna.com.tw/news/afe/202612290033.aspx",
+          "published_at": "2026-12-29"
+        },
+        {
+          "name": "中央銀行",
+          "title": "中央銀行理監事聯席會議決議新聞稿",
+          "url": "https://www.cbc.gov.tw/tw/cp-302-197347-b0c83-1.html",
+          "published_at": "2026-12-17"
+        },
+        {
+          "name": "中央社",
+          "title": "AI續撐2027年經濟成長　投資效益待檢驗與資安風險成變數",
+          "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
           "published_at": "2027-01-02"
         }
       ]
     },
     "overview": {
-      "analyzed_at": "2027-01-02 16:14 Asia/Taipei",
-      "fact": "截至2027-01-02 16:14（台灣時間），資料檔台股最近交易日為2026-12-31，非盤中即時報價；國際焦點為美以對伊朗新一輪攻擊及伊朗反擊，Reuters報導週末IG平台WTI期貨一度近升8%。台灣AI成長動能仍在，但投資效益與出口管制合規成本需同步檢驗。",
-      "key_events": "1. 中東：Reuters與AP均報導美以對伊朗新一輪攻擊及伊朗反擊。2. 能源：Reuters報導週末IG平台WTI期貨一度近升8%，不是正式交易所結算價。3. 台灣AI：中央社指出AI仍是經濟動能，但投資回報、CSP資本支出、供電與資安為風險變數。4. 台灣政策：賴清德元旦談話強調兩岸和平與維持現狀，Reuters及AP均有報導。5. 台股行情：資料檔仍為12月31日收盤，無法反映本輪週末事件後市場反應。",
-      "cross_market_links": "中東衝突可能經由能源設施、航運與保險成本影響原油及通膨預期，若持續可能增加台灣能源進口與企業成本，但目前缺乏台灣實際曝險量化資料。AI需求可支撐台灣半導體、伺服器及電力設備，但CSP資本支出與應用變現仍待數據驗證。晶片出口管制透過終端用途及轉運查核影響供應鏈合規成本。黃金避險需求與美元、實質利率可能相互抵銷；缺乏同步美元指數與實質殖利率，不能斷言金價方向。台股12月31日收盤早於本輪新聞，不應將當日漲跌歸因於伊朗事件。",
-      "market_implications": "以下為分析推論，不是確定漲跌預測或個人化投資建議：若中東能源供應或航運持續受阻，原油、運費及保險成本可能推升通膨預期並壓縮企業利潤；若沒有實際供應中斷，短期風險溢價可能回落。台灣科技供應鏈的中期重點仍是AI需求持續性與出口合規成本。黃金需同時觀察美元及實質利率，不能僅以地緣政治推定走勢。",
-      "watchlist": "1. 伊朗後續反擊及區域能源設施、荷莫茲海峽航運是否受影響。2. 正式市場開市後Brent、WTI、油輪運費及戰爭保險報價。3. 美國晶片出口管制執行細則與台灣業者KYC/轉運查核。4. 台積電1月14日法說會的營運展望、先進製程需求與資本支出。5. CSP資本支出、AI應用收入、資安事件與資料中心供電。6. 美元指數、美債實質殖利率、黃金現貨、COMEX期貨及USD/TWD同步變化。",
-      "caveat": "本次分析依2027-01-02 16:14台灣時間可得報導與資料檔。台股最近交易日為2026-12-31；WTI週末IG平台報價非正式結算價。現貨金、COMEX期貨及匯率時間戳不同。衝突仍在發展，未經獨立核實的軍事細節不作事實陳述；經濟展望及市場影響均須後續資料驗證。",
+      "analyzed_at": "2027-01-02 17:52 Asia/Taipei",
+      "fact": "2026-12-31台股仍是週末最近收盤。中東能源與航運風險升高，美國新一輪AI晶片管制亦受到關注；央行原先預估2027年GDP成長7.08%，仍有AI投資與通膨風險。",
+      "key_events": "1. Reuters及AP均報導中東局勢升高。2. Reuters轉述Bloomberg報導荷莫茲商船通航保障受限。3. Reuters報導美國晶片出口管制新法，中央社轉述今日生效。4. 央行12月預測及中央社今日報導顯示AI是台灣成長動能，投資效益、監管及資安待觀察。5. 台股1月4日恢復交易，最新收盤尚無法反映週末消息。",
+      "cross_market_links": "航運及能源供應若受阻，原油、運費與保險成本可能推高進口通膨及企業成本；對台灣製造、運輸和資料中心營運的影響需以實際成本驗證。利率與美元若同步上行，可能抵銷黃金避險需求。晶片管制增加供應鏈流向追蹤及客戶查核不確定性；AI需求仍須以雲端資本支出和企業財報確認。",
+      "market_implications": "以下屬推論：下個交易日市場可能同時評估能源供給與科技出口政策，並非單一利多或利空。若運輸中斷並未擴大，油價風險溢價亦可能回落。缺少同步油價、美元及美債實質殖利率，無法可靠推估黃金方向。",
+      "watchlist": "1. 1月4日台股開市後六個追蹤標的及正式原油行情；2. 航運實際通行與保險成本；3. 美元、實質利率、黃金與USD/TWD同步報價；4. 晶片出口法規正式細則和企業揭露；5. 雲端服務商資本支出及AI應用回報。",
+      "caveat": "分析時間為台灣時間；週末非台股交易日。航運保障為媒體轉述，未核實實際通航受阻量；央行成長及通膨是先前預測。晶片法案報導尚未核對正式法條，不能視為精確法律意見。本摘要非投資建議。",
       "sources": [
         {
           "name": "Reuters",
@@ -10345,39 +10387,45 @@
         },
         {
           "name": "Associated Press",
-          "title": "US and Israel relaunch campaign against Iran and target key leaders, as unpopular war escalates anew",
-          "url": "https://apnews.com/article/d9b59bdb470d0c2389b49999b4b51876",
+          "title": "Here's where things stand as US and Israel attack Iran and Tehran responds",
+          "url": "https://apnews.com/article/3a8d6e7932bd765ac519cd7775c17223",
           "published_at": "2027-01-02"
+        },
+        {
+          "name": "Reuters（轉述 Bloomberg）",
+          "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
+          "url": "https://www.investing.com/news/world-news/us-military-suspends-hormuz-transit-for-shipping-companies-bloomberg-news-reports-5109738",
+          "published_at": "2027-01-02"
+        },
+        {
+          "name": "Reuters",
+          "title": "US restricts China's access to AI chips following Nvidia scandal",
+          "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
+          "published_at": "2027-01-02（報導更新日）"
+        },
+        {
+          "name": "中央社",
+          "title": "輝達風波後新法上路　美限制中國取得AI晶片",
+          "url": "https://www.cna.com.tw/news/aopl/202701020104.aspx",
+          "published_at": "2027-01-02"
+        },
+        {
+          "name": "中央銀行",
+          "title": "中央銀行理監事聯席會議決議新聞稿",
+          "url": "https://www.cbc.gov.tw/tw/cp-302-197347-b0c83-1.html",
+          "published_at": "2026-12-17"
         },
         {
           "name": "中央社",
           "title": "AI續撐2027年經濟成長　投資效益待檢驗與資安風險成變數",
           "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
-          "published_at": "2027-01-02 09:21（更新09:52）"
+          "published_at": "2027-01-02"
         },
         {
           "name": "中央社",
-          "title": "美晶片出口管制法案將生效　經長：AI趨勢不變、訂單持續",
-          "url": "https://www.cna.com.tw/news/afe/202612290033.aspx",
-          "published_at": "2026-12-29 09:54（更新10:02）"
-        },
-        {
-          "name": "Reuters",
-          "title": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
-          "url": "https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/",
-          "published_at": "2027-01-01"
-        },
-        {
-          "name": "Associated Press",
-          "title": "Taiwan's Lai calls for peace with China as Xi urges reunification",
-          "url": "https://apnews.com/article/fa20009cd3acf4046fdb10996effae67",
-          "published_at": "2027-01-01"
-        },
-        {
-          "name": "經濟日報",
-          "title": "美國再打伊朗 分析師：政治因素影響有限 股市關鍵仍在AI",
-          "url": "https://money.udn.com/money/story/5607/9976082",
-          "published_at": "2027-01-02 12:24"
+          "title": "1227-0102一週大事",
+          "url": "https://www.cna.com.tw/news/ahel/202701025002.aspx",
+          "published_at": "2027-01-02"
         }
       ]
     }
