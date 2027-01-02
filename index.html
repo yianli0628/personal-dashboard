@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0b1220"><title>LCY金融資訊網</title>
+<meta name="theme-color" content="#f5f7fa"><title>LCY金融資訊網</title>
 <style>
 :root{color-scheme:dark;--bg:#0b1220;--panel:#142137;--line:#293b55;--muted:#9aabc2;--text:#edf3fb;--blue:#72bdff;--green:#57d6a0;--red:#ff8585}
 *{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#09111e,#14233a);color:var(--text);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
@@ -117,8 +117,96 @@ footer{color:#99958b}
 .overview-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}.overview-item{background:#faf9f6;border:1px solid #eeece6;border-radius:6px;padding:12px}.overview-item strong{display:block;color:#625640;font-size:11px;margin-bottom:5px}.overview-item p{margin:0;font-size:12px;line-height:1.8;color:#55534c}.overview-sources{font-size:10px;color:#89877f;line-height:1.7;margin-top:10px;overflow-wrap:anywhere}@media(max-width:520px){.overview-grid{grid-template-columns:1fr}}
 .ai-summary{margin-top:15px;padding:14px 15px;background:#f8f7f3;border:1px solid #ebe7de;border-left:3px solid #a58b68;border-radius:6px}.ai-summary-head{display:flex;align-items:center;gap:7px;margin-bottom:9px;color:#625640;font-size:12px;font-weight:700}.ai-summary-time{margin-left:auto;color:#99958b;font-size:10px;font-weight:400}.ai-summary p{margin:7px 0 0;font-size:11px;line-height:1.8;color:#55534c}.ai-summary strong{color:#393831}.ai-summary .ai-caveat{color:#8b7961}
 
-/* Hide raw data-file generation timestamp from the public page */
-#updated{display:none!important}
+
+/* LCY product architecture: three clear sections, mobile-first white dashboard */
+:root{--bg:#f5f7fa;--panel:#fff;--line:#e2e7ed;--muted:#64748b;--text:#172333;--blue:#245d91;--green:#15704e;--red:#ba3d46}
+html,body{background:var(--bg);color:var(--text);letter-spacing:0}
+html{scroll-padding-top:75px}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei",sans-serif;font-size:15px}
+header{padding-top:32px;padding-bottom:17px}
+h1{font-size:clamp(25px,5vw,36px);color:#172333;letter-spacing:-.045em}
+.brand-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.meta{display:flex;justify-content:space-between;margin-top:12px;font-size:12px;color:var(--muted)}
+#status{color:#287255;background:#e9f5ee;border-color:#d2eadb;white-space:normal;font-size:12px}
+#status[data-warning="true"]{color:#8d4e12;background:#fff5df;border-color:#ebd7b8}
+#status[data-warning="true"]:before{background:#c0802c;flex-shrink:0}
+.health-link{text-decoration:none}
+.layer-nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.98);border-block:1px solid var(--line);box-shadow:0 3px 12px #14243a07}
+.layer-nav>div{display:flex;max-width:1120px;padding:0 25px;margin:auto;gap:4px}
+.layer-nav a{flex:1;text-align:center;color:#64748b;padding:13px 4px 11px;font-size:14px;font-weight:650;border-bottom:3px solid transparent}
+.layer-nav a[aria-current]{color:#245d91;border-color:#245d91}
+.workspace-section{margin-top:26px;scroll-margin-top:12px}
+.section-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.section-head h2{margin:0;font-size:21px;color:#172333;letter-spacing:-.03em}
+.dashboard-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.dashboard-grid>.wide{grid-column:1/-1}
+.market-grid{grid-template-columns:repeat(12,minmax(0,1fr))}
+.market-grid>section:first-child{grid-column:span 8}
+.market-grid>section:nth-child(2){grid-column:span 4}
+.news-grid{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.card,section.card.wide:last-child{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 2px 6px #21344806;padding:19px}
+.card h2{font-size:17px;color:var(--text);margin-bottom:14px}
+.bar h2{margin:0}
+.brief{padding:15px 18px;margin-bottom:14px;background:#eef4fb;border:1px solid #d9e5f2;border-radius:12px}
+.brief-head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:#245d91}
+.brief p{margin:8px 0;font-size:14px;line-height:1.65}
+.brief a,.overview-sources a{color:#245d91;text-decoration:underline;text-underline-offset:3px}
+.market-main,.metric,.stock-chart-panel,.overview-item{background:#f7f9fc;border-color:#e4e9ef}
+.stock-chart-panel{margin-top:0;border-radius:9px;padding:15px}
+.market-main:after{display:none}
+.market-main .value,.value,.stock-tile .stock-price{color:var(--text)}
+.market-main .label,.market-section-title strong,.stock-tile .stock-name{color:var(--text)}
+.market-sub{border-color:var(--line)}
+.market-cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.stock-tile{border-color:var(--line);min-height:88px;font:inherit}
+.stock-tile.selected{border-color:#245d91;background:#eef4fb;box-shadow:inset 0 0 0 1px #245d91}
+.stock-tile:hover{transform:none}
+.stock-chart-tab,.btn{color:#34475b;background:#fff;border-color:#d6dfe9;border-radius:7px;min-height:40px;font-size:13px}
+.stock-chart-tab.active,.btn.active{color:#245d91;background:#eaf2fc;border-color:#8caed0}
+.stock-chart-tab:focus-visible,.btn:focus-visible,a:focus-visible{outline:3px solid #7ba7d3;outline-offset:2px}
+.stock-chart-controls{font-size:13px}.stock-chart-ma label{display:inline-flex;align-items:center;min-height:38px}
+.stock-chart-ma input{width:16px;height:16px;accent-color:#245d91}
+.stock-chart-stat strong{overflow-wrap:anywhere}
+.stock-chart-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.stock-candle-detail{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.candle-detail-item strong{white-space:normal;overflow-wrap:anywhere}
+.chart-step{display:flex;justify-content:flex-end;gap:6px;margin:7px 0}
+.chart-step .btn:disabled{opacity:.45;cursor:default}
+.label,.muted,.note,.news-meta,.stock-tile .ticker,.stock-chart-legend,.stock-chart-stat .label,.candle-detail-item span,.ai-summary-time,.overview-sources{color:var(--muted);font-size:12px;line-height:1.6}
+.note{overflow-wrap:anywhere}
+.news-title{font-size:14px;color:#26394c}
+.tag{font-size:11px;color:#516780;background:#f0f4f8;border-color:#e2e7ed}
+.up{color:var(--red)}.down{color:var(--green)}
+.ai-summary{margin-top:0;background:#f8fafc;border-color:#e3e9f0;border-left-color:#5483b0}
+.ai-summary-head{font-size:14px;color:#245d91;flex-wrap:wrap}
+.ai-summary p,.overview-item p{font-size:14px;color:#344254;line-height:1.7}
+.overview-item strong{color:#245d91;font-size:13px}
+.ai-summary .ai-caveat{color:#675a49}
+.ai-summary-time{margin-left:0}
+#updated{display:block!important;color:var(--text);font-size:13px}
+#compareChart{display:block;width:100%;height:245px}
+.comparison-controls{display:flex;flex-wrap:wrap;gap:5px}
+.compare-legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:8px;margin-top:8px}
+.compare-item{padding:10px;border:1px solid var(--line);border-radius:7px;background:#fff;font-size:12px}
+.compare-item strong{display:block;font-size:18px;font-variant-numeric:tabular-nums}
+#stockCandleChart{min-width:0}
+@media(max-width:760px){
+ header{padding-top:23px} .meta{justify-content:flex-start;gap:4px 13px}
+ .layer-nav>div{padding:0 12px}
+ .workspace-section{margin-top:23px}
+ .dashboard-grid,.market-grid,.news-grid{grid-template-columns:1fr;gap:12px}
+ .market-grid>section:first-child,.market-grid>section:nth-child(2){grid-column:1}
+ .card,section.card.wide:last-child{padding:15px}
+ .market-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .stock-chart-panel{padding:8px}
+ .stock-chart-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .stock-chart-ma{width:100%;margin-left:0!important}
+ .bar{flex-wrap:wrap}
+ .section-head h2{font-size:20px}
+ .brief{padding:12px 14px}
+}
+@media(max-width:380px){.market-hero{grid-template-columns:1fr 1fr}.market-main .value{font-size:23px}.stock-chart-tab{padding:7px 9px}.stock-chart-ma label{margin-left:3px}}
+
 </style><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-G2QJC0583F"></script>
 <script>
@@ -129,35 +217,53 @@ footer{color:#99958b}
 </script>
 </head>
 <body>
-<header><h1>LCY金融資訊網</h1><p>股市・黃金・國際焦點・台灣焦點</p><div class="meta"><span id="status">正在讀取最新資料…</span>　｜　資料來源依排程更新・頁面每 5 分鐘重新讀取　｜　頁面時間：<span id="clock">--</span></div></header>
-<main><div class="grid">
-<section class="card wide" id="aiOverviewSection">
-  <div class="bar"><h2>今日綜合研判 <span class="tag">AI 跨板塊分析</span></h2><span class="label">整合新聞・行情・產業脈動</span></div>
-  <div id="aiOverview"><div class="ai-summary"><div class="ai-summary-head">✦ AI 助理｜今日整體觀察</div><p>等待下一次綜合分析更新。</p></div></div>
+<header><div class="brand-row"><h1>LCY金融資訊網</h1><a class="health-link" href="#dataStatus"><span id="status" role="status">正在讀取資料…</span></a></div><div class="meta"><span id="lastUpdate">資料更新時間：等待資料</span><span>台灣時間 <span id="clock">--</span></span></div></header>
+<nav class="layer-nav" aria-label="主要功能"><div><a href="#marketHome" aria-current="location">市場總覽</a><a href="#deepAnalysis">深入分析</a><a href="#aiAnalysis">AI 研判</a></div></nav>
+<main>
+<section class="workspace-section" id="marketHome" aria-labelledby="marketHeading">
+<div class="section-head"><h2 id="marketHeading">快速掌握市場</h2><span id="marketDate" class="label">交易日期待確認</span></div>
+<div class="brief"><div class="brief-head"><strong>今日市場焦點</strong><span id="briefTime" class="label"></span></div><p id="briefText">正在讀取市場研判…</p><a href="#aiAnalysis">查看完整 AI 研判 →</a></div>
+<div class="dashboard-grid market-grid"><section class="card wide"><div class="bar"><h2>股市行情 </h2><button class="btn" id="refreshBtn" type="button" onclick="loadData(true)">↻ 重新載入</button></div>
+<div class="market-hero"><div class="market-main"><div class="label">台積電（2330）</div><div class="value" id="stock">—</div><div class="change neutral" id="stockChange">等待資料</div><div class="market-sub"><span class="label">台股核心權值</span><span class="label">半導體龍頭</span></div></div><div class="market-main"><div class="label">台灣加權指數</div><div class="value" id="index">—</div><div class="change neutral" id="indexChange">等待資料</div><div class="market-sub"><span class="label">上市市場</span><span class="label">大盤指數</span></div></div></div><div class="market-section-title"><strong>科技與半導體觀察清單</strong><span class="label">選擇股票查看 K 線</span></div><div id="watchlist" class="market-cards"><div class="stock-tile muted">等待資料</div></div><p class="note" id="marketNote">追蹤台積電、半導體供應鏈、AI 與台股大盤。行情以可取得的最新官方／公開報價為準。</p></section>
+<section class="card"><h2>黃金行情 </h2>
+<div class="metric"><div class="label">國際現貨金價（USD／盎司）</div><div class="value" id="goldUsd">—</div><div class="muted" id="goldTime">等待資料</div></div>
+<div style="height:10px"></div><div class="metric"><div class="label">換算新台幣（約／錢，1錢＝3.75克）</div><div class="value" id="goldTwdQian">—</div><div class="muted">依國際現貨金價及 USD/TWD 匯率換算</div></div><div style="height:10px"></div><div class="metric"><div class="label">換算新台幣（約／克）</div><div class="value" id="goldTwd">—</div><div class="muted" id="fxRate">等待匯率</div><div class="muted" id="fxTime">匯率更新時間：等待資料</div></div>
+<p class="note">以國際現貨價及 USD/TWD 匯率換算，不等同銀樓實際買賣牌價；未含工資、店家價差及稅費。</p></section>
+<div class="news-grid"><section class="card"><h2>國際新聞 <span class="tag">最新五則</span></h2><div class="news-meta" id="worldUpdated">來源更新時間：等待資料</div><ul id="worldNews"><li class="muted">正在載入…</li></ul></section>
+<section class="card"><h2>台灣新聞 <span class="tag">最新五則</span></h2><div class="news-meta" id="twUpdated">來源更新時間：等待資料</div><ul id="twNews"><li class="muted">正在載入…</li></ul></section><section class="card"><h2>國際科技焦點 <span class="tag">AI・半導體・科技</span></h2><div class="news-meta" id="techUpdated">來源更新時間：等待資料</div><ul id="techNews"><li class="muted">正在載入…</li></ul></section>
+</div></div>
 </section>
-<section class="card wide"><div class="bar"><h2>股市行情 <span class="tag">台股・科技・AI</span></h2><button class="btn" id="refreshBtn" type="button" onclick="loadData(true)">↻ 重新載入</button></div>
-<div class="market-hero"><div class="market-main"><div class="label">台積電（2330）</div><div class="value" id="stock">—</div><div class="change neutral" id="stockChange">等待資料</div><div class="market-sub"><span class="label">台股核心權值</span><span class="label">半導體龍頭</span></div></div><div class="market-main"><div class="label">台灣加權指數</div><div class="value" id="index">—</div><div class="change neutral" id="indexChange">等待資料</div><div class="market-sub"><span class="label">上市市場</span><span class="label">大盤指數</span></div></div></div><div class="market-section-title"><strong>科技與半導體觀察清單</strong><span class="label">最新可取得收盤資料</span></div><div id="watchlist" class="market-cards"><div class="stock-tile muted">等待資料</div></div><div class="stock-chart-panel" id="stockChartPanel">
-<div class="stock-chart-head"><div class="stock-chart-title" id="stockChartTitle">個股近三個月日 K 線</div><span class="label" id="stockChartPeriod">點選上方股票查看走勢</span></div>
+<section class="workspace-section" id="deepAnalysis" aria-labelledby="deepHeading">
+<div class="section-head"><h2 id="deepHeading">深入分析</h2></div>
+<div class="dashboard-grid">
+<section class="card wide"><h2>個股技術走勢</h2><div class="stock-chart-panel" id="stockChartPanel">
+<div class="stock-chart-head"><div class="stock-chart-title" id="stockChartTitle">個股近三個月日 K 線</div><span class="label" id="stockChartPeriod">選擇股票查看走勢</span></div>
 <div class="stock-chart-tabs" id="stockChartTabs"></div>
 <div class="stock-chart-controls"><span>週期</span><button type="button" class="stock-chart-tab active" data-range="D">日K</button><button type="button" class="stock-chart-tab" data-range="W">週K</button><button type="button" class="stock-chart-tab" data-range="M">月K</button><span class="stock-chart-ma">均線 <label><input type="checkbox" data-ma="5" checked> MA5</label> <label><input type="checkbox" data-ma="10" checked> MA10</label> <label><input type="checkbox" data-ma="20" checked> MA20</label></span></div>
-<div id="stockCandleDetail" class="stock-candle-detail" aria-live="polite"></div>
+<div class="chart-step"><button class="btn" type="button" id="candlePrev" aria-label="前一根K線">← 前一根</button><button class="btn" type="button" id="candleNext" aria-label="後一根K線">後一根 →</button></div><div id="stockCandleDetail" class="stock-candle-detail" aria-live="polite"></div>
 <div class="stock-chart-stats" id="stockChartStats"></div>
 <canvas id="stockCandleChart" height="265" aria-label="個股 K 線圖，可點選查看 OHLC"></canvas>
 <canvas id="stockVolumeChart" height="82" aria-label="成交量圖"></canvas><p id="stockChartMaNote" class="note" style="margin:5px 0 0">均線依目前 K 線週期計算；歷史根數不足時不顯示。</p>
-<p class="note" style="margin-bottom:0">操作提示：點選 K 棒可查看該交易日的開盤、最高、最低、收盤與成交量（張；1 張＝1,000 股）。日 K 顯示近 66 個交易日；週 K、月 K 依可取得歷史資料彙整。</p>
-<div class="stock-chart-legend"><span><span style="color:#bd776d">■</span> 上漲（紅）</span><span><span style="color:#668b72">■</span> 下跌（綠）</span><span>每根代表一個交易日</span></div>
-<p class="note" style="margin-bottom:0">資料來源：臺灣證券交易所個股日成交資訊。近一個月以最近約 22 個交易日呈現；休市日不會產生 K 棒。</p>
-</div><div class="market-foot"><span>半導體</span><span>AI 供應鏈</span><span>電子權值</span><span>台股核心</span></div><p class="note" id="marketNote">追蹤台積電、半導體供應鏈、AI 與台股大盤。行情以可取得的最新官方／公開報價為準。</p><div id="aiMarket"></div></section>
-<section class="card"><h2>黃金行情 <span class="tag">國際現貨</span></h2>
-<div class="metric"><div class="label">國際現貨金價（USD／盎司）</div><div class="value" id="goldUsd">—</div><div class="muted" id="goldTime">等待資料</div></div>
-<div style="height:10px"></div><div class="metric"><div class="label">換算新台幣（約／錢，1錢＝3.75克）</div><div class="value" id="goldTwdQian">—</div><div class="muted">依國際現貨金價及 USD/TWD 匯率換算</div></div><div style="height:10px"></div><div class="metric"><div class="label">換算新台幣（約／克）</div><div class="value" id="goldTwd">—</div><div class="muted" id="fxRate">等待匯率</div><div class="muted" id="fxTime">匯率更新時間：等待資料</div></div>
-<div class="label" id="goldHistoryLabel" style="margin-top:14px">黃金歷史走勢</div><canvas id="goldChart" height="130" style="width:100%;margin-top:5px"></canvas><p class="note">歷史走勢採 COMEX 黃金期貨作為參考，並非國際現貨報價；即時現貨與歷史期貨請勿混為同一報價。</p><p class="note">以國際現貨價及 USD/TWD 匯率換算，不等同銀樓實際買賣牌價；未含工資、店家價差及稅費。</p><div id="aiGold"></div></section>
-<section class="card"><h2>國際新聞 <span class="tag">最新五則</span></h2><div class="news-meta" id="worldUpdated">來源更新時間：等待資料</div><ul id="worldNews"><li class="muted">正在載入…</li></ul><div id="aiWorld"></div></section>
-<section class="card"><h2>台灣新聞 <span class="tag">最新五則</span></h2><div class="news-meta" id="twUpdated">來源更新時間：等待資料</div><ul id="twNews"><li class="muted">正在載入…</li></ul><div id="aiTaiwan"></div></section><section class="card wide"><h2>國際科技焦點 <span class="tag">AI・半導體・科技</span></h2><div class="news-meta" id="techUpdated">來源更新時間：等待資料</div><ul id="techNews"><li class="muted">正在載入…</li></ul><div id="aiTechnology"></div></section>
-<section class="card wide"><h2>資料來源與更新狀態</h2><div class="muted" id="updated">尚未取得資料</div><p class="note">台股個股與加權指數：臺灣證券交易所（TWSE）官方公開資料，上市市場日收盤資料，非盤中即時報價。國際現貨黃金：Gold API；匯率：ExchangeRate-API（每日更新，非即時匯率）。黃金歷史線圖：Yahoo Finance 的 COMEX 黃金期貨 GC=F，非現貨。新聞：優先使用 Google News RSS；來源異常時改用 BBC 中文及中央社分類 RSS 備援。若新聞資料超過 6 小時未更新或來源抓取失敗，新聞區會明確標示沿用舊資料；標題與分類仍須讀者點入原文核對。資料更新排程：每 30 分鐘由 GitHub Actions 自動執行；網站頁面每 5 分鐘重新讀取資料檔，但不代表來源資料每 5 分鐘更新。自動排程可能因資料來源或執行狀況延遲，請以資料檔更新時間為準。此看板僅供資訊參考，不構成投資建議。匯率資料來源：<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">ExchangeRate-API</a>。</p></section>
-</div></main><footer class="note" style="padding-bottom:25px">個人使用｜若資料來源暫時無法連線，畫面會保留最近一次成功更新的資料。<br><span>© 2027 LCY金融資訊網｜本網站之原創程式碼、版面設計及文字內容，未經授權不得重製、散布或改作。</span></footer>
+<p class="note" style="margin-bottom:0">操作提示：點選 K 棒或使用前後按鈕，查看該週期的開盤、最高、最低、收盤與成交量（張；1 張＝1,000 股）。日 K 顯示近 66 個交易日；週 K、月 K 依可取得歷史資料彙整。</p>
+<div class="stock-chart-legend"><span><span style="color:#bd776d">■</span> 上漲（紅）</span><span><span style="color:#668b72">■</span> 下跌（綠）</span><span>每根代表所選週期</span></div>
+<p class="note" style="margin-bottom:0">資料來源：臺灣證券交易所個股日成交資訊。休市日不會產生 K 棒；週／月 K 依實際交易日彙整。</p>
+</div></section>
+<section class="card wide"><div class="bar"><h2>五檔個股相對表現</h2><div class="comparison-controls" aria-label="比較期間"><button class="btn active" data-compare="20" type="button">近20日</button><button class="btn" data-compare="60" type="button">近60日</button><button class="btn" data-compare="240" type="button">近240日</button></div></div><p class="note" id="comparePeriod"></p><canvas id="compareChart" aria-label="五檔股票標準化收盤走勢"></canvas><div id="compareLegend" class="compare-legend"></div><p class="note">起始共同交易日收盤價標準化為 100；比較價格表現，未計入股利、交易費用及公司行動調整，不代表因果關係。來源：臺灣證券交易所。</p></section>
+<section class="card wide"><h2>黃金歷史走勢</h2><div class="label" id="goldHistoryLabel" style="margin-top:14px">黃金歷史走勢</div><canvas id="goldChart" height="130" style="width:100%;margin-top:5px"></canvas><p class="note">歷史走勢採 COMEX 黃金期貨作為參考，並非國際現貨報價；即時現貨與歷史期貨請勿混為同一報價。</p></section>
+</div></section>
+<section class="workspace-section" id="aiAnalysis" aria-labelledby="aiHeading">
+<div class="section-head"><h2 id="aiHeading">AI 市場研判</h2><span id="aiFreshness" class="label">等待更新</span></div>
+<div class="dashboard-grid"><section class="card wide" id="aiOverviewSection">
+  <div class="bar"><h2>今日綜合研判</h2></div>
+  <div id="aiOverview"><div class="ai-summary"><div class="ai-summary-head">✦ AI 助理｜今日整體觀察</div><p>等待下一次綜合分析更新。</p></div></div>
+</section>
+<section class="card"><h2>股市觀察</h2><div id="aiMarket"></div></section><section class="card"><h2>黃金觀察</h2><div id="aiGold"></div></section><section class="card"><h2>國際局勢</h2><div id="aiWorld"></div></section><section class="card"><h2>台灣局勢</h2><div id="aiTaiwan"></div></section><section class="card"><h2>科技產業</h2><div id="aiTechnology"></div></section></div>
+</section>
+<section class="workspace-section" id="dataStatus" aria-label="資料來源與更新狀態"><div class="dashboard-grid"><section class="card wide"><h2>資料來源與更新狀態</h2><div class="muted" id="updated">尚未取得資料</div><p class="note">台股個股與加權指數：臺灣證券交易所（TWSE）官方公開資料，上市市場日收盤資料，非盤中即時報價。國際現貨黃金：Gold API；匯率：ExchangeRate-API（每日更新，非即時匯率）。黃金歷史線圖：Yahoo Finance 的 COMEX 黃金期貨 GC=F，非現貨。新聞：優先使用 Google News RSS；來源異常時改用 BBC 中文及中央社分類 RSS 備援。若新聞資料超過 6 小時未更新或來源抓取失敗，新聞區會明確標示沿用舊資料；標題與分類仍須讀者點入原文核對。資料更新排程：每 30 分鐘由 GitHub Actions 自動執行；網站頁面每 5 分鐘重新讀取資料檔，但不代表來源資料每 5 分鐘更新。自動排程可能因資料來源或執行狀況延遲，請以資料檔更新時間為準。此看板僅供資訊參考，不構成投資建議。匯率資料來源：<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">ExchangeRate-API</a>。</p></section>
+</div></section>
+</main><footer class="note" style="padding-bottom:25px">個人使用｜若資料來源暫時無法連線，畫面會保留最近一次成功更新的資料。<br><span>© 2027 LCY金融資訊網｜本網站之原創程式碼、版面設計及文字內容，未經授權不得重製、散布或改作。</span></footer>
 <script>
-const fmt=(n,d=2)=>Number.isFinite(Number(n))?Number(n).toLocaleString('zh-TW',{minimumFractionDigits:d,maximumFractionDigits:d}):'—';
+const fmt=(n,d=2)=>n!==null&&n!==undefined&&n!==""&&Number.isFinite(Number(n))?Number(n).toLocaleString('zh-TW',{minimumFractionDigits:d,maximumFractionDigits:d}):'—';
 function setChange(el, val){if(val===null||val===undefined){el.textContent='漲跌資料暫缺';el.className='change neutral';return;}let n=Number(val);el.textContent=(n>0?'+':'')+fmt(n,2);el.className='change '+(n>0?'up':n<0?'down':'neutral');}
 function safeHttpsUrl(value){try{const u=new URL(value,location.href);return u.protocol==='https:'?u.href:null;}catch{return null;}}
 function formatTaipeiTime(value){if(!value)return '暫無紀錄';let raw=String(value).trim();if(/^\d{4}-\d{2}-\d{2} \d{2}:\d{2} UTC$/.test(raw))raw=raw.replace(' ','T').replace(' UTC','Z');const date=new Date(raw);if(!Number.isFinite(date.getTime()))return String(value);return new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).format(date);}
@@ -199,7 +305,7 @@ function drawGold(points){
 
 
 let stockHistory={},selectedStock="2330";
-let selectedCandleIndex=-1,stockRange="D";
+let selectedCandleIndex=-1,stockRange="D",compareRange=20;
 function aggregateStockPoints(points,range){
  if(range==="D")return points;
  const groups=[];
@@ -209,19 +315,19 @@ function aggregateStockPoints(points,range){
  });
  return groups;
 }
-function showStockCandleDetail(points,index){
+function showStockCandleDetail(points,index,previousClose){
  const box=document.getElementById("stockCandleDetail");if(!box||!points.length)return;
- const p=points[Math.max(0,Math.min(points.length-1,index))],prev=points[Math.max(0,index-1)];
- const delta=prev?p.close-prev.close:0,pct=prev&&prev.close?delta/prev.close*100:0;
+ const p=points[Math.max(0,Math.min(points.length-1,index))],prev=index>0?points[index-1].close:previousClose;
+ const delta=Number.isFinite(prev)?p.close-prev:null,pct=prev?delta/prev*100:null;
  const periodLabel=stockRange==="D"?"當日":stockRange==="W"?"本週":"本月";
- const volume=points.slice(0,index+1).length?Number(p.volume||0):0;
+ const volume=p.volume==null?null:Number(p.volume);
  const changeColor=delta>=0?"#bd776d":"#668b72";
  box.innerHTML='<div class="candle-detail-date">'+(stockRange==="D"?p.date:(periodLabel+"｜"+(p.period_start||p.date)+" ～ "+(p.date)))+'｜'+periodLabel+' K 線數據</div>'+
- [["開盤",p.open],["最高",p.high],["最低",p.low],["收盤",p.close],["漲跌",((delta>0?"+":"")+fmt(delta))+"（"+(pct>0?"+":"")+pct.toFixed(2)+"%）"],["成交量",volume?fmt(volume/1000,1)+" 張":"資料不足"]]
+ [["開盤",p.open],["最高",p.high],["最低",p.low],["收盤",p.close],["漲跌",delta===null?"資料不足":((delta>0?"+":"")+fmt(delta))+"（"+(pct>0?"+":"")+pct.toFixed(2)+"%）"],["成交量",volume!==null?fmt(volume/1000,1)+" 張":"資料不足"]]
  .map((v,i)=>'<div class="candle-detail-item"><span>'+v[0]+'</span><strong style="'+(i===4?'color:'+changeColor:'')+'">'+(i===4||i===5?v[1]:fmt(v[1]))+'</strong></div>').join("");
 }
 function drawStockCandles(code){
- const entry=stockHistory[code],raw=entry?.data||[],points=stockRange==="D"?raw.slice(-66):aggregateStockPoints(raw,stockRange).slice(-66);
+ const entry=stockHistory[code],raw=entry?.data||[],all=aggregateStockPoints(raw,stockRange),points=all.slice(-66),offset=all.length-points.length;
  const canvas=document.getElementById("stockCandleChart"),stats=document.getElementById("stockChartStats");
  const title=document.getElementById("stockChartTitle"),period=document.getElementById("stockChartPeriod");
  if(!canvas||!stats||!title||!period)return;
@@ -229,38 +335,41 @@ function drawStockCandles(code){
  document.querySelectorAll(".stock-chart-tab[data-code]").forEach(b=>b.classList.toggle("active",b.dataset.code===code));
  document.querySelectorAll(".stock-tile[data-code]").forEach(b=>b.classList.toggle("selected",b.dataset.code===code));
  document.querySelectorAll("[data-range]").forEach(b=>b.classList.toggle("active",b.dataset.range===stockRange));
- if(points.length<2){stats.innerHTML="";period.textContent="歷史資料暫缺";return;}
+ if(points.length<2){stats.innerHTML="";period.textContent="歷史資料暫缺";document.getElementById("stockCandleDetail").textContent="歷史資料暫缺";for(const id of ["stockCandleChart","stockVolumeChart"]){const c=document.getElementById(id);c.getContext("2d").clearRect(0,0,c.width,c.height);c.onpointerdown=null;}return;}
  const first=points[0],last=points[points.length-1],high=Math.max(...points.map(p=>p.high)),low=Math.min(...points.map(p=>p.low));
  const change=last.close-first.close,pct=first.close?change/first.close*100:0;
  stats.innerHTML=[["區間漲跌",((change>0?"+":"")+fmt(change))+"（"+(pct>0?"+":"")+pct.toFixed(2)+"%）"],["區間最高",fmt(high)],["區間最低",fmt(low)],["最新收盤",fmt(last.close)]].map(x=>'<div class="stock-chart-stat"><div class="label">'+x[0]+'</div><strong>'+x[1]+'</strong></div>').join("");
  period.textContent=first.date+" ～ "+last.date+"｜"+points.length+" 根K線";
- const w=Math.max(280,canvas.clientWidth||320),h=265,ratio=window.devicePixelRatio||1;
+ const w=canvas.clientWidth||320,h=w<500?220:265,ratio=window.devicePixelRatio||1;
  canvas.width=Math.round(w*ratio);canvas.height=Math.round(h*ratio);canvas.style.height=h+"px";
  const c=canvas.getContext("2d");c.setTransform(ratio,0,0,ratio,0,0);c.clearRect(0,0,w,h);
  const left=48,right=10,top=14,bottom=38,plotH=h-top-bottom,plotW=w-left-right;
- const min=Math.min(...points.map(p=>p.low)),max=Math.max(...points.map(p=>p.high)),span=max-min||1;
- const y=v=>top+(max-v)/span*plotH,step=plotW/points.length,candleW=Math.max(3,Math.min(10,step*.56)),x=i=>left+step*(i+.5);
+ const averages=[5,10,20].flatMap(n=>document.querySelector('[data-ma="'+n+'"]')?.checked?points.map((p,i)=>offset+i>=n-1?all.slice(offset+i-n+1,offset+i+1).reduce((s,v)=>s+v.close,0)/n:null).filter(Number.isFinite):[]);
+ const min=Math.min(...points.map(p=>p.low),...averages),max=Math.max(...points.map(p=>p.high),...averages),span=max-min||1;
+ const y=v=>top+(max-v)/span*plotH,step=plotW/points.length,candleW=Math.max(1,Math.min(10,step*.64)),x=i=>left+step*(i+.5);
  c.font="10px sans-serif";c.fillStyle="#89877f";c.textAlign="right";c.textBaseline="middle";c.strokeStyle="#e9e6df";c.lineWidth=1;
  for(let i=0;i<=4;i++){const v=max-span*i/4,yy=y(v);c.beginPath();c.moveTo(left,yy);c.lineTo(w-right,yy);c.stroke();c.fillText(fmt(v,0),left-7,yy);}
  points.forEach((p,i)=>{const xx=x(i),up=p.close>=p.open,color=up?"#bd776d":"#668b72",yo=y(p.open),yc=y(p.close);
  c.strokeStyle=color;c.fillStyle=color;c.lineWidth=1.2;c.beginPath();c.moveTo(xx,y(p.high));c.lineTo(xx,y(p.low));c.stroke();c.fillRect(xx-candleW/2,Math.min(yo,yc),candleW,Math.max(1.5,Math.abs(yc-yo)));
  });
  [5,10,20].forEach(n=>{const cb=document.querySelector('[data-ma="'+n+'"]');if(!cb?.checked)return;c.strokeStyle=({5:"#b18a58",10:"#718b9b",20:"#9a8063"})[n];c.lineWidth=1.5;c.beginPath();let started=false;
- points.forEach((p,i)=>{if(i<n-1)return;const avg=points.slice(i-n+1,i+1).reduce((sum,v)=>sum+v.close,0)/n;if(!started){c.moveTo(x(i),y(avg));started=true;}else c.lineTo(x(i),y(avg));});if(started)c.stroke();});
- const maMissing=[5,10,20].filter(n=>points.length<n);const maNote=document.getElementById("stockChartMaNote");if(maNote)maNote.textContent=maMissing.length?"目前"+({D:"日",W:"週",M:"月"}[stockRange])+"K 共 "+points.length+" 根，MA"+maMissing.join("/MA")+" 因歷史根數不足暫不顯示。":"均線依目前 K 線週期計算；可勾選 MA5、MA10、MA20。";
+ points.forEach((p,i)=>{if(offset+i<n-1)return;const avg=all.slice(offset+i-n+1,offset+i+1).reduce((sum,v)=>sum+v.close,0)/n;if(!started){c.moveTo(x(i),y(avg));started=true;}else c.lineTo(x(i),y(avg));});if(started)c.stroke();});
+ const maMissing=[5,10,20].filter(n=>all.length<n);const maNote=document.getElementById("stockChartMaNote");if(maNote)maNote.textContent=maMissing.length?"目前"+({D:"日",W:"週",M:"月"}[stockRange])+"K 共 "+points.length+" 根，MA"+maMissing.join("/MA")+" 因歷史根數不足暫不顯示。":"均線依目前 K 線週期計算；可勾選 MA5、MA10、MA20。";
  const active=Math.max(0,Math.min(points.length-1,selectedCandleIndex<0?points.length-1:selectedCandleIndex));
  c.strokeStyle="#9a8063";c.lineWidth=1;c.setLineDash([3,3]);c.beginPath();c.moveTo(x(active),top);c.lineTo(x(active),h-bottom);c.stroke();c.setLineDash([]);
  c.fillStyle="#89877f";c.font="10px sans-serif";c.textAlign="center";c.textBaseline="top";
- const tickCount=Math.min(6,points.length);for(let j=0;j<tickCount;j++){const i=Math.round(j*(points.length-1)/(tickCount-1||1)),xx=x(i),label=points[i].date.slice(5).replace("-","/");c.fillText(label,xx,h-bottom+8);}
+ const tickCount=Math.min(w<400?4:6,points.length);for(let j=0;j<tickCount;j++){const i=Math.round(j*(points.length-1)/(tickCount-1||1)),xx=x(i),label=points[i].date.slice(5).replace("-","/");c.fillText(label,xx,h-bottom+8);}
  const vol=document.getElementById("stockVolumeChart");if(vol){const vh=82;vol.width=Math.round(w*ratio);vol.height=Math.round(vh*ratio);vol.style.height=vh+"px";const vc=vol.getContext("2d");vc.setTransform(ratio,0,0,ratio,0,0);vc.clearRect(0,0,w,vh);const maxVol=Math.max(1,...points.map(p=>p.volume||0));vc.font="10px sans-serif";vc.fillStyle="#89877f";vc.textAlign="left";vc.fillText("成交量（張）",left,11);points.forEach((p,i)=>{const bh=(p.volume||0)/maxVol*52;vc.fillStyle=p.close>=p.open?"#bd776d":"#668b72";vc.fillRect(x(i)-candleW/2, vh-8-bh,candleW,bh);});}
- canvas.onpointerdown=e=>{const rect=canvas.getBoundingClientRect(),px=e.clientX-rect.left,idx=Math.max(0,Math.min(points.length-1,Math.round((px-left)/step-.5)));selectedCandleIndex=idx;showStockCandleDetail(points,idx);drawStockCandles(code);};
- showStockCandleDetail(points,active);
+ canvas.onpointerdown=e=>{const rect=canvas.getBoundingClientRect(),px=e.clientX-rect.left,idx=Math.max(0,Math.min(points.length-1,Math.round((px-left)/step-.5)));selectedCandleIndex=idx;drawStockCandles(code);};
+ showStockCandleDetail(points,active,offset>0?all[offset-1].close:null);
+ const prevButton=document.getElementById("candlePrev"),nextButton=document.getElementById("candleNext");prevButton.disabled=active===0;nextButton.disabled=active===points.length-1;
+ prevButton.onclick=()=>{selectedCandleIndex=active-1;drawStockCandles(code)};nextButton.onclick=()=>{selectedCandleIndex=active+1;drawStockCandles(code)};
 }
 function setupStockChart(history){
  stockHistory=history||{};
- stockRange="D";selectedCandleIndex=-1;
+ 
  const tabs=document.getElementById("stockChartTabs");tabs.innerHTML="";
- Object.keys(stockHistory).forEach(code=>{const b=document.createElement("button");b.type="button";b.className="stock-chart-tab";b.dataset.code=code;b.textContent=(stockHistory[code].name||code);b.addEventListener("click",()=>{selectedStock=code;drawStockCandles(code);});tabs.append(b);});
+ Object.keys(stockHistory).sort((a,b)=>a==="2330"?-1:b==="2330"?1:a.localeCompare(b)).forEach(code=>{const b=document.createElement("button");b.type="button";b.className="stock-chart-tab";b.dataset.code=code;b.textContent=(stockHistory[code].name||code);b.addEventListener("click",()=>{selectedStock=code;selectedCandleIndex=-1;drawStockCandles(code);});tabs.append(b);});
  if(!stockHistory[selectedStock])selectedStock=Object.keys(stockHistory)[0]||"2330";
  if(!Object.keys(stockHistory).length){tabs.textContent="歷史資料更新中";document.getElementById("stockChartStats").innerHTML="";document.getElementById("stockChartPeriod").textContent="目前尚無歷史資料";return;}
  drawStockCandles(selectedStock);
@@ -273,11 +382,11 @@ function renderAiOverview(item){
  const box=document.createElement('div');box.className='ai-summary';box.style.marginTop='0';
  const head=document.createElement('div');head.className='ai-summary-head';head.textContent='✦ AI 助理｜今日整體觀察';
  const time=document.createElement('span');time.className='ai-summary-time';time.textContent='分析時間：'+(item.analyzed_at||'未提供');head.append(time);box.append(head);
- const intro=document.createElement('p');intro.textContent=item.fact||'目前沒有足夠資料形成整體摘要。';box.append(intro);
+ const intro=document.createElement('p');intro.textContent='已確認事實：'+(item.fact||'目前沒有足夠資料形成整體摘要。');box.append(intro);
  const grid=document.createElement('div');grid.className='overview-grid';
- [['重大事件',item.key_events],['跨領域關聯',item.cross_market_links],['市場可能影響',item.market_implications],['後續觀察',item.watchlist]].forEach(([label,value])=>{const card=document.createElement('div');card.className='overview-item';const strong=document.createElement('strong');strong.textContent=label;const p=document.createElement('p');p.textContent=value||'資料不足，暫不下結論。';card.append(strong,p);grid.append(card);});
+ [['重大事件',item.key_events],['跨領域關聯',item.cross_market_links],['可能影響（推論）',item.market_implications],['重要事件與風險追蹤',item.watchlist]].forEach(([label,value])=>{const card=document.createElement('div');card.className='overview-item';const strong=document.createElement('strong');strong.textContent=label;const p=document.createElement('p');p.textContent=value||'資料不足，暫不下結論。';card.append(strong,p);grid.append(card);});
  box.append(grid);
- const caveat=document.createElement('p');caveat.className='ai-caveat';caveat.innerHTML='<strong>資料限制：</strong>';caveat.append(document.createTextNode(item.caveat||'請以原始來源及官方公告為準。'));box.append(caveat);
+ const caveat=document.createElement('p');caveat.className='ai-caveat';caveat.innerHTML='<strong>資料限制：</strong>';caveat.append(document.createTextNode(item.caveat||item.uncertainties||'請以原始來源及官方公告為準。'));box.append(caveat);
  if(Array.isArray(item.sources)&&item.sources.length){const src=document.createElement('div');src.className='overview-sources';const label=document.createElement('strong');label.textContent='參考來源：';src.append(label);item.sources.forEach((s,i)=>{if(i)src.append(document.createTextNode('　｜　'));const a=document.createElement('a');const url=safeHttpsUrl(s.url);if(!url)return;a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=(s.name||'來源')+'：'+(s.title||'原始報導');src.append(a);if(s.published_at){const time=document.createElement('span');time.textContent='（'+s.published_at+'）';src.append(time);}});box.append(src);}
  el.append(box);
 }
@@ -289,7 +398,7 @@ if(manual)document.getElementById('status').textContent='正在重新讀取資�
 try{const r=await fetch('./data.json?ts='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('data.json 尚未產生');const d=await r.json();
 document.getElementById('stock').textContent=d.market?.stock?.close?fmt(d.market.stock.close):'—';setChange(document.getElementById('stockChange'),d.market?.stock?.change);
 document.getElementById('index').textContent=d.market?.index?.close?fmt(d.market.index.close,2):'—';setChange(document.getElementById('indexChange'),d.market?.index?.change);
-document.getElementById('marketNote').textContent='行情日期：'+(d.market?.date||'資料日期待確認')+'；資料來源：臺灣證券交易所公開資料。';
+document.getElementById('marketDate').textContent='台股收盤日：'+(d.market?.date||'待確認');document.getElementById('marketNote').textContent='行情日期：'+(d.market?.date||'資料日期待確認')+'；資料來源：臺灣證券交易所公開資料。';
 document.getElementById('goldUsd').textContent=d.gold?.usd_oz?'US$ '+fmt(d.gold.usd_oz):'—';
 document.getElementById('goldTwd').textContent=d.gold?.twd_g?'NT$ '+fmt(d.gold.twd_g):'—';
 document.getElementById('goldTwdQian').textContent=d.gold?.twd_g?'NT$ '+fmt(Number(d.gold.twd_g)*3.75):'—';
@@ -298,23 +407,53 @@ document.getElementById('fxRate').textContent=d.gold?.usd_twd?'USD/TWD '+fmt(d.g
 document.getElementById('fxTime').textContent='匯率更新時間：'+formatTaipeiTime(d.gold?.fx_updated_at)+'（台灣時間）';
 newsList('worldNews',d.news?.world);newsList('twNews',d.news?.taiwan);
 newsList('techNews',d.news?.technology);
-renderAiOverview(d.ai_summaries?.overview);
+renderAiOverview(d.ai_summaries?.overview);renderBrief(d.ai_summaries?.overview);
 renderAiSummary('aiMarket',d.ai_summaries?.market);renderAiSummary('aiGold',d.ai_summaries?.gold);renderAiSummary('aiWorld',d.ai_summaries?.world);renderAiSummary('aiTaiwan',d.ai_summaries?.taiwan);renderAiSummary('aiTechnology',d.ai_summaries?.technology);
 setNewsStatus('worldUpdated',d.news?.world_status,d.news?.world_updated_at);
 setNewsStatus('twUpdated',d.news?.taiwan_status,d.news?.taiwan_updated_at);
 setNewsStatus('techUpdated',d.news?.technology_status,d.news?.technology_updated_at);
 const wl=document.getElementById('watchlist');wl.innerHTML='';
 const tracked=[{code:'2330',name:'台積電',close:d.market?.stock?.close,change:d.market?.stock?.change},...(d.market?.watchlist||[])];
-tracked.forEach(x=>{const tile=document.createElement('button');tile.type='button';tile.className='stock-tile';tile.dataset.code=x.code;tile.style.textAlign='left';tile.style.width='100%';tile.addEventListener('click',()=>{selectedStock=x.code;drawStockCandles(x.code);});const name=document.createElement('div');name.className='stock-name';name.textContent=x.name;const ticker=document.createElement('div');ticker.className='ticker';ticker.textContent=x.code;const price=document.createElement('div');price.className='stock-price';price.textContent=x.close==null?'—':fmt(x.close);const ch=document.createElement('div');ch.className='change '+(Number(x.change)>0?'up':Number(x.change)<0?'down':'neutral');ch.textContent=x.change==null?'漲跌資料暫缺':((Number(x.change)>0?'+':'')+fmt(x.change));tile.append(name,ticker,price,ch);wl.append(tile);});
+tracked.forEach(x=>{const tile=document.createElement('button');tile.type='button';tile.className='stock-tile';tile.dataset.code=x.code;tile.style.textAlign='left';tile.style.width='100%';tile.addEventListener('click',()=>{selectedStock=x.code;selectedCandleIndex=-1;drawStockCandles(x.code);document.getElementById("deepAnalysis").scrollIntoView({behavior:"auto"});});const name=document.createElement('div');name.className='stock-name';name.textContent=x.name;const ticker=document.createElement('div');ticker.className='ticker';ticker.textContent=x.code;const price=document.createElement('div');price.className='stock-price';price.textContent=x.close==null?'—':fmt(x.close);const ch=document.createElement('div');ch.className='change '+(Number(x.change)>0?'up':Number(x.change)<0?'down':'neutral');ch.textContent=x.change==null?'漲跌資料暫缺':((Number(x.change)>0?'+':'')+fmt(x.change));tile.append(name,ticker,price,ch);wl.append(tile);});
 if(!wl.children.length)wl.innerHTML='<div class="stock-tile muted">觀察清單資料暫缺，請稍後重新整理。</div>';
-setupStockChart(d.market?.history||{});
+setupStockChart(d.market?.history||{});drawComparison();
 document.getElementById('goldHistoryLabel').textContent=d.gold?.history_label||'黃金歷史走勢資料暫缺';
 drawGold(d.gold?.history||[]);document.getElementById('goldChart').dataset.points=JSON.stringify(d.gold?.history||[]);
-document.getElementById('updated').textContent='資料檔更新時間：'+(d.generated_at||'未知')+'；'+(d.status||'');
-const warnings=Array.isArray(d.source_health?.warnings)?d.source_health.warnings:[];const generated=Date.parse(d.generated_at||'');const stale=Number.isFinite(generated)&&(Date.now()-generated)>90*60*1000;document.getElementById('status').textContent=warnings.length?'部分來源異常｜保留舊資料':stale?'資料檔更新延遲':manual?'重新讀取完成':'資料讀取成功';document.getElementById('status').title=warnings.join('；')||'資料檔載入成功';
-if(manual){document.getElementById('updated').textContent+='；本次手動讀取：'+new Date().toLocaleString('zh-TW',{hour12:false});}
-}catch(e){document.getElementById('status').textContent='資料讀取失敗：'+e.message;document.getElementById('updated').textContent='請稍後再試，或確認資料檔是否可讀取。';}
+document.getElementById('updated').textContent='資料檔更新時間（台灣）：'+formatTaipeiTime(d.generated_at)+'；'+(d.status||'');
+const warnings=Array.isArray(d.source_health?.warnings)?d.source_health.warnings:[];const generated=Date.parse(d.generated_at||'');const stale=!Number.isFinite(generated)||(Date.now()-generated)>90*60*1000;document.getElementById('lastUpdate').textContent='資料更新：'+formatTaipeiTime(d.generated_at);document.getElementById('status').dataset.warning=String(warnings.length>0||stale);document.getElementById('status').textContent=warnings.length?'部分來源異常｜保留舊資料':stale?'資料檔更新延遲':manual?'重新讀取完成':'資料讀取成功';document.getElementById('status').title=warnings.join('；')||'資料檔載入成功';document.getElementById('updated').textContent+=warnings.length?'；來源警示：'+warnings.join('；'):'';
+if(manual){document.getElementById('updated').textContent+='；本次手動讀取：'+new Date().toLocaleString('zh-TW',{timeZone:'Asia/Taipei',hour12:false});}
+}catch(e){document.getElementById('status').dataset.warning='true';document.getElementById('status').textContent='資料讀取失敗：'+e.message;document.getElementById('updated').textContent='本次讀取失敗；如有既有數據，以下保留最後一次成功讀取結果。請稍後再試。';}
 finally{if(manual&&btn){btn.disabled=false;btn.textContent='↻ 重新載入';}}
 }
-const chartResizeObserver=new ResizeObserver(()=>{if(Object.keys(stockHistory).length)drawStockCandles(selectedStock);const goldCanvas=document.getElementById('goldChart');if(goldCanvas&&goldCanvas.dataset.points){drawGold(JSON.parse(goldCanvas.dataset.points));}});chartResizeObserver.observe(document.getElementById('stockChartPanel'));chartResizeObserver.observe(document.getElementById('goldChart').parentElement);function clock(){document.getElementById('clock').textContent=new Date().toLocaleString('zh-TW',{hour12:false});}clock();setInterval(clock,1000);loadData();setInterval(loadData,5*60*1000);
+function parseAnalysisTime(s){if(!s)return NaN;return Date.parse(String(s).replace(/^([0-9-]+) ([0-9:]+) Asia\/Taipei$/, "$1T$2+08:00"));}
+function renderBrief(item){
+ const time=item?.analyzed_at,stamp=parseAnalysisTime(time),stale=!Number.isFinite(stamp)||Date.now()-stamp>130*60000;
+ document.getElementById("briefText").textContent=item?.fact||"尚無 AI 綜合研判，請先參考下方行情與新聞。";
+ document.getElementById("briefTime").textContent=time?"分析："+time:"尚無分析";
+ document.getElementById("aiFreshness").textContent=stale?"AI 更新逾期或時間未知；沿用既有分析":"AI 分析已更新";
+ document.getElementById("aiFreshness").style.color=stale?"#8d4e12":"#287255";
+}
+const seriesColors=["#245d91","#b95c20","#248365","#8a58ad","#b34867"];
+function drawComparison(){
+ const canvas=document.getElementById("compareChart"),legend=document.getElementById("compareLegend"),period=document.getElementById("comparePeriod");
+ const w=canvas.clientWidth||320,h=245,r=window.devicePixelRatio||1;canvas.width=Math.round(w*r);canvas.height=Math.round(h*r);
+ const ctx=canvas.getContext("2d");ctx.setTransform(r,0,0,r,0,0);ctx.clearRect(0,0,w,h);legend.replaceChildren();
+ const entries=["2330","2454","2317","2308","3711"].filter(code=>stockHistory[code]?.data?.length).map(code=>({code,name:stockHistory[code].name,byDate:new Map(stockHistory[code].data.filter(p=>Number.isFinite(p.close)&&p.close>0).map(p=>[p.date,p.close]))}));
+ const dates=entries.length?Array.from(entries[0].byDate.keys()).filter(d=>entries.every(s=>s.byDate.has(d))).sort().slice(-(compareRange+1)):[];
+ if(entries.length<2||dates.length<2){period.textContent="共同交易日資料不足，暫無可比較結果。";return;}
+ const series=entries.map((s,i)=>({...s,color:seriesColors[i],values:dates.map(d=>s.byDate.get(d)/s.byDate.get(dates[0])*100)}));
+ period.textContent=dates[0]+" ～ "+dates.at(-1)+"｜"+(dates.length-1)+" 個共同交易日間隔";
+ const vals=series.flatMap(s=>s.values),min=Math.min(100,...vals),max=Math.max(100,...vals),span=max-min||1,low=min-span*.08,high=max+span*.08;
+ const l=46,t=14,b=30,rr=11,x=i=>l+i*(w-l-rr)/(dates.length-1),y=v=>t+(high-v)/(high-low)*(h-t-b);
+ ctx.font="11px sans-serif";ctx.fillStyle="#64748b";ctx.textAlign="right";ctx.textBaseline="middle";
+ for(let i=0;i<=4;i++){const v=low+(high-low)*i/4;ctx.strokeStyle="#e2e7ed";ctx.beginPath();ctx.moveTo(l,y(v));ctx.lineTo(w-rr,y(v));ctx.stroke();ctx.fillText(v.toFixed(0),l-7,y(v));}
+ ctx.setLineDash([4,3]);ctx.strokeStyle="#64748b";ctx.beginPath();ctx.moveTo(l,y(100));ctx.lineTo(w-rr,y(100));ctx.stroke();ctx.setLineDash([]);
+ series.forEach(s=>{ctx.strokeStyle=s.color;ctx.lineWidth=2;ctx.beginPath();s.values.forEach((v,i)=>i?ctx.lineTo(x(i),y(v)):ctx.moveTo(x(i),y(v)));ctx.stroke();
+ const item=document.createElement("div");item.className="compare-item";item.style.borderTop="3px solid "+s.color;
+ const name=document.createElement("span");name.textContent=s.name+" "+s.code;const value=document.createElement("strong");const delta=s.values.at(-1)-100;value.textContent=(delta>0?"+":"")+delta.toFixed(2)+"%";value.className=delta>0?"up":delta<0?"down":"neutral";item.append(name,value);legend.append(item);});
+ ctx.textBaseline="top";ctx.fillStyle="#64748b";ctx.textAlign="left";ctx.fillText(dates[0].slice(5),l,h-b+8);ctx.textAlign="right";ctx.fillText(dates.at(-1).slice(5),w-rr,h-b+8);
+}
+document.querySelectorAll("[data-compare]").forEach(b=>b.addEventListener("click",()=>{compareRange=Number(b.dataset.compare);document.querySelectorAll("[data-compare]").forEach(x=>x.classList.toggle("active",x===b));drawComparison();}));
+const navLinks=[...document.querySelectorAll(".layer-nav a")];function navActive(){let active=navLinks[0];for(const a of navLinks){if(document.querySelector(a.hash).getBoundingClientRect().top<130)active=a;}navLinks.forEach(a=>{if(a===active)a.setAttribute("aria-current","location");else a.removeAttribute("aria-current");});}window.addEventListener("scroll",navActive,{passive:true});navActive();
+const chartResizeObserver=new ResizeObserver(()=>{drawComparison();if(Object.keys(stockHistory).length)drawStockCandles(selectedStock);const goldCanvas=document.getElementById('goldChart');if(goldCanvas&&goldCanvas.dataset.points){drawGold(JSON.parse(goldCanvas.dataset.points));}});chartResizeObserver.observe(document.getElementById('stockChartPanel'));chartResizeObserver.observe(document.getElementById('goldChart').parentElement);function clock(){document.getElementById('clock').textContent=new Date().toLocaleString('zh-TW',{timeZone:'Asia/Taipei',hour12:false});}clock();setInterval(clock,1000);loadData();setInterval(loadData,5*60*1000);
 </script></body></html>
