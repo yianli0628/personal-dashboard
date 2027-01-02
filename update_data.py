@@ -206,7 +206,7 @@ except Exception as exc:
 # One-month OHLC history. Retain previous valid series per ticker on any failure.
 taipei_now = NOW.astimezone(ZoneInfo("Asia/Taipei"))
 months = []
-for offset in (1, 0):
+for offset in (2, 1, 0):
     year, month = taipei_now.year, taipei_now.month - offset
     if month <= 0:
         year, month = year - 1, month + 12
@@ -230,12 +230,15 @@ for code, name in history_codes.items():
                     continue
                 day = f"{int(match.group(1)) + 1911:04d}-{int(match.group(2)):02d}-{int(match.group(3)):02d}"
                 values = [num(row[i]) for i in (3, 4, 5, 6)]
+                volume = num(row[1]) if len(row) > 1 else None
                 if all(v is not None for v in values):
                     point = {"date": day, "open": values[0], "high": values[1], "low": values[2], "close": values[3]}
+                    if volume is not None and volume >= 0:
+                        point["volume"] = volume
                     if valid_ohlc(point):
                         points_by_date[day] = point
             time.sleep(0.2)
-        points = sorted(points_by_date.values(), key=lambda p: p["date"])[-22:]
+        points = sorted(points_by_date.values(), key=lambda p: p["date"])[-66:]
         if len(points) >= 5:
             new_history[code] = {"name": name, "data": points}
         elif code in old_history and valid_history({code: old_history[code]}):
