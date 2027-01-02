@@ -144,7 +144,7 @@ footer{color:#99958b}
 <div class="stock-chart-stats" id="stockChartStats"></div>
 <canvas id="stockCandleChart" height="265" aria-label="個股 K 線圖，可點選查看 OHLC"></canvas>
 <canvas id="stockVolumeChart" height="82" aria-label="成交量圖"></canvas><p id="stockChartMaNote" class="note" style="margin:5px 0 0">均線依目前 K 線週期計算；歷史根數不足時不顯示。</p>
-<p class="note" style="margin-bottom:0">操作提示：點選 K 棒可查看該交易日的開盤、最高、最低、收盤與成交量。日 K 顯示近 66 個交易日；週 K、月 K 依可取得歷史資料彙整。</p>
+<p class="note" style="margin-bottom:0">操作提示：點選 K 棒可查看該交易日的開盤、最高、最低、收盤與成交量（張；1 張＝1,000 股）。日 K 顯示近 66 個交易日；週 K、月 K 依可取得歷史資料彙整。</p>
 <div class="stock-chart-legend"><span><span style="color:#bd776d">■</span> 上漲（紅）</span><span><span style="color:#668b72">■</span> 下跌（綠）</span><span>每根代表一個交易日</span></div>
 <p class="note" style="margin-bottom:0">資料來源：臺灣證券交易所個股日成交資訊。近一個月以最近約 22 個交易日呈現；休市日不會產生 K 棒。</p>
 </div><div class="market-foot"><span>半導體</span><span>AI 供應鏈</span><span>電子權值</span><span>台股核心</span></div><p class="note" id="marketNote">追蹤台積電、半導體供應鏈、AI 與台股大盤。行情以可取得的最新官方／公開報價為準。</p><div id="aiMarket"></div></section>
@@ -217,7 +217,7 @@ function showStockCandleDetail(points,index){
  const volume=points.slice(0,index+1).length?Number(p.volume||0):0;
  const changeColor=delta>=0?"#bd776d":"#668b72";
  box.innerHTML='<div class="candle-detail-date">'+(stockRange==="D"?p.date:(periodLabel+"｜"+(p.period_start||p.date)+" ～ "+(p.date)))+'｜'+periodLabel+' K 線數據</div>'+
- [["開盤",p.open],["最高",p.high],["最低",p.low],["收盤",p.close],["漲跌",((delta>0?"+":"")+fmt(delta))+"（"+(pct>0?"+":"")+pct.toFixed(2)+"%）"],["成交量",volume?fmt(volume,0)+" 股":"資料不足"]]
+ [["開盤",p.open],["最高",p.high],["最低",p.low],["收盤",p.close],["漲跌",((delta>0?"+":"")+fmt(delta))+"（"+(pct>0?"+":"")+pct.toFixed(2)+"%）"],["成交量",volume?fmt(volume/1000,1)+" 張":"資料不足"]]
  .map((v,i)=>'<div class="candle-detail-item"><span>'+v[0]+'</span><strong style="'+(i===4?'color:'+changeColor:'')+'">'+(i===4||i===5?v[1]:fmt(v[1]))+'</strong></div>').join("");
 }
 function drawStockCandles(code){
@@ -252,7 +252,7 @@ function drawStockCandles(code){
  c.strokeStyle="#9a8063";c.lineWidth=1;c.setLineDash([3,3]);c.beginPath();c.moveTo(x(active),top);c.lineTo(x(active),h-bottom);c.stroke();c.setLineDash([]);
  c.fillStyle="#89877f";c.font="10px sans-serif";c.textAlign="center";c.textBaseline="top";
  const tickCount=Math.min(6,points.length);for(let j=0;j<tickCount;j++){const i=Math.round(j*(points.length-1)/(tickCount-1||1)),xx=x(i),label=points[i].date.slice(5).replace("-","/");c.fillText(label,xx,h-bottom+8);}
- const vol=document.getElementById("stockVolumeChart");if(vol){const vh=82;vol.width=Math.round(w*ratio);vol.height=Math.round(vh*ratio);vol.style.height=vh+"px";const vc=vol.getContext("2d");vc.setTransform(ratio,0,0,ratio,0,0);vc.clearRect(0,0,w,vh);const maxVol=Math.max(1,...points.map(p=>p.volume||0));vc.font="10px sans-serif";vc.fillStyle="#89877f";vc.textAlign="left";vc.fillText("成交量（股）",left,11);points.forEach((p,i)=>{const bh=(p.volume||0)/maxVol*52;vc.fillStyle=p.close>=p.open?"#bd776d":"#668b72";vc.fillRect(x(i)-candleW/2, vh-8-bh,candleW,bh);});}
+ const vol=document.getElementById("stockVolumeChart");if(vol){const vh=82;vol.width=Math.round(w*ratio);vol.height=Math.round(vh*ratio);vol.style.height=vh+"px";const vc=vol.getContext("2d");vc.setTransform(ratio,0,0,ratio,0,0);vc.clearRect(0,0,w,vh);const maxVol=Math.max(1,...points.map(p=>p.volume||0));vc.font="10px sans-serif";vc.fillStyle="#89877f";vc.textAlign="left";vc.fillText("成交量（張）",left,11);points.forEach((p,i)=>{const bh=(p.volume||0)/maxVol*52;vc.fillStyle=p.close>=p.open?"#bd776d":"#668b72";vc.fillRect(x(i)-candleW/2, vh-8-bh,candleW,bh);});}
  canvas.onpointerdown=e=>{const rect=canvas.getBoundingClientRect(),px=e.clientX-rect.left,idx=Math.max(0,Math.min(points.length-1,Math.round((px-left)/step-.5)));selectedCandleIndex=idx;showStockCandleDetail(points,idx);drawStockCandles(code);};
  showStockCandleDetail(points,active);
 }
