@@ -244,6 +244,8 @@ header p,#clock,footer,.meta{color:var(--muted)}
 .stock-tile:hover{border-color:#7b8972;transform:none}
 .quote-meta{display:block;min-width:0;margin-top:8px;color:var(--muted);font-size:11px;font-weight:400;line-height:1.5;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
 .quote-meta span{display:block}
+#manualQuoteStatus{margin:0 0 12px;font-size:12px;color:var(--muted);overflow-wrap:anywhere;line-height:1.55}
+#manualQuoteStatus[data-warning="true"]{color:#81541a}
 /* Diagnostics must never expand the layout viewport on mobile (including encoded RSS URLs). */
 html,body{min-width:0;max-width:100%}
 header,main,footer,.layer-nav{width:100%;min-width:0}
@@ -348,7 +350,7 @@ li,#worldUpdated,#twUpdated,#techUpdated{border-color:var(--line)}
 <h3>盤前及全球市場參考</h3><div class="quote-grid" id="globalQuotes"></div>
 <p class="note" id="globalStatus">等待來源更新。</p><p class="note"><a href="https://mis.taifex.com.tw/futures/" target="_blank" rel="noopener noreferrer">期交所官方台指期日／夜盤</a> · 期貨每日行情僅供參考，非即時；日／夜盤請查閱官方。</p>
 </section>
-<div class="dashboard-grid market-grid"><section class="card wide"><div class="bar"><h2>台股正式收盤行情 </h2><button class="btn" id="refreshBtn" type="button" onclick="loadData(true)">↻ 重新載入</button></div>
+<div class="dashboard-grid market-grid"><section class="card wide"><div class="bar"><h2>台股正式收盤行情 </h2><button class="btn" id="refreshBtn" type="button" onclick="loadData(true)">↻ 重新整理</button></div><p id="manualQuoteStatus" role="status" aria-live="polite">點擊重新整理即查詢最新行情；新聞與 AI 摘要依原排程更新。</p>
 <div class="market-hero"><div class="market-main"><div class="label">台積電（2330）</div><div class="value" id="stock">—</div><div class="change neutral" id="stockChange">等待資料</div><div class="quote-meta" id="stockSourceTime">來源時間：等待資料</div><div class="market-sub"><span class="label">台股核心權值</span><span class="label">半導體龍頭</span></div></div><div class="market-main"><div class="label">台灣加權指數</div><div class="value" id="index">—</div><div class="change neutral" id="indexChange">等待資料</div><div class="quote-meta" id="indexSourceTime">來源時間：等待資料</div><div class="market-sub"><span class="label">上市市場</span><span class="label">大盤指數</span></div></div></div><div class="market-section-title"><strong>科技與半導體觀察清單</strong><span class="label">選擇股票查看 K 線</span></div><div id="watchlist" class="market-cards"><div class="stock-tile muted">等待資料</div></div><p class="note" id="marketNote">追蹤台積電、半導體供應鏈、AI 與台股大盤。行情以可取得的最新官方／公開報價為準。</p></section>
 <section class="card"><h2>黃金行情 </h2>
 <div class="metric"><div class="label">國際現貨金價（USD／盎司）</div><div class="value" id="goldUsd">—</div><div class="muted" id="goldTime">等待資料</div></div>
@@ -572,7 +574,7 @@ function renderSessionQuotes(live,global){
    const price=document.createElement('strong');price.textContent=Number.isFinite(q.price)?fmt(q.price,q.code==='TWD=X'?4:2):'—';
    const delta=document.createElement('span');delta.className='change neutral';if(Number.isFinite(q.change_pct)){delta.textContent=(q.change_pct>0?'+':'')+q.change_pct.toFixed(2)+'%';delta.className='change '+(q.change_pct>0?'up':q.change_pct<0?'down':'neutral');}else delta.textContent='漲跌幅待確認';
    const meta=document.createElement('span');meta.className='label';
-   const status=liveMode?(q.kind==='unavailable'?'無當日有效成交':!fresh?'上一筆資料':(live.phase==='intraday'?'當日成交（排程更新）':'當日最後取得成交，非正式收盤')):(q.kind==='cached_reference'?'來源失敗，保留舊參考':q.kind==='unavailable'?'來源暫缺':q.kind==='daily_reference'?'每日行情（非即時）':'最近可取得報價，可能延遲');
+   const status=liveMode?(q.kind==='unavailable'?'無當日有效成交':!fresh?'上一筆資料':(live.phase==='intraday'?(Date.now()-Date.parse(q.quote_at||'')>45*60000?'成交時間逾期':(live.manual?'當日成交（手動查詢）':'當日成交（排程更新）')):'當日最後取得成交，非正式收盤')):(q.kind==='cached_reference'?'來源失敗，保留舊參考':q.kind==='unavailable'?'來源暫缺':q.kind==='daily_reference'?'每日行情（非即時）':'最近可取得報價，可能延遲');
    meta.textContent=status+(q.quote_at?' · '+formatTaipeiTime(q.quote_at):'')+(q.trade_date?' · 交易歸屬日 '+q.trade_date:'')+(q.source?' · '+q.source:'');
    tile.append(title,price,delta,meta);root.append(tile);
   }
@@ -610,11 +612,94 @@ function renderSourceDiagnostics(warnings){
  document.getElementById('sourceDiagnosticSummary').textContent='詳細來源紀錄（'+messages.length+' 項）';
 }
 
+const MANUAL_QUOTE_API='https://lcy-market-quotes-api.fruitylens64.chatgpt.site/api/quotes';
+const quoteStamp=value=>{const t=Date.parse(value||'');return Number.isFinite(t)?t:-Infinity;};
+const validPrice=value=>typeof value==='number'&&Number.isFinite(value)&&value>0;
+let dashboardSnapshot=null,manualQuoteOverlay=null,manualInProgress=false,loadSequence=0;
+function mergeManualQuotes(snapshot,patch){
+ if(!patch)return snapshot;
+ // Never alter the published snapshot, its generated_at, the history, news or AI summaries.
+ const d=JSON.parse(JSON.stringify(snapshot)),m=d.market??={},p=patch.market??{},g=d.gold??={},pg=patch.gold??{};
+ const checked=quoteStamp(patch.checked_at);
+ if(p.stock&&validPrice(p.stock.close)&&p.date>=String(m.date||'')&&quoteStamp(p.updated_at)>=quoteStamp(m.updated_at)){
+  const previousDate=m.date,previousFetch=m.updated_at;
+  const previous=new Map((m.watchlist||[]).map(x=>[x.code,{...x,date:watchlistOfficialDate(x,m),updated_at:x.updated_at||previousFetch}]));
+  m.stock=p.stock;m.date=p.date;m.updated_at=p.updated_at;
+  for(const x of p.watchlist||[]){
+   const old=previous.get(x.code);
+   if(validPrice(x.close)&&officialCloseDate(x.date)&&(!old?.date||x.date>=old.date)&&quoteStamp(x.updated_at)>=quoteStamp(old?.updated_at))previous.set(x.code,x);
+  }
+  m.watchlist=[...previous.values()];
+ }
+ if(p.index&&validPrice(p.index.close)&&p.index.date>=String(m.index?.date||'')&&quoteStamp(p.index_updated_at)>=quoteStamp(m.index_updated_at)){
+  m.index=p.index;m.index_updated_at=p.index_updated_at;
+ }
+ if(p.live?.session_date===new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Taipei'})&&quoteStamp(p.live.checked_at)>=quoteStamp(m.live?.checked_at)){
+  m.live=p.live;
+ }
+ if(p.global&&quoteStamp(p.global.checked_at)>=quoteStamp(m.global?.checked_at)){
+  const incoming=p.global.quotes||[],previous=m.global?.quotes||[];
+  const isReference=q=>q&&validPrice(q.price)&&Number.isFinite(quoteStamp(q.quote_at));
+  const isFutures=q=>q&&q.code?.startsWith('TX-')&&validPrice(q.price)&&officialCloseDate(q.trade_date);
+  const refs=new Map(previous.filter(x=>!x.code?.startsWith('TX')).map(q=>[q.code,{...q,kind:validPrice(q.price)?'cached_reference':q.kind}]));
+  for(const q of incoming.filter(x=>!x.code?.startsWith('TX'))){
+   const old=refs.get(q.code);
+   if(isReference(q)&&(!old||quoteStamp(q.quote_at)>=quoteStamp(old.quote_at)))refs.set(q.code,q);
+  }
+  const nextFutures=incoming.filter(isFutures),oldFutures=previous.filter(x=>x.code?.startsWith('TX'));
+  const oldDate=oldFutures.map(q=>q.trade_date||'').sort().at(-1)||'';
+  const newDate=nextFutures.map(q=>q.trade_date).sort().at(-1)||'';
+  const futures=nextFutures.length&&newDate>=oldDate?nextFutures:oldFutures.map(q=>({...q,kind:validPrice(q.price)?'cached_reference':q.kind}));
+  m.global={...m.global,...p.global,quotes:[...refs.values(),...futures]};
+ }
+ if(validPrice(pg.usd_oz)&&quoteStamp(pg.updated_at)>=quoteStamp(g.updated_at)&&checked>=quoteStamp(snapshot.generated_at)){
+  g.usd_oz=pg.usd_oz;g.updated_at=pg.updated_at;g.checked_at=pg.checked_at;
+ }
+ if(validPrice(pg.usd_twd)&&quoteStamp(pg.fx_updated_at)>=quoteStamp(g.fx_updated_at)&&checked>=quoteStamp(snapshot.generated_at)){
+  g.usd_twd=pg.usd_twd;g.fx_updated_at=pg.fx_updated_at;g.fx_checked_at=pg.fx_checked_at;g.fx_next_update_at=pg.fx_next_update_at;g.fx_provider=pg.fx_provider;
+ }
+ if(validPrice(g.usd_oz)&&validPrice(g.usd_twd))g.twd_g=g.usd_oz*g.usd_twd/31.1034768;
+ return d;
+}
+function manualStatus(message,warning=false){
+ const node=document.getElementById('manualQuoteStatus');
+ node.textContent=message;node.dataset.warning=String(warning);
+}
+async function fetchManualQuotes(){
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),24000);
+ try{
+  const r=await fetch(MANUAL_QUOTE_API,{method:'GET',mode:'cors',credentials:'omit',cache:'no-store',headers:{Accept:'application/json'},signal:controller.signal});
+  if(!r.ok)throw Error('即時行情服務暫時無法連線（HTTP '+r.status+'）');
+  const q=await r.json(),time=quoteStamp(q?.checked_at);
+  if(q?.schema_version!==1||!q.market||!q.gold||!Array.isArray(q.successful)||!q.successful.length||!Number.isFinite(time)||time>Date.now()+60000||Date.now()-time>2*60000)throw Error('行情服務未提供本次有效結果');
+  return q;
+ }finally{clearTimeout(timer);}
+}
+async function getDisplayData(manual,requestId){
+ const snapshotRequest=fetch('./data.json?ts='+Date.now(),{cache:'no-store'}).then(async r=>{if(!r.ok)throw Error('data.json 尚未產生');const data=await r.json();if(!data.market||!data.gold||!data.news||!data.generated_at)throw Error('資料檔格式異常');return data;});
+ const [snapshot,manualResult]=await Promise.allSettled([snapshotRequest,manual?fetchManualQuotes():Promise.resolve(null)]);
+ if(requestId!==loadSequence)return null;
+ if(snapshot.status==='fulfilled'&&(!dashboardSnapshot||quoteStamp(snapshot.value.generated_at)>=quoteStamp(dashboardSnapshot.generated_at)))dashboardSnapshot=snapshot.value;
+ if(!dashboardSnapshot)throw Error('目前沒有可用的網站資料檔');
+ if(manual){
+  if(manualResult.status==='fulfilled'){
+   const q=manualResult.value;manualQuoteOverlay=q;
+   const errors=Array.isArray(q.errors)?q.errors:[];
+   const names={'TWSE daily':'台股收盤','TWSE index':'加權指數','TWSE live':'盤中行情','gold':'黃金','FX':'匯率','TAIFEX':'台指期'};
+   const missed=[...new Set(errors.map(x=>names[x.source]||String(x.source||'來源')).filter(Boolean))];
+   manualStatus('手動行情查詢：'+formatTaipeiTime(q.checked_at)+'｜'+(q.cached?'沿用20秒內查詢':'已重新查詢行情來源')+'・成功 '+q.successful.length+' 項'+(missed.length?'・部分暫缺：'+missed.join('、')+'（保留較早有效行情）':'')+(q.market.live?.phase==='closed'?'・今日休市，收盤行情未變不代表查詢失敗。':'。'),missed.length>0);
+  }else{
+   manualStatus('手動行情查詢失敗，保留最近有效行情；請稍後再試。新聞與 AI 摘要仍依原排程。',true);
+  }
+ }
+ return mergeManualQuotes(dashboardSnapshot,manualQuoteOverlay);
+}
+
 async function loadData(manual=false){
-const btn=document.getElementById('refreshBtn');
-if(manual&&btn){btn.disabled=true;btn.textContent='讀取中…';}
-if(manual)document.getElementById('status').textContent='正在重新讀取資料…';
-try{const r=await fetch('./data.json?ts='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('data.json 尚未產生');const d=await r.json();renderSessionQuotes(d.market?.live,d.market?.global);
+if(manualInProgress)return;
+const requestId=++loadSequence,btn=document.getElementById('refreshBtn');
+if(manual){manualInProgress=true;if(btn){btn.disabled=true;btn.textContent='查詢行情中…';}manualStatus('正在向行情來源查詢，請稍候…');document.getElementById('status').textContent='正在重新讀取資料…';}
+try{const d=await getDisplayData(manual,requestId);if(!d||requestId!==loadSequence)return;renderSessionQuotes(d.market?.live,d.market?.global);
 document.getElementById('stock').textContent=d.market?.stock?.close?fmt(d.market.stock.close):'—';setChange(document.getElementById('stockChange'),d.market?.stock?.change);
 document.getElementById('index').textContent=d.market?.index?.close?fmt(d.market.index.close,2):'—';setChange(document.getElementById('indexChange'),d.market?.index?.change);
 renderOfficialQuoteMeta(document.getElementById('stockSourceTime'),d.market?.date,d.market?.updated_at,d.market?.stock?.close);
@@ -623,9 +708,9 @@ document.getElementById('marketDate').textContent='台股收盤日：'+(d.market
 document.getElementById('goldUsd').textContent=d.gold?.usd_oz?'US$ '+fmt(d.gold.usd_oz):'—';
 document.getElementById('goldTwd').textContent=d.gold?.twd_g?'NT$ '+fmt(d.gold.twd_g):'—';
 document.getElementById('goldTwdQian').textContent=d.gold?.twd_g?'NT$ '+fmt(Number(d.gold.twd_g)*3.75):'—';
-document.getElementById('goldTime').textContent='報價時間：'+formatTaipeiTime(d.gold?.updated_at);
+document.getElementById('goldTime').textContent='來源報價時間：'+formatTaipeiTime(d.gold?.updated_at)+(d.gold?.checked_at?'；查詢：'+formatTaipeiTime(d.gold.checked_at):'');
 document.getElementById('fxRate').textContent=d.gold?.usd_twd?'USD/TWD '+fmt(d.gold.usd_twd,4):'匯率資料暫缺';
-document.getElementById('fxTime').textContent='匯率更新時間：'+formatTaipeiTime(d.gold?.fx_updated_at)+'（台灣時間）';
+document.getElementById('fxTime').textContent='匯率更新時間：'+formatTaipeiTime(d.gold?.fx_updated_at)+'（台灣時間）'+(d.gold?.fx_checked_at?'；查詢：'+formatTaipeiTime(d.gold.fx_checked_at):'');
 newsList('worldNews',d.news?.world);newsList('twNews',d.news?.taiwan);
 newsList('techNews',d.news?.technology);
 renderHotNews(d.news);
@@ -636,16 +721,16 @@ setNewsStatus('twUpdated',d.news?.taiwan_status,d.news?.taiwan_updated_at);
 setNewsStatus('techUpdated',d.news?.technology_status,d.news?.technology_updated_at);
 const wl=document.getElementById('watchlist');wl.innerHTML='';
 const tracked=[{code:'2330',name:'台積電',close:d.market?.stock?.close,change:d.market?.stock?.change},...(d.market?.watchlist||[])];
-tracked.forEach(x=>{const tile=document.createElement('button');tile.type='button';tile.className='stock-tile';tile.dataset.code=x.code;tile.style.textAlign='left';tile.style.width='100%';tile.addEventListener('click',()=>{selectedStock=x.code;selectedCandleIndex=-1;navigatePage("deepAnalysis");});const name=document.createElement('div');name.className='stock-name';name.textContent=x.name;const ticker=document.createElement('div');ticker.className='ticker';ticker.textContent=x.code;const price=document.createElement('div');price.className='stock-price';price.textContent=x.close==null?'—':fmt(x.close);const ch=document.createElement('div');ch.className='change '+(Number(x.change)>0?'up':Number(x.change)<0?'down':'neutral');ch.textContent=x.change==null?'漲跌資料暫缺':((Number(x.change)>0?'+':'')+fmt(x.change));const meta=document.createElement('div');meta.className='quote-meta';renderOfficialQuoteMeta(meta,watchlistOfficialDate(x,d.market),d.market?.updated_at,x.close);tile.append(name,ticker,price,ch,meta);wl.append(tile);});
+tracked.forEach(x=>{const tile=document.createElement('button');tile.type='button';tile.className='stock-tile';tile.dataset.code=x.code;tile.style.textAlign='left';tile.style.width='100%';tile.addEventListener('click',()=>{selectedStock=x.code;selectedCandleIndex=-1;navigatePage("deepAnalysis");});const name=document.createElement('div');name.className='stock-name';name.textContent=x.name;const ticker=document.createElement('div');ticker.className='ticker';ticker.textContent=x.code;const price=document.createElement('div');price.className='stock-price';price.textContent=x.close==null?'—':fmt(x.close);const ch=document.createElement('div');ch.className='change '+(Number(x.change)>0?'up':Number(x.change)<0?'down':'neutral');ch.textContent=x.change==null?'漲跌資料暫缺':((Number(x.change)>0?'+':'')+fmt(x.change));const meta=document.createElement('div');meta.className='quote-meta';renderOfficialQuoteMeta(meta,watchlistOfficialDate(x,d.market),x.updated_at||d.market?.updated_at,x.close);tile.append(name,ticker,price,ch,meta);wl.append(tile);});
 if(!wl.children.length)wl.innerHTML='<div class="stock-tile muted">觀察清單資料暫缺，請稍後重新整理。</div>';
 setupStockChart(d.market?.history||{});drawComparison();
 document.getElementById('goldHistoryLabel').textContent=d.gold?.history_label||'黃金歷史走勢資料暫缺';
 drawGold(d.gold?.history||[]);document.getElementById('goldChart').dataset.points=JSON.stringify(d.gold?.history||[]);
 document.getElementById('updated').textContent='資料檔更新時間（台灣）：'+formatTaipeiTime(d.generated_at)+'；'+(d.status||'');
 const warnings=Array.isArray(d.source_health?.warnings)?d.source_health.warnings:[];const generated=Date.parse(d.generated_at||'');const stale=!Number.isFinite(generated)||(Date.now()-generated)>90*60*1000;document.getElementById('lastUpdate').textContent='資料更新：'+formatTaipeiTime(d.generated_at);document.getElementById('status').dataset.warning=String(warnings.length>0||stale);document.getElementById('status').textContent=warnings.length?'部分來源異常｜保留舊資料':stale?'資料檔更新延遲':manual?'重新讀取完成':'資料讀取成功';document.getElementById('status').title=warnings.join('；')||'資料檔載入成功';document.getElementById('updated').textContent+=warnings.length?'；來源警示 '+warnings.length+' 項，可展開查看詳細紀錄。':'';renderSourceDiagnostics(warnings);
-if(manual){document.getElementById('updated').textContent+='；本次手動讀取：'+new Date().toLocaleString('zh-TW',{timeZone:'Asia/Taipei',hour12:false});}
-}catch(e){document.getElementById('status').dataset.warning='true';document.getElementById('status').textContent='資料讀取失敗：'+e.message;document.getElementById('updated').textContent='本次讀取失敗；如有既有數據，以下保留最後一次成功讀取結果。請稍後再試。';renderSourceDiagnostics([e.message||String(e)]);}
-finally{if(manual&&btn){btn.disabled=false;btn.textContent='↻ 重新載入';}}
+if(manual&&manualQuoteOverlay){document.getElementById('updated').textContent+='；最後成功手動行情查詢：'+formatTaipeiTime(manualQuoteOverlay.checked_at);}
+}catch(e){if(requestId!==loadSequence)return;if(manual)manualStatus('本次資料讀取失敗；保留已有畫面，請稍後再試。',true);document.getElementById('status').dataset.warning='true';document.getElementById('status').textContent='資料讀取失敗：'+e.message;document.getElementById('updated').textContent='本次讀取失敗；如有既有數據，以下保留最後一次成功讀取結果。請稍後再試。';renderSourceDiagnostics([e.message||String(e)]);}
+finally{if(manual){manualInProgress=false;if(btn){btn.disabled=false;btn.textContent='↻ 重新整理';}}}
 }
 function parseAnalysisTime(s){if(!s)return NaN;return Date.parse(String(s).replace(/^([0-9-]+) ([0-9:]+) Asia\/Taipei$/, "$1T$2+08:00"));}
 function renderBrief(summaries){
