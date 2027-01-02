@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T10:58:06Z",
+  "generated_at": "2027-01-02T11:07:39Z",
   "status": "部分來源更新異常，已保留可用舊資料；成功 9 項，異常 1 項",
   "market": {
     "watchlist": [
@@ -9706,13 +9706,13 @@
       "change": -240.64,
       "date": "2026-12-31"
     },
-    "updated_at": "2027-01-02T10:58:01Z",
+    "updated_at": "2027-01-02T11:07:35Z",
     "history_updated_at": "2027-01-02T08:32:45Z",
-    "index_updated_at": "2027-01-02T10:58:01Z",
+    "index_updated_at": "2027-01-02T11:07:35Z",
     "live": {
       "phase": "closed",
       "session_date": "2027-01-02",
-      "checked_at": "2027-01-02T18:58:06.301070+08:00",
+      "checked_at": "2027-01-02T19:07:39.407419+08:00",
       "calendar_source": "https://www.twse.com.tw/zh/trading/holiday.html",
       "calendar_verified": true,
       "quotes": [],
@@ -9728,7 +9728,7 @@
       "close_confirmed": false
     },
     "global": {
-      "checked_at": "2027-01-02T18:58:06.301070+08:00",
+      "checked_at": "2027-01-02T19:07:39.407419+08:00",
       "quotes": [
         {
           "code": "TSM",
@@ -9810,7 +9810,7 @@
     "usd_oz": 3577.629883,
     "usd_twd": 33.182384,
     "twd_g": 3816.7530064542843,
-    "updated_at": "2027-01-02T10:58:01Z",
+    "updated_at": "2027-01-02T11:07:31Z",
     "fx_updated_at": "Sat, 02 Jan 2027 00:02:31 +0000",
     "fx_next_update_at": "Sun, 03 Jan 2027 00:19:41 +0000",
     "fx_provider": "https://www.exchangerate-api.com",
@@ -10073,7 +10073,7 @@
       }
     ],
     "history_label": "COMEX 黃金期貨近 3 個月（非現貨）",
-    "history_updated_at": "2027-01-02T10:58:01Z"
+    "history_updated_at": "2027-01-02T11:07:35Z"
   },
   "news": {
     "world": [
@@ -10102,13 +10102,13 @@
         "published": "2026-12-31 08:39 UTC"
       },
       {
-        "title": "中國女律師被指以“美人計”接近美國外交官，當事人否認從事間諜活動 - RFI",
-        "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxNZ0RFU1dNXzNZa2tGMWNYVlRnMjd3ZTBySmp3TjN5cTkyUlJ1SjU0WFBUa0VYNVJGTVZzN0xjRVhNNExUUDVxZGZOUmpuSGs1UHRCdnR6RnJxY2pDR0M5NjFwd241ZFItUmF6ZURPckYyY3dfV3JwRHV2TnJuMGhXVmpwbDJDOXRvSnNpQkwxeEE5ZWpVOWVDak9RNTZZVEc3bTdRUjBrS0czU3MyTi1vZWw1dDVCNFZtYzU5MTVaVTFPUFZETGVldWxJMXBuVVlaY0NPbF9wQ2VZbllPS2xiVzV1aDZVcURYTnMzNjNad2Rsb1VPbXlFOF9lVmRxMjF5VjVWWWJYV184d1I3akdySnRUVV9oQnhzSkxnQTRfMU1mZUFlSkpsSXRfcHd5OWNfR3Z6bEZqZ1VPLUJSYmhuWDhMRFl2NXpXdzJobmtJNnNLdndBbGpoY1l4WFpxc0gxTWxwTGVFSC1KLWwzWkN2MTZVY1NrSkthYm1tWjFITGVIbFFTZWxiV3hHRTlBQjdMazFWTWlkQXZTUXBBbG5MUDcweDJOWXBqdU5OVkhFZElMb0pMWFhDeXhXRVIzUndOcVNkd2FjM01FQQ?oc=5",
-        "source": "RFI",
-        "published": "2027-01-02 10:49 UTC"
+        "title": "中東戰火點燃能源市場：伊朗高層遭鎖定、荷莫茲海峽受威脅 全球油價拉警報 - CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONW1NWkF3WnVMMnVaVC11aXhydGdZLWtQMEFjQjNiM3JFbGNuUW5MTjhHMnVjamRrXzNBeUp4ZF9PeTdRanE0UHhNdGRHNE90cW5QYUJ2QUV4bDY0dHhyLTlncm9RLUdTbDNENjNaRWlYU09KN1pVVkhHX1g0MGhkZVZab0VSeGVDQ1dwcWh3?oc=5",
+        "source": "CMoney投資網誌",
+        "published": "2027-01-02 11:00 UTC"
       }
     ],
-    "world_updated_at": "2027-01-02T10:58:01Z",
+    "world_updated_at": "2027-01-02T11:07:35Z",
     "taiwan": [
       {
         "title": "習近平新年賀詞 冀台灣同胞參與「兩岸和平發展」學者：對台論述轉趨「懷柔」 - BBC",
@@ -10123,31 +10123,43 @@
         "published": "2026-12-29 00:31 UTC"
       },
       {
+        "title": "台灣的前途 2300萬人決定不了？ - 中國時報- 翻爆",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdmxDbWFhMzd4UzNpcEV1NjJqbFU3eWRZOENKNGhKNFpXZk9zbzFJVXVWeVZDRGFOY3hrR2JTd1BDQ3hUQ1VLRTlVNXVBTHczR1pneG5zajVrU2xmajBiTkxTbEk0YnpFZ2FxRmsxNVNIZXE2OEtHMzE2b2YtWnI2WnNfZDJMRkRy?oc=5",
+        "source": "中國時報- 翻爆",
+        "published": "2027-01-02 11:01 UTC"
+      },
+      {
         "title": "法國報紙摘要 - 賴清德新年講話：台灣人民有權過一種崇尚自由、民主和人權的生活方式 - RFI",
         "link": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxPaU42MzNzdkJQM3ZVSkdRYTNlcjZPcjhFYkZLSzBjZmFlRS1fcEtfcFRBUmJCeWtnbm1KZm8wLURjcktGRXZPSWRBY2pKMU4xdjVGRXlEb3lYV2RtQUM1LXBNUm00ZmRmalJjM2otYm12SDRLTUZlNWtxcTBuV1ZNbHA3alpFcFdQUUZMcU5nTS1rZ2xJZ1FSSThZNENJLUVYdk1RajNvWllzcGxxaVppc281VEhmb0tyajdxQ2lvaUZQcDVmQ3lMWDBpaW4wYVJ1VWd3Y1BXdEdHb1dJUTAtbnhzOW8yV05oVThaOHVRaUJnRDREcVZIV2xSNHZfSldSWmFFUjVBQmhXQU05cGVmemFHOUhlZEZ1RWFITnowWGdXeGpFT192MV9aSVFzNUdzS0l0VGlCSDdJUHZTN25Dc1JZWFpIUU10dWdzNm1mSHdOejdqbm9pT2l4a1NkVGJxS01UR05kVUcwd0lDRVRISGhYODJkT2tlOUlBNjE5enNvTjhRSjV6U2xkQ05ZenYyN3ctQ2tqZ2F4WGNqS0lMdTNiYVBITnBHTmJPWlBLQWprcWZWYlJlcm4zcEpXVHRXWHB3d0hPcTVSSGFtcnM0THFZbUMwejF5QnV0U2J4TGNCVUNjQTRuem8yYXR3OUpHbkEzaEpsdjlnd2lVb2dvQ2ZqT2pMUTQ0Y0ViWEhsR3I4SUFTY1RzT21NekNRSzNFbUNSWC0yeFFvVXc?oc=5",
         "source": "RFI",
         "published": "2027-01-02 10:50 UTC"
       },
       {
-        "title": "川普狂言「台灣就是中國」！蕭美琴被問是否踩到底線 慎答「互信」未糾正 - 知新聞",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TZFJFUUlTUVM1ZERPMnpvbnhQX3QwNUxVQ0dQZnI3cmVPWWU0RkRzWU1fS1JVTUowVjVIZTh4NGhJRUx6VnpLZFJIU0JQdTdxZXlvNDNadWYwZ2dHTG9BNW5jRnRlN2QwanJlVVVWcw?oc=5",
-        "source": "知新聞",
-        "published": "2027-01-02 10:22 UTC"
-      },
-      {
-        "title": "台中飛東京再＋1！台灣虎航3/28復航成田航線 航班資訊一次看 - Newtalk新聞",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUktvZWZuQWZidjVnQWlRUHh5WUhZaGJtMzJ2X0sxSlRKWmZHUGJXb296eThpV3VZUVUwY0diMmlqLWpPQTRtWElwcFVmWS16LWxTcnc5OF9HN1E?oc=5",
-        "source": "Newtalk新聞",
-        "published": "2027-01-02 10:07 UTC"
+        "title": "蕭副總統訪奧地利 林佳龍：盼台灣存在成為歐洲日常 - Rti 中央廣播電臺",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPQ3lRUm1jZTNPb3pDZW5kd0JXU21YNGZiRGlQUk5tZk1WQmJzczVKRDBqMWJSWi1PcEQ2R0ZNSS13T0RPbWFSdzEyWGFzUXJKNjk0ZTNSNVY?oc=5",
+        "source": "Rti 中央廣播電臺",
+        "published": "2027-01-02 10:33 UTC"
       }
     ],
-    "taiwan_updated_at": "2027-01-02T10:58:01Z",
+    "taiwan_updated_at": "2027-01-02T11:07:35Z",
     "technology": [
+      {
+        "title": "企業AI面臨獲利考驗 業界預測2027年轉向代理治理與毫秒級資安 - Yahoo股市",
+        "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxNMnhvdmNZTW5PR01mWkUwcnZEcC1XQkUyenpjVGJtZ3pFREJQUXpqdV8wVkhYbE1lVWg5STBHclBqV3U5ckFULUVMQjFHQnlrZWtfdGJNRW92Z2tHaHhNeEN3T1gyT2E4OUtIb0dLbHdIbkwxaUFTNk5Ib3liR2pFN29CTEczMkFYdU10dy1rX1BXUTdvaC1mMC1Cd1RNZ2tHdjR5cnB1M0plSTB3TzFldzY2aDZ2N1hTeG9vTUtjaHMwekFFWlkzU0M2OE9nMDk4RlRkOGRab3VMTW5aU2ZVbjFUUllkUG9VY25OYXg0MVE0MmZTa2RnY0N3TzRySTh6Mlg0cDhoajF3eDFmY3lhblREaUREUnlERklkbWltOUQ3N0swQ054dVoyOEM3WExkTHJ1ZF9ISTE0NVdMZUpTcWVmLWhfTEFRbXI5cHBMMjc2QWJTUGpFT0N6ZlViUmZQbWV2ZGEwUDRoVThOd2dkYXk4Y19EMnlqdzFybUQzWmI4NmQ3OUwyaHVHRDVaUW9G?oc=5",
+        "source": "Yahoo股市",
+        "published": "2027-01-02 11:02 UTC"
+      },
       {
         "title": "生成式AI普及降門檻 小團隊跨國營運面臨除錯與版權新瓶頸 - 商傳媒 - SUN MEDIA",
         "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPelBVLU4yNmZxeXd6dHRLU2dST2tCVG1iRTFEZDB0TFZDRmhjb2dsbEw3N1RRQzBJeDA3UnZPWlpyVEVDNnpHNkJXZ2M2emlaVFZORWlzX1pEZVZPNHJHcnBrZVdNU3dWeno3YjZQNzAzNDczMk5SX1RhZFN2b0o0aU5LSVRfVDJkZkVOSW1NYXJfdFVULXlUVnhVVlJKNlhyTEVnUGU1emE1MUJueXFLQ2ZNeHpySVV4YVcwUFg4bDNFTGVlOGRmQ3NOV2huaXNfbEZsM2dFdEI3dE94RGpsemVYUElKMVpqelVsR0xBZUhvUUVGYXo5d3lQbXBFZnRLWWxPVmozMENtQ1FVbTZZX1JIazZhbmdHQTVCSWNzV3JuNU9mSmJobFNfS1NHejZhei1hWnpmcVh3Z2ZpaWs1ZUMtV3ZIeVpKekxNYVowLVgyTXA2eFo2NVlTNGxBdWFSNmV0dVFhQ2NXQnFjNWl5MjRTdEtMR1NoZk81RWxjNUtWN1F1Sm8tV1ZRb1paSVlJd0xhdnVR?oc=5",
         "source": "商傳媒 - SUN MEDIA",
         "published": "2027-01-02 10:44 UTC"
+      },
+      {
+        "title": "【AI管理學】路易莎AI菜單爭議：圖被客人笑，該怪 AI 嗎？你公司先找出這 2 個人 - vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRTG9LSVVEa3NPSHFtOTFlMllBMVRyOGpkcFJZcEp6XzZXcncxMEpxdEVlS3QxMGFsTzE2YlpxV3Ita1pZUS01eUpBQ1dEekFfbWhjRE5WYzlnblFSS0HSAWNBVV95cUxOaTM3V2JCRDhXOVFBTXlEOTFFekF4Qmw2eGhPUWpNSll1cHUxcW9FeTdfd0V1VnZFX0RUTldVcmt1aEczeGsxU0s4Z1N0SDRlT3lEYlRaTWRkTlVHclVoOFcyeWc?oc=5",
+        "source": "vocus.cc",
+        "published": "2027-01-02 10:30 UTC"
       },
       {
         "title": "下班國際線》AI狂潮要結束了？大摩估2028雲端資本支出年增70%→7%，陳慧明曝供應鏈老闆「1句話」 | 林庭瑤 | 新聞 - 風傳媒",
@@ -10160,38 +10172,26 @@
         "link": "https://news.google.com/rss/articles/CBMi9AVBVV95cUxPNkNqNEp3VHZTdUtSUVV2TlFRcnludkViYWVMYkhqRmZCeXRfeVJJaFU4Q05Ydzl4MjlRS2hMSnM5R2t3WENvdDU1QUsxTVVtYWVpSHp2THNRSUJFcWFaSjN0dVhVQ21Ob0pvdG9wd1E2V1BmRWRIUkpwdDVnRDNLazBDbW9QVHUydVZPd0NUa1pRU2dJRUl0Q0dLbm5US2VCanRPQUJWaEx3ekNMSHlBVV9KVk5taHNhM3hPd3BSS190d0JfSUFIMnExMzFfaFdzd09WaktVT3otMGU1SEVjbmZkdlVma3NqQ05lVEE2dHdZRWNqMWtJUmZiS0hCNmZyRmY2aGRaUTJxUjRHUXhGMkRpSHFidFc0dGJ1OVlqS0x3eEZtbEJ6SEhRVC1PMXhWLURQSExsOC02dUVIN24zVFMzd0ZzbnAyM1VqYTI5VGJITUpEd2doZDJmcFZiTWNjVEVrb0JwaDlfSVN5TU04a2NaQTZJT09NZ21NSUM2Y1AzSEtzUTJvUXp1RUlTMU1EZEFvRnVVODRrVk0wMlZEMC0xdTVsN2FqWGVuQU1lVUt0aVhoUnFVRk83WDJacXJFNzl3NEZFZzhFT3gzNUhyM0M5MS1wWHNPVi1Zbl9rV1FNaDVWNkpKeDFUR041TlJMT2NyV2R1MXpTV194LUtZYWhWVUtiVzZJQno3YjZQT0hzNVI2VUlqWDhia0FIcGtKUG82WjZXZkNxVnlZY3JHMVJ6aVhaNlNJOXV1ZGFMQ3NNU1YyaHp3RnB0MjlMVENWYl85aFNGczFfNnJha0MwVWpyNmNYQXQxbFU2NjBqVnZZejZjRnZsU1RVekE0X0hBZUNmbDc3X1ZMLW54eWZBeWN0UjdUQ2NQY2UxSHp5VVlSdWVna1ZlQTFOQ0dEZDRnaTZQOXpubkJoc19Lb1hLNDFpOEROcVV2clZjdWF6a1dTMW5LcGJjeXZIUTUyVVA5WmU4ZHFmay04YUJfUXVnVk01eFU?oc=5",
         "source": "Facebook",
         "published": "2027-01-02 10:12 UTC"
-      },
-      {
-        "title": "台積電難以取代的原因！外媒曝答案「魏哲家早說過」對手只能苦追 經典名言道出關鍵 - Yahoo股市",
-        "link": "https://news.google.com/rss/articles/CBMihARBVV95cUxPTGpPRl9MblZmS0k5SVpyU0RlM0p0SGNqS055OVBETTl3dUFRdTlmZVFYTDFPNjJVaXgyTXM0dW55UzQ2UmFKZjczU3ItMmp2Y29VdDc0VE9GSTdzLWNsV1RmZ0E3dEFtTzdKeTQ4ZTRWNXF4a3VuVnNBeGIybFdYblA0a2NuWmhPNlc4MU5sX183ZXVTTDhWUDNsWUpaSnRCR2NSSmEtdC0yMFA4MWhOV2NMMVNHaVBManUtQ3ZMa3dDaEM1N0hodkM4Y1Y1Umt5R2ZZTVY0Q24zdVVGY0J5bHVZeXhQSXk2QXVPU3JqbTR4dmZYT2ZkbllnTHBzSzltUV8yY2pLWnRlZDZzVTJpeldRVEFRcmE3UXhsVTIzd3NWWFdBckdqTExfV0lGbklYUk5PMFlVLXVMUGdma1hWNEwteWhtZktncFVNcWFIaGRxclFNdkFsMWpiNXJ3SzhnVzV5WXpfbzdLVW1MRGJ3d2llSmstVUhUVjNmX25fRkpBaGtXOXJMclVGX3BTSWpESzlSbDh6ZEZvYVp5OEdBellkVHE5UWNSRVM1MlFJSWp5QjVBTG9XNl9fWjhFaVdFc0dlak4yQ0lVR0FLNWY1eXhDUEc3OExNQ3Fnbzc5alJiY3RzekpFZ0pQQlF6T1h6Nm5McTZLbjF6SGNMMWh5SUVDUmQ?oc=5",
-        "source": "Yahoo股市",
-        "published": "2027-01-02 10:10 UTC"
-      },
-      {
-        "title": "報稅軟體大廠導入AI代工申報 專家複核成關鍵防線 - Yahoo股市",
-        "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxONzZobnREZVM3WWVtNGgxUGJhODNqUzg2SU1YOGllbzJ0UnNzcGVrTFhyalNDWGdHUGo1UVQtWll2Z0JaSjd4V3ludEg4OE9ydW10OFRKRm1qMDFTTU9tMmJTOGYxNUQ5eWNkcUJRUHJhOXoxNlVZcWh0c05jYmVqMm40MmtEUXRfM1JrWEFOdDhsclJFY2k0dWtLRTdwTEowa1BNSUlfd2dpRE1ZVHpZN3RPU1hYR1BRWW5JRHM2VHZiTTNPZ2s4ODI0Um1PY093cXR4WGlZa2xWOGFyWlQ2eW8zWGpRY1QzRmxSLUlReUFlOFR0RjZzVS1Id2xGWFFfZTQyT0JkNUNhSXN6cnJZMVlndklrLWhnRW1DendxcHFGN1lDTVJ0RWU4djJVTWdLNlE5T01QVV9ELThubXZjQThTOXpEZG1PaHQyNjJnM2ZWb1NYbk01dks2dw?oc=5",
-        "source": "Yahoo股市",
-        "published": "2027-01-02 10:04 UTC"
       }
     ],
-    "technology_updated_at": "2027-01-02T10:58:01Z",
+    "technology_updated_at": "2027-01-02T11:07:35Z",
     "world_status": {
-      "checked_at": "2027-01-02T10:58:01Z",
-      "updated_at": "2027-01-02T10:58:01Z",
+      "checked_at": "2027-01-02T11:07:35Z",
+      "updated_at": "2027-01-02T11:07:35Z",
       "source": "Google News RSS",
       "stale": false,
       "warning": ""
     },
     "taiwan_status": {
-      "checked_at": "2027-01-02T10:58:01Z",
-      "updated_at": "2027-01-02T10:58:01Z",
+      "checked_at": "2027-01-02T11:07:35Z",
+      "updated_at": "2027-01-02T11:07:35Z",
       "source": "Google News RSS",
       "stale": false,
       "warning": ""
     },
     "technology_status": {
-      "checked_at": "2027-01-02T10:58:01Z",
-      "updated_at": "2027-01-02T10:58:01Z",
+      "checked_at": "2027-01-02T11:07:35Z",
+      "updated_at": "2027-01-02T11:07:35Z",
       "source": "Google News RSS",
       "stale": false,
       "warning": ""
@@ -10414,7 +10414,7 @@
   },
   "schema_version": 2,
   "source_health": {
-    "checked_at": "2027-01-02T10:58:06Z",
+    "checked_at": "2027-01-02T11:07:39Z",
     "successful": [
       "TWSE daily prices",
       "TWSE OHLC history",
