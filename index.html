@@ -92,6 +92,7 @@ footer{color:#99958b}
 .stock-chart-stat .label{font-size:10px}
 .stock-chart-stat strong{display:block;font-size:14px;margin-top:3px;font-variant-numeric:tabular-nums}
 #stockCandleChart{display:block;width:100%;height:245px}
+.stock-candle-detail{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin-top:10px;padding:10px;background:#fff;border:1px solid #eeece6;border-radius:6px}.candle-detail-item{min-width:0}.candle-detail-item span{display:block;color:#89877f;font-size:10px;margin-bottom:4px}.candle-detail-item strong{font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap}.candle-detail-date{grid-column:1/-1;color:#625640;font-size:11px;font-weight:700;margin-bottom:2px}@media(max-width:520px){.stock-candle-detail{grid-template-columns:repeat(3,minmax(0,1fr))}.candle-detail-item strong{font-size:12px}}
 .stock-chart-legend{font-size:10px;color:#89877f;display:flex;gap:14px;flex-wrap:wrap;margin-top:5px}
 .stock-chart-empty{font-size:12px;color:#89877f;padding:28px 8px;text-align:center}
 @media(max-width:520px){.stock-chart-panel{padding:12px}.stock-chart-stats{grid-template-columns:repeat(2,minmax(0,1fr))}#stockCandleChart{height:220px}.stock-chart-tab{padding:7px 8px}}
@@ -139,6 +140,7 @@ footer{color:#99958b}
 <div class="stock-chart-tabs" id="stockChartTabs"></div>
 <div class="stock-chart-stats" id="stockChartStats"></div>
 <canvas id="stockCandleChart" height="245"></canvas>
+<div id="stockCandleDetail" class="stock-candle-detail" aria-live="polite"></div>
 <div class="stock-chart-legend"><span><span style="color:#bd776d">■</span> 上漲（紅）</span><span><span style="color:#668b72">■</span> 下跌（綠）</span><span>每根代表一個交易日</span></div>
 <p class="note" style="margin-bottom:0">資料來源：臺灣證券交易所個股日成交資訊。近一個月以最近約 22 個交易日呈現；休市日不會產生 K 棒。</p>
 </div><div class="market-foot"><span>半導體</span><span>AI 供應鏈</span><span>電子權值</span><span>台股核心</span></div><p class="note" id="marketNote">追蹤台積電、半導體供應鏈、AI 與台股大盤。行情以可取得的最新官方／公開報價為準。</p><div id="aiMarket"></div></section>
@@ -193,6 +195,16 @@ function drawGold(points){
 
 
 let stockHistory={},selectedStock="2330";
+let selectedCandleIndex=-1;
+function showStockCandleDetail(points,index){
+ const box=document.getElementById("stockCandleDetail");if(!box||!points.length)return;
+ const p=points[Math.max(0,Math.min(points.length-1,index))],prev=points[Math.max(0,index-1)];
+ const delta=prev?p.close-prev.close:0,pct=prev&&prev.close?delta/prev.close*100:0;
+ const changeColor=delta>=0?"#bd776d":"#668b72";
+ box.innerHTML='<div class="candle-detail-date">'+p.date+'｜當日 K 線數據</div>'+
+ [["開盤",p.open],["最高",p.high],["最低",p.low],["收盤",p.close],["漲跌",((delta>0?"+":"")+fmt(delta))+"（"+(pct>0?"+":"")+pct.toFixed(2)+"%）"]]
+ .map((v,i)=>'<div class="candle-detail-item"><span>'+v[0]+'</span><strong style="'+(i===4?'color:'+changeColor:'')+'">'+(i===4?v[1]:fmt(v[1]))+'</strong></div>').join("");
+}
 function drawStockCandles(code){
  const entry=stockHistory[code],points=entry?.data||[];
  const canvas=document.getElementById("stockCandleChart"),stats=document.getElementById("stockChartStats");
@@ -207,21 +219,28 @@ function drawStockCandles(code){
  const items=[["區間漲跌",((change>0?"+":"")+fmt(change))+"（"+(pct>0?"+":"")+pct.toFixed(2)+"%）"],["區間最高",fmt(high)],["區間最低",fmt(low)],["最新收盤",fmt(last.close)]];
  stats.innerHTML=items.map(x=>'<div class="stock-chart-stat"><div class="label">'+x[0]+'</div><strong>'+x[1]+'</strong></div>').join("");
  period.textContent=first.date+" ～ "+last.date+"｜"+points.length+" 個交易日";
- const w=Math.max(280,canvas.clientWidth||320),h=245,ratio=window.devicePixelRatio||1;
+ const w=Math.max(280,canvas.clientWidth||320),h=265,ratio=window.devicePixelRatio||1;
  canvas.width=Math.round(w*ratio);canvas.height=Math.round(h*ratio);canvas.style.height=h+"px";
  const c=canvas.getContext("2d");c.setTransform(ratio,0,0,ratio,0,0);c.clearRect(0,0,w,h);
- const left=42,right=10,top=14,bottom=28,plotH=h-top-bottom,plotW=w-left-right;
+ const left=48,right=10,top=14,bottom=38,plotH=h-top-bottom,plotW=w-left-right;
  const min=Math.min(...points.map(p=>p.low)),max=Math.max(...points.map(p=>p.high)),span=max-min||1;
- const y=v=>top+(max-v)/span*plotH;
- c.font="10px sans-serif";c.fillStyle="#89877f";c.strokeStyle="#e9e6df";c.lineWidth=1;
- for(let i=0;i<=4;i++){const v=min+span*i/4,yy=y(v);c.beginPath();c.moveTo(left,yy);c.lineTo(w-right,yy);c.stroke();c.fillText(fmt(v,0),3,yy+3);}
- const step=plotW/points.length,candleW=Math.max(3,Math.min(10,step*.56));
- points.forEach((p,i)=>{const x=left+step*(i+.5),up=p.close>=p.open,color=up?"#bd776d":"#668b72",yo=y(p.open),yc=y(p.close);
- c.strokeStyle=color;c.fillStyle=color;c.lineWidth=1.2;c.beginPath();c.moveTo(x,y(p.high));c.lineTo(x,y(p.low));c.stroke();
- const bodyY=Math.min(yo,yc),bodyH=Math.max(1.5,Math.abs(yc-yo));c.fillRect(x-candleW/2,bodyY,candleW,bodyH);
+ const y=v=>top+(max-v)/span*plotH,step=plotW/points.length,candleW=Math.max(3,Math.min(10,step*.56));
+ const x=i=>left+step*(i+.5);
+ c.font="10px sans-serif";c.fillStyle="#89877f";c.textAlign="right";c.textBaseline="middle";c.strokeStyle="#e9e6df";c.lineWidth=1;
+ for(let i=0;i<=4;i++){const v=max-span*i/4,yy=y(v);c.beginPath();c.moveTo(left,yy);c.lineTo(w-right,yy);c.stroke();c.fillText(fmt(v,0),left-7,yy);}
+ points.forEach((p,i)=>{const xx=x(i),up=p.close>=p.open,color=up?"#bd776d":"#668b72",yo=y(p.open),yc=y(p.close);
+ c.strokeStyle=color;c.fillStyle=color;c.lineWidth=1.2;c.beginPath();c.moveTo(xx,y(p.high));c.lineTo(xx,y(p.low));c.stroke();
+ const bodyY=Math.min(yo,yc),bodyH=Math.max(1.5,Math.abs(yc-yo));c.fillRect(xx-candleW/2,bodyY,candleW,bodyH);
  });
- c.fillStyle="#89877f";c.font="10px sans-serif";
- [0,Math.floor((points.length-1)/2),points.length-1].forEach(i=>{const x=left+step*(i+.5);c.fillText(points[i].date.slice(5),Math.max(left,Math.min(w-40,x-14)),h-8);});
+ const active=Math.max(0,Math.min(points.length-1,selectedCandleIndex<0?points.length-1:selectedCandleIndex));
+ c.strokeStyle="#9a8063";c.lineWidth=1;c.setLineDash([3,3]);c.beginPath();c.moveTo(x(active),top);c.lineTo(x(active),h-bottom);c.stroke();c.setLineDash([]);
+ c.fillStyle="#89877f";c.font="10px sans-serif";c.textAlign="center";c.textBaseline="top";
+ const tickCount=Math.min(6,points.length);
+ for(let j=0;j<tickCount;j++){const i=Math.round(j*(points.length-1)/(tickCount-1||1)),xx=x(i),label=points[i].date.slice(5).replace("-","/");
+ c.strokeStyle="#b9b4a9";c.beginPath();c.moveTo(xx,h-bottom);c.lineTo(xx,h-bottom+4);c.stroke();c.fillText(label,xx,h-bottom+8);}
+ canvas.onpointerdown=e=>{const rect=canvas.getBoundingClientRect(),px=e.clientX-rect.left,idx=Math.max(0,Math.min(points.length-1,Math.round((px-left)/step-.5)));
+ selectedCandleIndex=idx;showStockCandleDetail(points,idx);drawStockCandles(code);};
+ showStockCandleDetail(points,active);
 }
 function setupStockChart(history){
  stockHistory=history||{};
