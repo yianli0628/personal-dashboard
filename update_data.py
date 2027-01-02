@@ -89,7 +89,7 @@ def source_priority(source):
     normalized = source.casefold()
     return 0 if any(name in normalized for name in TRUSTED_NEWS_SOURCES) else 1
 
-def parse_rss(url, limit=5, required_any=None, excluded_any=None):
+def parse_rss(url, limit=5, required_any=None, excluded_any=None, source_label="Google News"):
     response = S.get(url, timeout=25)
     response.raise_for_status()
     root = ET.fromstring(response.content)
@@ -100,7 +100,7 @@ def parse_rss(url, limit=5, required_any=None, excluded_any=None):
         link = (item.findtext("link") or "").strip()
         raw_date = (item.findtext("pubDate") or "").strip()
         source_node = item.find("source")
-        source = (source_node.text or "").strip() if source_node is not None else "Google News"
+        source = (source_node.text or "").strip() if source_node is not None else source_label
         if not title or not link or not link.startswith("https://"):
             continue
         if required_any and not any(term.casefold() in title.casefold() for term in required_any):
@@ -127,14 +127,12 @@ def parse_rss(url, limit=5, required_any=None, excluded_any=None):
             "published": published, "_published_sort": published_sort,
             "_source_priority": source_priority(source)
         })
-    # Prioritize established international wire services/public broadcasters;
-    # within each tier, show the newest items first.
     candidates.sort(key=lambda item: (item["_source_priority"], -item["_published_sort"]))
     deduplicated = []
     for candidate in candidates:
         clean_title = re.sub(r"\\s+[-–—|]\\s+[^-–—|]{2,50}$", "", candidate["title"]).strip()
-        if any(title_similarity(clean_title, prior) >= 0.72 for prior in
-               [x["_clean_title"] for x in deduplicated]):
+        if any(title_similarity(clean_title, prior) >= 0.72 for
+               prior in [x["_clean_title"] for x in deduplicated]):
             continue
         candidate["_clean_title"] = clean_title
         deduplicated.append(candidate)
@@ -327,27 +325,96 @@ feeds = {
     "world": {
         "url": "https://news.google.com/rss/search?q=%E5%9C%8B%E9%9A%9B+OR+%E7%BE%8E%E5%9C%8B+OR+%E6%AD%90%E6%B4%B2+OR+%E4%B8%AD%E6%9D%B1+OR+%E6%97%A5%E6%9C%AC+OR+%E4%B8%AD%E5%9C%8B+OR+%E7%B6%93%E6%BF%9F+OR+%E8%83%BD%E6%BA%90&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
         "terms": ["國際", "美國", "中國", "歐洲", "中東", "日本", "經濟", "央行", "能源", "原油", "油價", "貿易", "制裁", "關稅", "外交", "地緣", "戰爭", "選舉", "晶片"],
-        "exclude": ["轟炸古巴", "空襲古巴", "攻打古巴"]
+        "exclude": ["轟炸古巴", "空襲古巴", "攻打古巴"],
+        "fallbacks": [
+            {"url": "https://feeds.bbci.co.uk/zhongwen/trad/rss.xml", "source": "BBC 中文"},
+            {"url": "https://feeds.feedburner.com/rsscna/intworld", "source": "中央社國際"}
+        ]
     },
     "taiwan": {
         "url": "https://news.google.com/rss/search?q=%E5%8F%B0%E7%81%A3+OR+%E5%8F%B0%E8%82%A1+OR+%E5%8F%B0%E7%81%A3%E7%B6%93%E6%BF%9F+OR+%E5%8F%B0%E7%81%A3%E7%94%A2%E6%A5%AD&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-        "terms": ["台灣", "台股", "台積電", "總統", "行政院", "立法院", "央行", "經濟部", "國發會", "新台幣", "台北", "台中", "高雄", "國內"]
+        "terms": ["台灣", "台股", "台積電", "總統", "行政院", "立法院", "央行", "經濟部", "國發會", "新台幣", "台北", "台中", "高雄", "國內", "賴清德", "台美"],
+        "fallbacks": [
+            {"url": "https://feeds.feedburner.com/rsscna/politics", "source": "中央社政治"},
+            {"url": "https://feeds.feedburner.com/rsscna/finance", "source": "中央社財經"}
+        ]
     },
     "technology": {
         "url": "https://news.google.com/rss/search?q=AI+OR+%E5%8D%8A%E5%B0%8E%E9%AB%94+OR+NVIDIA+OR+%E5%8F%B0%E7%A9%8D%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-        "terms": ["AI", "人工智慧", "半導體", "晶片", "輝達", "NVIDIA", "台積電", "AMD", "Intel", "Google", "Microsoft", "OpenAI", "機器人", "資安", "雲端", "資料中心", "光通訊", "科技"]
+        "terms": ["AI", "人工智慧", "半導體", "晶片", "輝達", "NVIDIA", "台積電", "AMD", "Intel", "Google", "Microsoft", "OpenAI", "機器人", "資安", "雲端", "資料中心", "光通訊", "科技"],
+        "fallbacks": [
+            {"url": "https://feeds.feedburner.com/rsscna/technology", "source": "中央社科技"}
+        ]
     }
 }
+warnings = []
 for category, feed in feeds.items():
+    items = []
+    primary_error = None
+    used_sources = []
     try:
-        items = parse_rss(feed["url"], required_any=feed["terms"], excluded_any=feed.get("exclude"))
+        items = parse_rss(feed["url"], required_any=feed["terms"],
+                          excluded_any=feed.get("exclude"), source_label="Google News")
         if not items:
             raise ValueError("feed contained no usable items")
+        used_sources.append("Google News RSS")
+    except Exception as exc:
+        primary_error = str(exc)
+
+    if not items:
+        fallback_items = []
+        fallback_errors = []
+        for fallback in feed.get("fallbacks", []):
+            try:
+                batch = parse_rss(fallback["url"], required_any=feed["terms"],
+                                  excluded_any=feed.get("exclude"),
+                                  source_label=fallback["source"])
+                if batch:
+                    fallback_items.extend(batch)
+                    used_sources.append(fallback["source"])
+            except Exception as exc:
+                fallback_errors.append(f"{fallback['source']}: {exc}")
+
+        fallback_items.sort(key=lambda item: item.get("published", ""), reverse=True)
+        items = []
+        for item in fallback_items:
+            clean_title = re.sub(r"\\s+[-–—|]\\s+[^-–—|]{2,50}$", "", item["title"]).strip()
+            if any(title_similarity(clean_title,
+                                    re.sub(r"\\s+[-–—|]\\s+[^-–—|]{2,50}$", "", prior["title"]).strip()) >= 0.72
+                   for prior in items):
+                continue
+            items.append(item)
+            if len(items) >= 5:
+                break
+
+    if items:
         data["news"][category] = items
         data["news"][category + "_updated_at"] = NOW_ISO
+        data["news"][category + "_status"] = {
+            "checked_at": NOW_ISO,
+            "updated_at": NOW_ISO,
+            "source": "、".join(used_sources) or "新聞 RSS",
+            "stale": False,
+            "warning": ""
+        }
         success.append(category + " news")
-    except Exception as exc:
-        errors.append(category + " news: " + str(exc) + "；保留上一版有效資料")
+        if primary_error:
+            warning = f"{category} news: Google News RSS unavailable ({primary_error}); fallback used"
+            warnings.append(warning)
+    else:
+        failure = "Google News RSS: " + (primary_error or "no usable items")
+        if fallback_errors:
+            failure += "; fallback errors: " + " | ".join(fallback_errors)
+        previous_time = data["news"].get(category + "_updated_at")
+        previous_status = data["news"].get(category + "_status", {})
+        data["news"][category + "_status"] = {
+            "checked_at": NOW_ISO,
+            "updated_at": previous_time,
+            "source": previous_status.get("source", "上一版有效資料"),
+            "stale": True,
+            "warning": failure
+        }
+        errors.append(category + " news: " + failure + "；保留上一版有效資料")
 
 if isinstance(previous.get("ai_summaries"), dict):
     data["ai_summaries"] = previous["ai_summaries"]
@@ -357,7 +424,7 @@ data["status"] = ("資料更新完成" if not errors else "部分來源更新異
 data["source_health"] = {
     "checked_at": NOW_ISO,
     "successful": success,
-    "warnings": errors
+    "warnings": errors + warnings
 }
 
 # Validate before atomic replacement. Never leave a truncated JSON file.
