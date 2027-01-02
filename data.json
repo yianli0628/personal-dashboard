@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T12:45:13Z",
+  "generated_at": "2027-01-02T13:45:09Z",
   "status": "部分來源更新異常，已保留可用舊資料；成功 9 項，異常 1 項",
   "market": {
     "watchlist": [
@@ -9706,13 +9706,13 @@
       "change": -240.64,
       "date": "2026-12-31"
     },
-    "updated_at": "2027-01-02T12:45:08Z",
+    "updated_at": "2027-01-02T13:45:05Z",
     "history_updated_at": "2027-01-02T08:32:45Z",
-    "index_updated_at": "2027-01-02T12:45:08Z",
+    "index_updated_at": "2027-01-02T13:45:05Z",
     "live": {
       "phase": "closed",
       "session_date": "2027-01-02",
-      "checked_at": "2027-01-02T20:45:13.578499+08:00",
+      "checked_at": "2027-01-02T21:45:09.727524+08:00",
       "calendar_source": "https://www.twse.com.tw/zh/trading/holiday.html",
       "calendar_verified": true,
       "quotes": [],
@@ -9728,7 +9728,7 @@
       "close_confirmed": false
     },
     "global": {
-      "checked_at": "2027-01-02T20:45:13.578499+08:00",
+      "checked_at": "2027-01-02T21:45:09.727524+08:00",
       "quotes": [
         {
           "code": "TSM",
@@ -9810,9 +9810,9 @@
     "usd_oz": 3577.629883,
     "usd_twd": 33.182384,
     "twd_g": 3816.7530064542843,
-    "updated_at": "2027-01-02T12:45:01Z",
+    "updated_at": "2027-01-02T13:45:01Z",
     "fx_updated_at": "Sat, 02 Jan 2027 00:02:31 +0000",
-    "fx_next_update_at": "Sun, 03 Jan 2027 00:22:21 +0000",
+    "fx_next_update_at": "Sun, 03 Jan 2027 00:23:41 +0000",
     "fx_provider": "https://www.exchangerate-api.com",
     "history": [
       {
@@ -10073,7 +10073,7 @@
       }
     ],
     "history_label": "COMEX 黃金期貨近 3 個月（非現貨）",
-    "history_updated_at": "2027-01-02T12:45:08Z"
+    "history_updated_at": "2027-01-02T13:45:05Z"
   },
   "news": {
     "world": [
@@ -10102,13 +10102,13 @@
         "published": "2026-12-31 08:39 UTC"
       },
       {
-        "title": "美國駐伊拉克大使館再遭無人機襲擊 - www.crntt.tw",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MUHowMFVVME03bnV5QmVaVms1amJkRGU0aWFkYXRWWWhTU2Z5RTUwN2VTX0Fua042N2htd0dzcmZzZWpnSnZheDN2VHo4ekd0UWFpNFBVWEw?oc=5",
-        "source": "www.crntt.tw",
-        "published": "2027-01-02 12:36 UTC"
+        "title": "中東戰火重燃致印度逾百航班取消 莫迪籲各方保持克制 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rcVB4bWRFMkJrbkY0VXpFUkRodHFwYTVoV29QS1hyanlzUlJET0lwNzRURlR6ejBJRW1YTEFWV3g2WGZqZkxQYjFzT3RsQlktaHE5NkMzSDdBeWJxNW1seW5MM1lFZzUyeUxKQUZuaTN5VkFhcFh3Q3hKTGlVZw?oc=5",
+        "source": "UDN",
+        "published": "2027-01-02 13:30 UTC"
       }
     ],
-    "world_updated_at": "2027-01-02T12:45:08Z",
+    "world_updated_at": "2027-01-02T13:45:05Z",
     "taiwan": [
       {
         "title": "蕭美琴罕見訪問奧地利：讓世界看見台灣的多元面貌 - DW.com",
@@ -10129,69 +10129,69 @@
         "published": "2026-12-29 00:31 UTC"
       },
       {
-        "title": "濱崎步30週年巡演「首站選台灣」4/10開唱 - Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVGxGY1d0M2JTN0gwaXRFTFRDNExwcTBPY1AtRHFQMC05bWNtN0lDOGR2LTA2YmU2RUlDTVFNalZoakhGX1BSQks3YjZoVHI3cDRmcl91eWVKTExWQVlkYy1vVS02cTF4OVFvc1ZlMjFDekZPUERZZjBhZzhSMWRIZGZqRUVhZFRRQmlRbU9HZlZIWXd6WmNISHI4WUMtSWVLTzBQVVRKSjA2UmZQVTNfb1J6Sjh0ZVVwUElEdkwweWJWUjVUY014Z3VFYXMwRENYQkg0VHVpdEE1VHhwQVFqb0wwUU5RN25nRm1RUl9nQzRKVGwwTGJWRGFORW43NDI0aWxVeFR3?oc=5",
-        "source": "Yahoo新聞",
-        "published": "2027-01-02 12:19 UTC"
+        "title": "攜手鴻準打造台灣服務型機器人！外資連4週掃貨「這模組廠」 本週大舉進補1.7萬張 - FTNN 新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zcEZueFByc0UweUJtQXpnZWRqUjllRTB1QlNrMDFCanVpd0V5bUdhUEhxdU5mNVltZFFmVEpUelE4b0lydmM4dEpFWQ?oc=5",
+        "source": "FTNN 新聞網",
+        "published": "2027-01-02 13:40 UTC"
       },
       {
-        "title": "鄭正鈐及麥玉珍參加台灣新移民協會交流 - 元丰傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UbWl3YzZyZ0E0S3dJaDZObzBxbWYtZW5PaUF2bE1zanNxb2dxUTV5QkN1cGFQYXVfMXk1dmpnN0RGZGhMMTdTaEZuUkhUMVlOcXBKc3diNUNnYlJidzdtX2tBSU9xczVU?oc=5",
-        "source": "元丰傳媒",
-        "published": "2027-01-02 12:12 UTC"
+        "title": "台灣不能只靠台積電！？ AI投資退潮與美中科技戰，正在逼台灣重新選擇？ - 報新聞 Mega News",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mazMzaFFjR1NqY2ViV2ZSUlp0cUlaNlBiaW9TYmRRdGZibWtOazRFMjhPZVZLSlQyQlFPUnJnZTZjNncteWoyWWFLYVNneG4yMkZoaDkwMFJTWEFMYWhIWWxIY3pjQU44SFE?oc=5",
+        "source": "報新聞 Mega News",
+        "published": "2027-01-02 13:34 UTC"
       }
     ],
-    "taiwan_updated_at": "2027-01-02T12:45:08Z",
+    "taiwan_updated_at": "2027-01-02T13:45:05Z",
     "technology": [
       {
-        "title": "員工貼交易文件餵AI 紐約房產投資機構爆資安漏洞 - 商傳媒 - SUN MEDIA",
-        "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOVXF3MGRQMXBYVmlncDl4TVZNM1JpQkkwQWZjS3liU3A0SEt0aU9xR3k0MWd4Z3h1aUFITEVZd0xDa3BKZHJHcWtSOWh2Ml95S3htLXVHQ1lKdlRBdFZRYWZGcXFaVFl2SG5fbkl6VUNfNHhlRTNXS2NrSUR6UWs3d1gyUG1feDVBNm1veDdUZEI4N19yRHVBRUYwYTV2WnhyYUpEMlB4TS1INEcwTkNrR3dVT1psVGR3UjBqRkFMREJWNDdtLVE5N3JRSFhpYWk1dEQ5QVRzYnlSeG9iTE9kSU9qNlNRbzlvTXFYR3hZMFVuVGlySXZGVC1ZT1lHVGxhTXNWRjJDaTVVU2psUmIyM0M1dHhpeHZYUVJ2N01WYUkyVXE2Q29rSzNMRTUzZTZKd280MkFjVFVyQmQzQk5GWnNxVUdZTDNIbk1MTDMzUlBBWTIwYndPUTJOYVJGckpqVkhnTDJn?oc=5",
-        "source": "商傳媒 - SUN MEDIA",
-        "published": "2027-01-02 12:22 UTC"
+        "title": "AI下一波商機在這裡？ 分析師點名「這族群」成焦點 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KTk9YUmxGc21fRmpGcm5jaVpxcEx1YVZCUUxwcWtBNWNYM0NibXBLeWphY01sd0NfeG9fMjJjekNOdjdRalkwNDd4Zw?oc=5",
+        "source": "三立新聞",
+        "published": "2027-01-02 13:37 UTC"
       },
       {
-        "title": "【專欄】AI伺服器擴產熱潮下，台灣供應鏈要防哪些風險 - 銳傳媒",
-        "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOM2tQVnpKcHAzeEIzM3JVMWIwWGlKaV82SnBuMzlOYUV6V04tUXZIMkFlMzhweFRySWstTEkzOUwzdU4wa2ZVTnFYUjVyblZ3bnRDVncxYTVaM1RmaXNuM29yZ3B2dE9WSVNaYXFfelFUdXdtRVRuQlhhZjR1T254SkdEazFUd1hYQmtsMHcwUVRwbml6S2VEdlFjM3VBdE85ZUVmcDl1LTA5MU9qZnVZOGxaZkJxMGRqMlZ6LUVGanVwbUZrTFlKelJZQ3Z6RE1sR3k4Y0hvNXE1a2c5bFpnaV9kRjlkenJsVXBJZlF3UU82RzlXRGJEbzZNTEZObzgxVk5XWEZaMzBVc0hObmVuSmkzLWNWdjR3YTZYNkVCTUlRMGtxcWdFcmczNFhWVzMwbUQ3OFNmSGtSYWI5a1loeE96d2FLdw?oc=5",
-        "source": "銳傳媒",
-        "published": "2027-01-02 12:20 UTC"
+        "title": "股市假日狂歡盲點曝露：AI熱潮掩蓋升高的地緣政治炸彈 - CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSFFReTBkby1JbFo4TDdnN0paWlFPUEpCTjU2VlRLVDJhbzQ4bHYxWnhVQ2xydUVEMC05N3JkdjFYWDZJb1kwdXVtdmlPQTlvbHNEVjA1VnhzSmVCT09tQ1E4emx3WldMMjhnanl6ZGdONjQ4WkZocUZLbkZmeEttV2Nvd1ZFaklibmRGUzl3?oc=5",
+        "source": "CMoney投資網誌",
+        "published": "2027-01-02 13:36 UTC"
       },
       {
-        "title": "老AI殺到流血能撿嗎？廣達緯創本益比剩個位數！杜金龍點名鴻海「1原因」沒賣！網通三雄誰先創高？ - 優分析 UAnalyze",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLVUJ4anJaNTlkQ2d5TWZ5N2Z6RE9JcEtXQnZBLUpIWDdyREdheDBsaUZuTUt4ZFAzbjc3d2pUNHdjT0ptOUd3dGRsV0JmMkdDUnpOSkd3?oc=5",
-        "source": "優分析 UAnalyze",
-        "published": "2027-01-02 12:15 UTC"
+        "title": "台灣不能只靠台積電！？ AI投資退潮與美中科技戰，正在逼台灣重新選擇？ - 報新聞 Mega News",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mazMzaFFjR1NqY2ViV2ZSUlp0cUlaNlBiaW9TYmRRdGZibWtOazRFMjhPZVZLSlQyQlFPUnJnZTZjNncteWoyWWFLYVNneG4yMkZoaDkwMFJTWEFMYWhIWWxIY3pjQU44SFE?oc=5",
+        "source": "報新聞 Mega News",
+        "published": "2027-01-02 13:34 UTC"
       },
       {
-        "title": "憂半導體群聚外移 張善政籲中央研議晶片國安法 - Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQNFZKTThLaHNQQ09rZmxwWTRpOVFoYXJwQjdpdHRJSlhPTjVYUkJwTjRSTlpNS0JqLXIyZFIyNndYcEt3dW1iOElrd2xYQ0J2MUo4cmpkeUdRaHBJZFVVR2UxU0puMkIwckZYQ0lobDczSHlCTHV5bGE3M3V3M3ZhdUE4dkdhWDhUcHZuU0pWUjJKVEliWmwxTEp2T2ROaFpQUC1JdE5KSmRfS0JEaDYyUUZ5U24zZEhINTlxem1iNzZscnFnbmVzMnpJa29KOF9lMVlZdTdGV0xveXl1b1FDM1NzSVhxbGNfSVBldTVVN05vak9HeHoyY0xKc3dCNEREVkVKZ1QzYkJrZUxFQmQwa3dMQ0RIQ1VOY1hfV0lQeU1MMGNxT0dDS3lHS042Wkdkc1pBNGF3SldUNGp2UTNYZmdXbExrVWFkZEcxMUFmcV8?oc=5",
-        "source": "Yahoo新聞",
-        "published": "2027-01-02 12:12 UTC"
+        "title": "黑熊學院》不玩抖音就很安全？AI可能早就幫你註冊好了 - 自由評論網",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Gc00wdVBQMjNLUFhnanU1VU85U0ZGVmNMTG5pSW11TlVzVkZvaDZwNFlXb2MzMzB5ck5uUVA3SFJhWDdVSlFMLWIzQWZPaXJ0MFZfdFJ0bWV0Z21pTkcwRGJ30gFnQVVfeXFMUGFEbzUzTUJVT2pCM1N0cFZiLXBXckZ3bEh0d0J0d0JOYnpXUFplZzM2bVBLUHdVcDJqdlZ4U2dsTkRwUmphWmkzb3VuYkJCU3p4QjQxaXdmSW5sUjV4cVJRS25JZUQ4Zw?oc=5",
+        "source": "自由評論網",
+        "published": "2027-01-02 13:00 UTC"
       },
       {
-        "title": "AI越缺電越燙！高力（8996）前三季營收飆121%，一手抓燃料電池、一手搶液冷與核能，卻暗藏3顆擴產風險 - vocus",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6dWNNd04tdlh4b1RadDEtZmtSMExQUEh3aS1rbnQzSzhndXNZTHE5WDdGbGNxLUtMTkVmNnRFMXdFdHpVRlJRMFNzZjZReXEzQzlvd2diWjNvVk1DRUHSAWNBVV95cUxQeVNZbXEwRllrbkdRdHJ3bTA4REdFczhkaDdaYmhaaW5QOFd3NVRxQmYtZmMzRlJCRi00RU5nRkRPQVk4Tl9xa0VUd3FBS2pJdXl1SWNzamRPaE41bTZveTN3anM?oc=5",
-        "source": "vocus",
-        "published": "2027-01-02 12:01 UTC"
+        "title": "才批法案「荒謬」卻不否決！川普讓美國AI晶片管制法自動生效，超微與艾司摩爾業績恐受衝擊| 國際中心| 新聞 - 風傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53ZGFWbHdTeU8tMmNTWWVuZDhXei1JTC1pMHVhQ1c5QTJzM2JlOTFvbFJOWF8yR1UwNE8yS0RpX18tN3NnV1E2Y3YwTDBwQQ?oc=5",
+        "source": "風傳媒",
+        "published": "2027-01-02 12:57 UTC"
       }
     ],
-    "technology_updated_at": "2027-01-02T12:45:08Z",
+    "technology_updated_at": "2027-01-02T13:45:05Z",
     "world_status": {
-      "checked_at": "2027-01-02T12:45:08Z",
-      "updated_at": "2027-01-02T12:45:08Z",
+      "checked_at": "2027-01-02T13:45:05Z",
+      "updated_at": "2027-01-02T13:45:05Z",
       "source": "Google News RSS",
       "stale": false,
       "warning": ""
     },
     "taiwan_status": {
-      "checked_at": "2027-01-02T12:45:08Z",
-      "updated_at": "2027-01-02T12:45:08Z",
+      "checked_at": "2027-01-02T13:45:05Z",
+      "updated_at": "2027-01-02T13:45:05Z",
       "source": "Google News RSS",
       "stale": false,
       "warning": ""
     },
     "technology_status": {
-      "checked_at": "2027-01-02T12:45:08Z",
-      "updated_at": "2027-01-02T12:45:08Z",
+      "checked_at": "2027-01-02T13:45:05Z",
+      "updated_at": "2027-01-02T13:45:05Z",
       "source": "Google News RSS",
       "stale": false,
       "warning": ""
@@ -10432,7 +10432,7 @@
   },
   "schema_version": 2,
   "source_health": {
-    "checked_at": "2027-01-02T12:45:13Z",
+    "checked_at": "2027-01-02T13:45:09Z",
     "successful": [
       "TWSE daily prices",
       "TWSE OHLC history",
