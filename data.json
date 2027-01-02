@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T14:35:23Z",
+  "generated_at": "2027-01-02T15:09:28Z",
   "status": "部分來源更新異常，已保留可用舊資料；成功 9 項，異常 1 項",
   "market": {
     "watchlist": [
@@ -9706,13 +9706,13 @@
       "change": -240.64,
       "date": "2026-12-31"
     },
-    "updated_at": "2027-01-02T14:35:18Z",
+    "updated_at": "2027-01-02T15:09:23Z",
     "history_updated_at": "2027-01-02T08:32:45Z",
-    "index_updated_at": "2027-01-02T14:35:18Z",
+    "index_updated_at": "2027-01-02T15:09:23Z",
     "live": {
       "phase": "closed",
       "session_date": "2027-01-02",
-      "checked_at": "2027-01-02T22:35:23.209064+08:00",
+      "checked_at": "2027-01-02T23:09:28.234894+08:00",
       "calendar_source": "https://www.twse.com.tw/zh/trading/holiday.html",
       "calendar_verified": true,
       "quotes": [],
@@ -9728,7 +9728,7 @@
       "close_confirmed": false
     },
     "global": {
-      "checked_at": "2027-01-02T22:35:23.209064+08:00",
+      "checked_at": "2027-01-02T23:09:28.234894+08:00",
       "quotes": [
         {
           "code": "TSM",
@@ -9810,7 +9810,7 @@
     "usd_oz": 3577.629883,
     "usd_twd": 33.182384,
     "twd_g": 3816.7530064542843,
-    "updated_at": "2027-01-02T14:35:01Z",
+    "updated_at": "2027-01-02T15:09:02Z",
     "fx_updated_at": "Sat, 02 Jan 2027 00:02:31 +0000",
     "fx_next_update_at": "Sun, 03 Jan 2027 00:25:01 +0000",
     "fx_provider": "https://www.exchangerate-api.com",
@@ -10073,7 +10073,7 @@
       }
     ],
     "history_label": "COMEX 黃金期貨近 3 個月（非現貨）",
-    "history_updated_at": "2027-01-02T14:35:18Z"
+    "history_updated_at": "2027-01-02T15:09:23Z"
   },
   "news": {
     "world": [
@@ -10108,7 +10108,7 @@
         "published": "2027-01-02 14:18 UTC"
       }
     ],
-    "world_updated_at": "2027-01-02T14:35:18Z",
+    "world_updated_at": "2027-01-02T15:09:23Z",
     "taiwan": [
       {
         "title": "蕭美琴罕見訪問奧地利：讓世界看見台灣的多元面貌 - DW.com",
@@ -10129,69 +10129,69 @@
         "published": "2026-12-29 00:31 UTC"
       },
       {
-        "title": "蕭美琴訪奧返台 賴清德：台灣走向世界的道路從來不只一條 - Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPYjl6ZlNtcDhhNEw2cWlmTUNxcXgxSWJxY3c1ZFg5NzNQVEdBcUJXUkFTTktUV0tqUWZrRjdoVEc0WVhwWHg5WE80RUdVbEMxNGY0ZlF4VGQ1d0RWbmxBbDB2d3lKOEdCeVlibm83RDBfUEU3clBBdG9QeWNXT1RYZ2o1VW1mNDhJbGlUZkREQ1BPRHhpQ1paejgzMkx6aXpfNi1FZmtmclRkRUltaU8wMGJKS3I5QUtvME5Hb0drMlpHbjhvVjcwaEQ5bEJHWDl2TGRhZGdaTlA0MXBfaWhKanBzOXdnYmRVN2NiajhITkxLMHRKMU1QeG96amlaLW12aG1PS2pTY0lNWHpOQlN2Z0d6Q3hKTmFqeHVQRjNPSHNWeTBhdjB0Zm5Mc21rTEVlUmtOYVhDZDd6cnp1LW5SenNCMUs2MDhnUlFFUE5CeTI1eGV2cTFsYkFOTnNPZlRYYlk1ZU5pZ3NoS0pXSmstLXVURFYwem8?oc=5",
+        "title": "賴總統：台灣在AI領域具優勢 未來至少30年掌握發展契機 - Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNbFZZbnVqUHFpbTY3OGg1TDdvVFhGNmpSOFMybndrLWJPUFNFbzZQYUZpcmI1R1NSVExXbUNGUEFUeUY4VVBlWUU1alZrX3NRWFF4WnFVSDVwMC1zUy04blBXSmROZWNkUkpRRVpjVXdPQjJMRFhqV1haZUNZb0lVX1B3UHJhWlpmc2p1bnAtY1B1VnA2SjAxVzBfc1cxdmJSWlBEZ2VWaWxWbkw3QmZkcXNsMW5MQU41VXloMkNqOEVrenlVNFpfVG1OMm04UWx4eTFZUEU0WnFsQllsRWZMZW1IQUs1ek1Pc01BdmpPNzVtdFRsM2JHeExKNVJHdWFqckYyaVYzV2lQbTdiZ1M5STJNTHdQRC0zSlduR1diNlRwQW5ZclJWeVMzZDJOV2hrM3hpV29SMk44RkktTjdKcGVzYThvNDlVcmRTQ29TLW1YMTQ5OWhfUG9Xd2p3VDVvb0ZF?oc=5",
         "source": "Yahoo新聞",
-        "published": "2027-01-02 14:16 UTC"
+        "published": "2027-01-02 14:52 UTC"
       },
       {
-        "title": "祝賀蕭美琴訪歐返台 賴總統：台灣走向世界的路不只一條 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zdzA2ZDl4dWZISnlUVFlxVEUxVUVsYldjampWakdrWkNJRXNpZm4wV2NYLWp3RHl6UTNjQ1BiNF9MVHZLSDVUbHpPbGljb2FK0gFWQVVfeXFMTnJRcU1oa3VlSXZXT0hKMmV1d3FGX254LWlvUVFrSkc0bEtGdDZ2TllVVWc0eW5EdnV2ZFcxdFVuc3IwWVJLc2V3RFZkbzVGZEU0NVkycGc?oc=5",
-        "source": "UDN",
-        "published": "2027-01-02 14:04 UTC"
+        "title": "蕭美琴訪奧返台 賴清德：台灣走向世界的道路從來不只一條 - 中天新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vVXNZaERaZkxjQ2tIMTRlcGtGV080MEtGRkFzMFhJYktRODFBbTgtNy1sUmJ3Nk9Ta0pvVnFwamk1Q0dUNVBqdGdST2NCakQ4cHBB?oc=5",
+        "source": "中天新聞網",
+        "published": "2027-01-02 14:16 UTC"
       }
     ],
-    "taiwan_updated_at": "2027-01-02T14:35:18Z",
+    "taiwan_updated_at": "2027-01-02T15:09:23Z",
     "technology": [
       {
-        "title": "AI公司CEO宣稱黃仁勳耶誕節親自下廚招待炒飯驚見三色豆| 全球財經| 全球 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52ZW5lRm4wZVlZRFlHVndYSk9zamJFX3NBeDlLbEV0UjJxeHpsWmNpd0pwMWJaOWNNOWNoNGM4TEw0WXMwSGdITmVYNHpieWd3cUZrdUJLSERJSzJ4R1dWRmY1d2ZNeXEyY0wzSmJRZVFhdlBX?oc=5",
+        "title": "台積電在美投資設廠排名第7！華郵專欄作家列舉川普2026十大「政績」 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52ZHJWSGtHQXBEZE9HWWRBSVY5Q2xybDF6RXBxd2NUb3FZSExVX1VLWXJWbndad1FrTEFYcFFJekc2bXNfdjFMNzVGMkJiRE1hZVh5bllTQ0hXYkZadF9ZQm1LdVNQMFVsMHB1T0JVQ3JGQkxmR3hfN3Q5VQ?oc=5",
         "source": "UDN",
-        "published": "2027-01-02 14:17 UTC"
+        "published": "2027-01-02 15:04 UTC"
       },
       {
-        "title": "高德納調查僅4%客服達AI投資報酬 人力重組取代裁員潮 - 商傳媒 - SUN MEDIA",
-        "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNSjBJTU5PeFRpNy1qU0R5eEdrQ2o0NENoclNnc1JtTXBsN295RFQyV0FCbWNJSG40aXlkWGlWb1J1TktiQmRaOFlMMmttdXRDaklDQjg2SF9tLXB4Q2hCVzdXeVhiYjAtRGR0N1UybXdjT2ZKTlRXM1lrdDl5T3N2bTRHbHpkbHZXWU90YVRnVkVLQzZmblU0VVhkbTZZYmUybkRQUWtEb2tFYnBscDFPd2NRdkJMeU1QY014dUlVeEpJbV91VWhJVENQU3hianFGdk1FRVh5bzdzOHVuVTRxMi1UN2c5TllGTG9jX2xzdlBDNmp6TUxOdkQyQ0pCVFE5N3k2Vk1ZRjhrUnhEXzBlSlA0RWFlaXBrWmhHRWV1azcwbWJKM3ZueEgzUDJ4eTc3U0l0S0hJTzQ1bW5malBUbXQ2b3FMZjVJdTBnODBrc093R2g5bFNDUnFqUzFNNjlGZU5ObFlUZEY3VzlXb3Q0eHRia09zSlU?oc=5",
-        "source": "商傳媒 - SUN MEDIA",
-        "published": "2027-01-02 14:09 UTC"
-      },
-      {
-        "title": "【即時新聞】瘋搶輝達(NVDA)等AI晶片股，市場忽視地緣風險恐衝擊跨國企業 - CMoney投資網誌",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVFV1M3RlSnRZZHVzWFdLN05CRGtaUXlOc0tza0xtdHJUUFhqTHZLOTd4OEpzc28xYnRPX3NxZ09GcG10cUlDUllBbEhlaUZ6MFBHSURURTQzV05qOThFMEdpUjdiNDVQdFBuWWR0c3AxZ3hsV0NYOVkycEJxb1JFN3NCaXQ3MVJuNC0zZmpETTE?oc=5",
+        "title": "AI監管「限速令」風暴：Anthropic力挺新規，卻可能讓Google成最大贏家？ - CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV0oyb181NkJ6N0FyOWpSUmhVVEpPZHFZR09yUVFNYzhhTVRPc3Y0ZjRwZl8yNGd2Q0ZTU3hDYW00NkczaWZaWnFBTXlQN3FwbWlQYnJKdjFiclhPZm1udDBjQmpOQ0RnblNsc280SEV6aFY0eTdsdDRKYjYxc29aS1JvcVhaRWR2em9saTVR?oc=5",
         "source": "CMoney投資網誌",
-        "published": "2027-01-02 14:06 UTC"
+        "published": "2027-01-02 15:00 UTC"
       },
       {
-        "title": "跟著台積電擴廠一起賺 供應鏈10強 - Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbHJ4OWl6UnVOMWpQZlRGZm5VTzZXdV9QMDFhY2NtaWdsZTROaXZLNWdRZjFOYXFnUEtFVkZrYVF4Z0dkcHU4SE9JazNtTWdsSEpyNTNZZnpfcjZOTm5WT1ZhYVVaRXp4TEhVQWMwemMwVXNkY3NVcGJsWC1wOWdjUHk4ZzhJMjFkeE5henlSVlRDN1J1Vmc5dng1LUd6ZmxzRTZYSEFfSXVKRHZhVHIycldnamNha3gtQWZVcnRueGhRdE50bVFBM1BRYW5sSEpKdi0xWUpsczFuV3BReEhUZTY2bzlLNERuUVBKekVHeHpOemdt?oc=5",
+        "title": "不只Robotaxi！地平線瞄準Level 4無人物流 開拓車載AI晶片新戰場 - 車未來Auto Future",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zcHpHRzNiR2Q5anZHTVh5amgweTJZVkdRMG9mSHNJZUVJZktVdkVZRVB4RUtoVEpqMHp5UUs5cmtMYUlFVDc1SGxqLTRlQlhGQzE3RDZhUGcxYWlU?oc=5",
+        "source": "車未來Auto Future",
+        "published": "2027-01-02 14:57 UTC"
+      },
+      {
+        "title": "電商降低修圖成本 外媒評比主流AI商品攝影工具 - Yahoo股市",
+        "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQN1I4U2FYM1d2d2I2T1NWaGF3TzltN1hsZnRQYkd0cFlxUzIyRHhmRDIyVjZTUmJIbnJjS1pSVTNuTzVPN2JBaTJ4RWtGQ1BIdDVBNEppaGRlcUp3eWttdWNNY0ZTQ25BWC1FS2tTd1lWVjhqeVlacGZVblRuNi1QZkFsN3BUNFVtbGlleGpCVHdGMnNwSy1CclBrNUpRN2g0TlUzVUhYTzRsM3Q2ZTVWb2t3YmFpSlU5VzlJazI2UGRWdzFNM2hidTBRdEpmdlZzWDgxY3ZiMHBKZWpMMElvNDhEN3BmZ1JUY2tacmxRbVFFY3RQMHB2MnpoNl9ZNFkydEt0a1l0SE4tYWtIVjRfTGQzRzB5YWI1YU1qWlJVNUNEQUlUNmEzSDc5elZBakxVMHpwZVhJVjdkeGtpWENtXzJBZEs2ZF9hcXEtbHpuYw?oc=5",
+        "source": "Yahoo股市",
+        "published": "2027-01-02 14:52 UTC"
+      },
+      {
+        "title": "賴總統：台灣在AI領域具優勢 未來至少30年掌握發展契機 - Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNbFZZbnVqUHFpbTY3OGg1TDdvVFhGNmpSOFMybndrLWJPUFNFbzZQYUZpcmI1R1NSVExXbUNGUEFUeUY4VVBlWUU1alZrX3NRWFF4WnFVSDVwMC1zUy04blBXSmROZWNkUkpRRVpjVXdPQjJMRFhqV1haZUNZb0lVX1B3UHJhWlpmc2p1bnAtY1B1VnA2SjAxVzBfc1cxdmJSWlBEZ2VWaWxWbkw3QmZkcXNsMW5MQU41VXloMkNqOEVrenlVNFpfVG1OMm04UWx4eTFZUEU0WnFsQllsRWZMZW1IQUs1ek1Pc01BdmpPNzVtdFRsM2JHeExKNVJHdWFqckYyaVYzV2lQbTdiZ1M5STJNTHdQRC0zSlduR1diNlRwQW5ZclJWeVMzZDJOV2hrM3hpV29SMk44RkktTjdKcGVzYThvNDlVcmRTQ29TLW1YMTQ5OWhfUG9Xd2p3VDVvb0ZF?oc=5",
         "source": "Yahoo新聞",
-        "published": "2027-01-02 14:05 UTC"
-      },
-      {
-        "title": "美股AI狂歡撞上戰火現實：伊朗危機點燃油價、壓垮航空業 華爾街正忽視的系統性風險 - CMoney投資網誌",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdUtZMlExUWx1VkM5aGkzSHhpSDBaMlh4QXIwTExyX1ZOWDgyNmhjdTlUWTVTVXUxMXZpdkw5VnMzQkNtTXhuRTlnMzV3VmtCYzMxTlRiMUZuOUdtNTdVR3BRXy1ySDRTQXU5S3ZWekgtQWtuX2F3T2M2bDdMakhMT0FtWGlPSDVUUTY5OThB?oc=5",
-        "source": "CMoney投資網誌",
-        "published": "2027-01-02 14:00 UTC"
+        "published": "2027-01-02 14:52 UTC"
       }
     ],
-    "technology_updated_at": "2027-01-02T14:35:18Z",
+    "technology_updated_at": "2027-01-02T15:09:23Z",
     "world_status": {
-      "checked_at": "2027-01-02T14:35:18Z",
-      "updated_at": "2027-01-02T14:35:18Z",
+      "checked_at": "2027-01-02T15:09:23Z",
+      "updated_at": "2027-01-02T15:09:23Z",
       "source": "Google News RSS",
       "stale": false,
       "warning": ""
     },
     "taiwan_status": {
-      "checked_at": "2027-01-02T14:35:18Z",
-      "updated_at": "2027-01-02T14:35:18Z",
+      "checked_at": "2027-01-02T15:09:23Z",
+      "updated_at": "2027-01-02T15:09:23Z",
       "source": "Google News RSS",
       "stale": false,
       "warning": ""
     },
     "technology_status": {
-      "checked_at": "2027-01-02T14:35:18Z",
-      "updated_at": "2027-01-02T14:35:18Z",
+      "checked_at": "2027-01-02T15:09:23Z",
+      "updated_at": "2027-01-02T15:09:23Z",
       "source": "Google News RSS",
       "stale": false,
       "warning": ""
@@ -10456,7 +10456,7 @@
   },
   "schema_version": 2,
   "source_health": {
-    "checked_at": "2027-01-02T14:35:23Z",
+    "checked_at": "2027-01-02T15:09:28Z",
     "successful": [
       "TWSE daily prices",
       "TWSE OHLC history",
