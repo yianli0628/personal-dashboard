@@ -1304,22 +1304,10 @@
           "published_at": "2027-01-01"
         },
         {
-          "name": "BBC",
-          "title": "2026台灣年終回顧：安全壓力持續、AI熱潮帶動經濟、九合一選舉",
-          "url": "https://www.bbc.com/zhongwen/trad",
-          "published_at": "2026-12-29"
-        },
-        {
           "name": "經濟日報",
           "title": "1月2日 五件財經大事搶先看",
           "url": "https://money.udn.com/money/amp/story/5607/9975611",
           "published_at": "2027-01-02 04:13"
-        },
-        {
-          "name": "TSMC",
-          "title": "Financial Calendar – TSMC 4Q’26 Results",
-          "url": "https://investor.tsmc.com/english/financial-calendar",
-          "published_at": "2026-12-31"
         }
       ]
     }
