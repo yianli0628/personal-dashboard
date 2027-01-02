@@ -736,7 +736,7 @@ function parseAnalysisTime(s){if(!s)return NaN;return Date.parse(String(s).repla
 function renderBrief(summaries){
  const item=summaries?.overview,time=item?.analyzed_at;
  const keys=["market","gold","world","taiwan","technology","overview"];
- const overdue=keys.filter(k=>{const stamp=parseAnalysisTime(summaries?.[k]?.analyzed_at);return !Number.isFinite(stamp)||stamp>Date.now()||Date.now()-stamp>65*60000;});
+ const overdue=keys.filter(k=>{const stamp=parseAnalysisTime(summaries?.[k]?.analyzed_at);return !Number.isFinite(stamp)||stamp>Date.now()||Date.now()-stamp>125*60000;});
  const stale=overdue.length>0;
  document.getElementById("briefText").textContent=item?.fact||"尚無 AI 綜合研判，請先參考下方行情與新聞。";
  document.getElementById("briefTime").textContent=time?"分析："+time:"尚無分析";
