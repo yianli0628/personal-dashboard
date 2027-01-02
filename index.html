@@ -157,16 +157,36 @@ function safeHttpsUrl(value){try{const u=new URL(value,location.href);return u.p
 function formatTaipeiTime(value){if(!value)return '暫無紀錄';let raw=String(value).trim();if(/^\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2} UTC$/.test(raw))raw=raw.replace(' ','T').replace(' UTC','Z');const date=new Date(raw);if(!Number.isFinite(date.getTime()))return String(value);return new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).format(date);}
 function newsList(id,items){const el=document.getElementById(id);el.replaceChildren();if(!Array.isArray(items)||!items.length){el.innerHTML='<li class="muted">目前沒有可用新聞，稍後再試。</li>';return;}items.slice().sort((a,b)=>Date.parse(b.published||'')-Date.parse(a.published||'')).slice(0,5).forEach(x=>{const li=document.createElement('li');const url=safeHttpsUrl(x.link);const a=document.createElement(url?'a':'span');a.className='news-title';if(url){a.href=url;a.target='_blank';a.rel='noopener noreferrer';}a.textContent=x.title||'未命名新聞';const m=document.createElement('div');m.className='news-meta';m.textContent=[x.source,x.published?formatTaipeiTime(x.published)+'（台灣時間）':null].filter(Boolean).join('・');li.append(a,m);el.append(li);});}
 function drawGold(points){
- const canvas=document.getElementById("goldChart"); if(!canvas)return;
- const w=canvas.clientWidth||300,h=130,ratio=window.devicePixelRatio||1;
- canvas.width=w*ratio;canvas.height=h*ratio;const c=canvas.getContext("2d");c.scale(ratio,ratio);c.clearRect(0,0,w,h);
- if(points.length<2){c.fillStyle="#9aabc2";c.font="12px sans-serif";c.fillText("歷史資料暫時無法取得",8,30);return;}
- const vals=points.map(p=>Number(p.price)).filter(Number.isFinite);if(vals.length<2)return;
- const min=Math.min(...vals),max=Math.max(...vals),pad=12;
- c.strokeStyle="#e9e6df";c.lineWidth=1;c.beginPath();c.moveTo(pad,pad);c.lineTo(pad,h-pad);c.lineTo(w-pad,h-pad);c.stroke();
- c.strokeStyle="#9a8063";c.lineWidth=2;c.beginPath();
- points.forEach((p,i)=>{const x=pad+i*(w-2*pad)/(points.length-1);const y=h-pad-(Number(p.price)-min)/(max-min||1)*(h-2*pad);if(i===0)c.moveTo(x,y);else c.lineTo(x,y);});c.stroke();
- c.fillStyle="#89877f";c.font="10px sans-serif";c.fillText(fmt(min,0),pad+3,h-18);c.fillText(fmt(max,0),pad+3,12);
+ const canvas=document.getElementById("goldChart");if(!canvas)return;
+ const w=canvas.clientWidth||300,h=170,ratio=window.devicePixelRatio||1;
+ canvas.width=Math.round(w*ratio);canvas.height=Math.round(h*ratio);canvas.style.height=h+"px";
+ const c=canvas.getContext("2d");c.setTransform(ratio,0,0,ratio,0,0);c.clearRect(0,0,w,h);
+ const valid=(Array.isArray(points)?points:[]).filter(p=>Number.isFinite(Number(p.price))&&p.date);
+ if(valid.length<2){c.fillStyle="#89877f";c.font="12px sans-serif";c.fillText("歷史資料暫時無法取得",10,28);return;}
+ const vals=valid.map(p=>Number(p.price)),rawMin=Math.min(...vals),rawMax=Math.max(...vals);
+ const span=rawMax-rawMin||1,rough=span/4,power=Math.pow(10,Math.floor(Math.log10(rough)));
+ const fraction=rough/power,step=(fraction<=1?1:fraction<=2?2:fraction<=2.5?2.5:fraction<=5?5:10)*power;
+ const min=Math.floor(rawMin/step)*step,max=Math.ceil(rawMax/step)*step;
+ const left=48,right=10,top=12,bottom=30,plotW=w-left-right,plotH=h-top-bottom;
+ const x=i=>left+i*plotW/(valid.length-1),y=v=>top+(max-v)/(max-min||1)*plotH;
+ c.font="10px -apple-system,BlinkMacSystemFont,sans-serif";
+ c.textAlign="right";c.textBaseline="middle";c.fillStyle="#89877f";
+ c.strokeStyle="#e9e6df";c.lineWidth=1;
+ for(let v=min;v<=max+step*.001;v+=step){
+  const yy=y(v);c.beginPath();c.moveTo(left,yy);c.lineTo(w-right,yy);c.stroke();
+  c.fillText(fmt(v,0),left-8,yy);
+ }
+ c.strokeStyle="#b9b4a9";c.lineWidth=1.2;c.beginPath();c.moveTo(left,top);c.lineTo(left,h-bottom);c.lineTo(w-right,h-bottom);c.stroke();
+ c.strokeStyle="#9a8063";c.lineWidth=2.5;c.lineJoin="round";c.lineCap="round";c.beginPath();
+ valid.forEach((p,i)=>{const xx=x(i),yy=y(Number(p.price));if(i===0)c.moveTo(xx,yy);else c.lineTo(xx,yy);});c.stroke();
+ c.fillStyle="#89877f";c.font="10px -apple-system,BlinkMacSystemFont,sans-serif";c.textAlign="center";c.textBaseline="top";
+ const tickCount=Math.min(4,valid.length);
+ for(let j=0;j<tickCount;j++){
+  const i=Math.round(j*(valid.length-1)/(tickCount-1||1)),date=String(valid[i].date);
+  const label=date.length>=10?date.slice(5,7)+"/"+date.slice(8,10):date;
+  const xx=x(i);c.strokeStyle="#b9b4a9";c.beginPath();c.moveTo(xx,h-bottom);c.lineTo(xx,h-bottom+4);c.stroke();
+  c.fillText(label,xx,h-bottom+8);
+ }
 }
 
 
