@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:16:02Z",
+  "generated_at": "2027-01-02T08:32:45Z",
   "status": "資料更新完成；成功 9 項，異常 0 項",
   "market": {
     "watchlist": [
@@ -9705,15 +9705,15 @@
       "close": 38835.27,
       "change": -240.64
     },
-    "updated_at": "2027-01-02T08:16:02Z",
-    "history_updated_at": "2027-01-02T08:16:02Z",
-    "index_updated_at": "2027-01-02T08:16:02Z"
+    "updated_at": "2027-01-02T08:32:45Z",
+    "history_updated_at": "2027-01-02T08:32:45Z",
+    "index_updated_at": "2027-01-02T08:32:45Z"
   },
   "gold": {
     "usd_oz": 3577.629883,
     "usd_twd": 33.182384,
     "twd_g": 3816.7530064542843,
-    "updated_at": "2027-01-02T08:16:01Z",
+    "updated_at": "2027-01-02T08:33:01Z",
     "fx_updated_at": "Sat, 02 Jan 2027 00:02:31 +0000",
     "fx_next_update_at": "Sun, 03 Jan 2027 00:15:41 +0000",
     "fx_provider": "https://www.exchangerate-api.com",
@@ -9976,10 +9976,22 @@
       }
     ],
     "history_label": "COMEX 黃金期貨近 3 個月（非現貨）",
-    "history_updated_at": "2027-01-02T08:16:02Z"
+    "history_updated_at": "2027-01-02T08:32:45Z"
   },
   "news": {
     "world": [
+      {
+        "title": "美國和以色列再度攻擊伊朗：中東戰火重燃，目前已知什麼？ - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HNFp3QnRWeVh3MVlhbV9LRl96X1poenJpa0xmZDcwVmRvNWxnZ0V0REhkem5xTmNRYk1GbC1vWlZUQWhoTEpXTkdVOWlJVE5oaTE3UG5CR3liaUU2aGZaLTZ1X0hHcE3SAWxBVV95cUxOVTVULUlKVmJROVNfc184X29MbHY5aEMteHRURnUzM3Z6aDJ4dVBSSUlFa2VpbWZQcGlPM0hVZTJ2dnd0b1dONzhmN0VyQVQtSHpHWE9pdXdnbzlsMUtHcEMtTVBKZzBFa1QtZG4?oc=5",
+        "source": "BBC",
+        "published": "2027-01-02 04:40 UTC"
+      },
+      {
+        "title": "美國以色列大規模攻擊伊朗　哈梅內伊下落未明特朗普稱或已身亡 - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVRzl3QXJyQVlrdzRoVkloSWpHeE1ERkR3WWg3ZURvQ1F6NlJ0QmRKc0pZNWQxZXdZdktVZXpvNFpTMmlCa20xT25TZElqR0VnZXhuQnFRc2tJUmlPRmoza2phS25ZUHPSAWxBVV95cUxQZzRPSHRfQ0dLZ0lhQTFQRGJkS19leHNGd010SkNCQVJwQmIybVZDN3BHWWNEdjNGWmU0aWRoMG0xbllhVy1mRjVpQ18tSGR5RjFlWXp5ZkRRdXFhRUxHd3VwY3FKVV9WSEJhOTI?oc=5",
+        "source": "BBC",
+        "published": "2027-01-02 03:16 UTC"
+      },
       {
         "title": "美國為何禁止銷售中國汽車？ - BBC",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZTG9tTmQzYmVuSVVxT1BhWXFJaExQUmVoOE5NVUxiY0NmR3ZYc1djekVISF9vUkhXc2ZQYS0wei1XS2dwTURGQk9uREZEYlluM3ZpVTgzWHMweXhuQnZua2wyZElMZ1XSAWxBVV95cUxNQkwyU2FzSC0yVkZKeFhESnpPNjZ2VVZTV09reDJna0p2N1lGY3N6RXVPekZObFdmb19OOG9FLTh3WEt0R0Nick1xaWJqRExvUHdhYV9JMDd2eUhhQmc1LWZFQmZCZER4dFg3aHA?oc=5",
@@ -9993,25 +10005,13 @@
         "published": "2026-12-31 08:39 UTC"
       },
       {
-        "title": "全球主權基金減碼美國資產 對中國投資翻四倍達200億美元 - 商傳媒 - SUN MEDIA",
-        "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxOWm1tekN4OVlwRkItaDlVaS1LeUNudm1WTFAtUnRUZGI4UVNNZ0p1YloyQVFlRkJxWVJkUTZVZW1pMEF5dl9QY19VZHhVUDVEcmpvUHh0M1JIVkNaM3kwZjFQZmNNTlU4RUU0a1BfaWM3cDVhUWpTb2d4OUt4RU9PVzB4ZnRRT3BFampuTjBzV2ZaendlOTdfWmROS2U2MFktcWFlYzg1WFpfb1dYc0dTQXcxU0xJbTJfMHpTVGIxMUx4a1Vmd1phZk5ramhjQjJ0bm9fN015QkxBMThZdnEyOE1ablFTbkh3Rk9iVDEyOFl3eEtJV2N1RU5YOFpkbG9aODNHdFRsSDVseVhOUW01QUFfdDdESzBub2lEekxhREtmbDNLQVRsSlpTc0FYZURjRlNHSHlScmdxbHJUb29JdVNJV2pDZ18xb2EzWVZaWk9XVHlYR1BiZWlXeFBkV054TE9md2dzRW9TODVWdzFUQlVmN3pRc3BMRmg1MHg0TEMzM2dKdTVz?oc=5",
-        "source": "商傳媒 - SUN MEDIA",
-        "published": "2027-01-02 08:13 UTC"
-      },
-      {
-        "title": "日本不必事事都看北京臉色！前駐中大使垂秀夫：外交不是只求別激怒對方 | 李靖棠 | 新聞 - 風傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JaENTeGFSOW90Q2k3WDRPTzF4R3M5VVhoSlZIVmYzS3dVRjFmMDQ0bWY4R3NYdnBfOXJVblI0LUUyNjV2U2FHMlVNT3V3Zw?oc=5",
-        "source": "風傳媒",
-        "published": "2027-01-02 08:10 UTC"
-      },
-      {
-        "title": "歐洲太空總署通過斥資 2.6 億歐元發展獨立上太空能力 - TechNews 科技新報",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkRXV2RMQl9MWk9qZlVyYzB0TGxBdW5UYXUyT0MxcG5takVVNTVtc1hsMW5TNWFXYmxwbElKcEpWVXFGVzJMVUh5eGQzRXdJZTh2SWN0cVFYajF3dFdWcFhsNThPQS1LOE1YbjNDYzA2dWR5YzQ1bEVBVEJJVmRXc1NXRVozck91TWdNalI5TnBhcG0wRC1Gd1lpS1BHeFhMa2hoSUVIdk5pVzZWdWx1Yw?oc=5",
-        "source": "TechNews 科技新報",
-        "published": "2027-01-02 08:03 UTC"
+        "title": "美國和以色列再次轟炸伊朗 動用“炸彈之母” - RFI",
+        "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQcXRESWU2RkZlN2lYdUVlMTFMQzhaS0tMWXJST1VfWHBQQjJEeHpJT2RkNjNCTGtuTjhIMHdWbUpZRkhiOHFINEVOdmR2NTRjTktScFdTUkJ2bFQ3dm5zNEJtN29uOV9icGNfaGpDcFNPaWtuTEZObHNoUlcwLVZpcmp0LUJuZnZzR2pvZzc0X3BtNm45dTZBMWxKdDNpdm95QkItOXFVSWJDMjRaU2xWUUFWdTEyc0NwdVhKUk9vbVoxMzFPS0ZsSkZlN1YzRjBGY2tWSmk5ME9sN0Y1TXFGT1o0SHZpTFhDX2s0SExzbDY0dkNVcWxPNVpsaDA4eFpJUXRBMFdZenNNVWdadjJudzV3aW5xZDJtR1VRRlVYWXFhSnItVERmVFVaMGxfSVRUU2lVY3JBalNGdw?oc=5",
+        "source": "RFI",
+        "published": "2027-01-02 08:27 UTC"
       }
     ],
-    "world_updated_at": "2027-01-02T08:16:02Z",
+    "world_updated_at": "2027-01-02T08:32:45Z",
     "taiwan": [
       {
         "title": "習近平新年賀詞 冀台灣同胞參與「兩岸和平發展」學者：對台論述轉趨「懷柔」 - BBC",
@@ -10026,75 +10026,75 @@
         "published": "2026-12-29 00:31 UTC"
       },
       {
-        "title": "蕭美琴三度訪歐 揭台灣外交新路徑 - 短新聞SHOTNEWS",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EOWE2MlFFX3lCY2RsWFN1eU42WWhHSGFJMFM3UWxpLXZ0aUUwTFIxMzlfeW1QUG80cDRCVkt3TG51bGd2UWJsTU5IMzN5ZVRveG9EeQ?oc=5",
-        "source": "短新聞SHOTNEWS",
-        "published": "2027-01-02 07:59 UTC"
+        "title": "台積電台股2026年大漲39% 美股ADR受溢價收斂拖累僅漲12% - Yahoo股市",
+        "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQUUxyRk83RUNQTFZmTklTaFJlNUxONnBiR0FmY0hOdGRKQmZHSzVYcXpMV1BRV2RON3loY1RqLTQwdjFrR2dsWUVDOHhkTmZGdzFzNF9vb3NfNlBocHdvblJTVnZZV0tWVzNhV3RUMzZReFo4T28zaERmSG9ncm55Y25Yd0J2TjJnbG1SMlFqZjBoaFZERWdLSFB6V0NWbktOLWY0V3JsajlWVlNlT1JVczcwbVl1a29BNG5oUXhwbk9HRWRQcjlES3lOMC1pU0hNVnhGLXRMYUlQeFJsdG1BNzlBWktSZjdCSlJTWEU1cHJUaXhFZFFDelFReG9HbVJkaDJ1dFMwNkVYaTZQWUZCMkFfc29LakI1VDdDNGdITEVGbVd2N0pjNXJpMGZDbktzT2pBYS14RUNnSktnSjdOSDdjOFUtNnA2Y2R0dVZraw?oc=5",
+        "source": "Yahoo股市",
+        "published": "2027-01-02 08:21 UTC"
       },
       {
-        "title": "台灣全新遊樂園來了！最大占地8000坪、還有30項設施免費玩，5 座新園區交通地點一次看 - 風傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9USW44TXZkeTgycDZubThDaWJmUDB1TkhoeTBNUXNHS0xhLU56Z1lLQW9FZThVLVoxdUlNam9UcjVhV0JGZ3JYUWNjQUVkWVVR?oc=5",
-        "source": "風傳媒",
-        "published": "2027-01-02 07:57 UTC"
+        "title": "台股封關全年狂飆33%！僅15.6%個股贏大盤 分析師點名2027年3題材「17檔」個股接棒 - Yahoo股市",
+        "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOY2t4VkZ0M1Q3dG1rSnZ1cGduZFF4OXo0RmtSalBIaTBUdmFhSVJBSlVYeXUySFgtTEp0N1JCWlo4Y0NqQW5jM0phbG1zRVJvSlExMmJ2OWpZOGpCbldwck9CNXc5NmJSZ2VocG5uVG9CT2JTaHd6bGJPZzdpVS03VXpCWTh6T1NpUHRReG5PZ2dZVWxybFFmOWl2NmFqVjBRSmpkLTAtV1k1VnlkN0VEUE1zcHlPc1ZaUXg3RmJQcEJDS3BCNUsxeHVGTTRmUjJoVDhNS1Z2Q1NDSUhWTG5IRGJqWkc0Y0FrbEtaNzVkTzhNa09HQVJFd19NZDV0RTNQY3NTR25tc1JmQ0o3Nld5OFNmSS1mbC02eVB1SUF4a3FUeUYzcG1INlNZOTZjUldqZUpXUEpjcUx1ODRpb1lvRVVKZXdCVHJOZWFOYTc0YVpaMTR1d0ZfdWV1SUZQMF96UVlJNE9ySzFORXhfMF9QXzc1aGZUUQ?oc=5",
+        "source": "Yahoo股市",
+        "published": "2027-01-02 08:15 UTC"
       },
       {
-        "title": "副總統：各國跟中國往來不該成為與台灣互動阻礙| 政治 - 中央社 CNA",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44V3NsTURlemd4Y0pCVXE5YlpqbUV4cW1fQW9ZVXBzV0JJbFgtRncwMHBjZ19jV09PM2w0SHVydUJNaDBVakdXMFZ6Ym5PR1N4VDUtYUlQZjlZeTd4em44?oc=5",
-        "source": "中央社 CNA",
-        "published": "2027-01-02 07:56 UTC"
+        "title": "蕭美琴三度訪歐 揭台灣外交新路徑 - Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNcWM5YUFmQTFNZGdVUXFuQXJybXQyTXhBMlluVEoteDZIc2dSTnEyMTFKOXdERTV2Wms5dEswU2N1TUJlb3MwQUN2Z0NwWEZsVlMwTnRCRXpMaFpOZTRJQUV4OFpuWXcwbzRPNkhxSlgtWXVDb0ZQNzJpeHE2Yy1UOFY0aUJxR0hZZjhRWmpBUUwyTmRMSkVtMXVmVHpFR0xMU1B0Rk1BRUNMZ1NFTE8xVl81Skl5eVdLSkVXc2FMMG5ZYjBGNHBKa1R2bjd3TW9fVzNodmhlbko2WkRnTk4xMzZPekJ0RjZzNXgzMDBlb1luWVFaZDAzSUlOVDh1dWhJcXJ2cm5ycUY?oc=5",
+        "source": "Yahoo新聞",
+        "published": "2027-01-02 08:15 UTC"
       }
     ],
-    "taiwan_updated_at": "2027-01-02T08:16:02Z",
+    "taiwan_updated_at": "2027-01-02T08:32:45Z",
     "technology": [
+      {
+        "title": "下班國際線》AI狂潮要結束了？大摩估2028雲端資本支出年增70%→7%，陳慧明曝供應鏈老闆「1句話」 | 林庭瑤 | 新聞 - 風傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zVFpVMTJhZzJhODRRaXUzT2VJU1lidUZiRUpMdHp4MlQ1MGQ1NVhYbkR3aFl2LWRSNklDMFkyWkEzWUZVaVkyaDk0VnBfZw?oc=5",
+        "source": "風傳媒",
+        "published": "2027-01-02 08:30 UTC"
+      },
+      {
+        "title": "越南半導體新創攻先進封裝與AI晶片 力克4年研發週期 - Yahoo股市",
+        "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNMEJMQ0piS1BvRnhKajlfaHEwSl82SlU0Y2hjcm1acFZaRnM1WXJLZmJFYzBIU2JHNWtuQy1adFpvajM3LUZIVVF6clgxLS1zaVRmdlhkTVJ2NXktamJsemJCUXBiQ0dLcVZWQmpvMnhMdXZLRGE3aUp3Rzc5ZUd2TTZQdktmQW5pRC1qeTUwaDRXOVVWdERXTXBOS1J6MTRwbW5odlVQb3FjZWM2S0VyUzZwQWdnX2xLa3VhODQ3TXFmTHhfYW1JZ0RyZ2ZnUkZubVlTY3c1WTF6LVJDdXZQcUI5SUNNYm4yZUtQZGR0amE2bng0UHRvNGlSSXg3YTRScGdBZXZsQ3B1UXZyd3NQOWtwQi1KUnJFZTkwNV90SnY3d3JuTTNJcDJ0R2hPLVNGLTM2b2ZoWkx4cVVFR3lEUll6MTBlYUxJaV9ISlZhYTc0LXhTcm5WdjdLa1VkLWI1X0otZGNZQlo?oc=5",
+        "source": "Yahoo股市",
+        "published": "2027-01-02 08:28 UTC"
+      },
+      {
+        "title": "產能全吃緊！AI晶片荒延至2027 輝達晶片需求仍旺 專家預估市占率恐下滑 - 中央社 CNA",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZSVltOC1BOGU4SW1mUWJYQ1FCMVRhbHhZTXVoMnRjZi03U05SSmNmckxnX0dIZi0xeDBkd05kVmlUZnlOMV96aXJ4ZU5xQkt0VDlV?oc=5",
+        "source": "中央社 CNA",
+        "published": "2027-01-02 08:24 UTC"
+      },
+      {
+        "title": "台積電台股2026年大漲39% 美股ADR受溢價收斂拖累僅漲12% - Yahoo股市",
+        "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQUUxyRk83RUNQTFZmTklTaFJlNUxONnBiR0FmY0hOdGRKQmZHSzVYcXpMV1BRV2RON3loY1RqLTQwdjFrR2dsWUVDOHhkTmZGdzFzNF9vb3NfNlBocHdvblJTVnZZV0tWVzNhV3RUMzZReFo4T28zaERmSG9ncm55Y25Yd0J2TjJnbG1SMlFqZjBoaFZERWdLSFB6V0NWbktOLWY0V3JsajlWVlNlT1JVczcwbVl1a29BNG5oUXhwbk9HRWRQcjlES3lOMC1pU0hNVnhGLXRMYUlQeFJsdG1BNzlBWktSZjdCSlJTWEU1cHJUaXhFZFFDelFReG9HbVJkaDJ1dFMwNkVYaTZQWUZCMkFfc29LakI1VDdDNGdITEVGbVd2N0pjNXJpMGZDbktzT2pBYS14RUNnSktnSjdOSDdjOFUtNnA2Y2R0dVZraw?oc=5",
+        "source": "Yahoo股市",
+        "published": "2027-01-02 08:21 UTC"
+      },
       {
         "title": "Franklin Crypto年度預測：AI將揭開中本聰身份，比特幣將啟用可選的抗量子地址 - 鉅亨網",
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nQ2lSMlA3bkJWMnNIeUxSV0ZyMXZMLU5HcGFObnVKaVFFblBicms1VEhhbVpHVV9hYzNSWWdDV0hCLVdfVXd0Sld3bkUyTVE?oc=5",
         "source": "鉅亨網",
         "published": "2027-01-02 08:05 UTC"
-      },
-      {
-        "title": "美維吉尼亞州議員推AI新法案 擬禁對話式玩具三年並防禦量子威脅 - 商傳媒 - SUN MEDIA",
-        "link": "https://news.google.com/rss/articles/CBMiugNBVV95cUxQQUZFZ3VqNXRYYTNWZVpTbXpNdExUTjcweFdqUG5RNFdmY2dYbVhlcUhxQ3o2Vi0zOGZOM2J2Q2luZi0zQ1hJVVk0UVh5WWd0QzZnWkhKSUJTb0Z0R2xqM01uaERqa2l0Y1l2M3VlSWpVTlNNZ3pNYVBLNm51ZThWajhobVVnbHJGSUl3UDJNTGJtR1RBdWlWUWJTcWR4SmdoUWMyQ3RubVJOWHgzVFNJQ3d2SzBYRG1ZNXRLSml3alNKTW1CMTVwMmVIcU5Canh5ajdmMHlFQmk4Q3lmNWFCRTRCeFpDVzBic1F2NmZLR2JhV20xZlJvSXY1UTFVQ3RiUTREUU83aGVodldFTEFmVy1KMFRlOU9Oay1jNUFBdVFkbi1PRXdzM3NJT2NUTHE0aEl4enRHbDA1Z2NLZXNDWmZEamQ2TFJvMlJVc25HNFRfdFJlajVvWnM1aWpLTW4xTV9DWTYzaUZRQnRnb0Y0bHp5ZVFFM0FVS3VGTGtMNU8wVHZhUXgzbUVWTVBaajkxNzJQQTJ1TmE2SFdsYnluclNqVnIwZTZBUklTa01WX0YxRFI0VERLZDNB?oc=5",
-        "source": "商傳媒 - SUN MEDIA",
-        "published": "2027-01-02 08:01 UTC"
-      },
-      {
-        "title": "美AI大監管時代來臨！準議長喊停「先進模型」研發 點名5巨頭作證 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12UzVjaUdzRElBQ0xuQ3c2NDZQcmEzYTFiLTI2UGlBTzF6S0UwWXEtNzlXSlcybTVSSkpqeXRWRURxZGpEbWJrTGNMeXZzcElTRXdUX2s5blZYSGtISTJv0gFkQVVfeXFMUENwdDhpdVRwM0kxTFNnbUVvWFVqWU5td1JuN1AxTkROWUpiaHRGTm5aUzZqRlVlUmNNSXpVSG9iaEkzNTZ4SXAzRDZmSFRoWmN5LXA2UkZYb0NCZ1FtT0hKOVdGdQ?oc=5",
-        "source": "自由財經",
-        "published": "2027-01-02 08:00 UTC"
-      },
-      {
-        "title": "不會寫程式也能拿AI高薪？全球企業瘋搶「領域專家」，工程師不再一枝獨秀 - CMoney投資網誌",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQlRjLUx0eTJpaUJYUzkxTHBZZlpZNHRkXzVrSEYza21MNDktTUZyNGZCRkN1ME1uU3FjNjNkUzdHczVtYm5iTV9HZ1NOaUY1Y204dThKd2FDZW9TZ0wwQkNiYnp2VUwzb2U5WnA0ZFlCZVBWUTVOQ0FBV0VSNmtLVGZnYTVrY2ZibTg4Z2ln?oc=5",
-        "source": "CMoney投資網誌",
-        "published": "2027-01-02 08:00 UTC"
-      },
-      {
-        "title": "B2B行銷進入AI協作時代 代理商成本激增將列合約收費 - 商傳媒 - SUN MEDIA",
-        "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPVTVrQnhMRGo2SzYwalhGN0w5SUVMMW5ORjVUSEhWVFVMalluSzkwT2RzRk9veFBvZlp5NVVoUE9DWmZ0WXNDc3FYOWtzTU5LSmJudE9hRXI2dm9uRmtKazRXaHRab2h5eENuaW9qTjl6M2xlVlBUYWM4alNYemRpRHdWX3hZZnFjbEphVjdzTGtxdklHWUg0SzBtakJGNHdBMXptTGlZVXJXbUxBVlAxOEh1U0s4cllDZVFwcTkzcjE0bjB1aEhUU19WbGhuZzBtN3hsbzU5SE9oQjJtUnh1cHJPZTFXazFTNmpfOXhJU0t0SmVwU2JadlJQWTN6X00wTUY2SEJMc1FiNm45NXlnXzI1QXlJV3JjTmdpZGg0T1JHV3hBNXV6ZWlLUEo3R0diWjlwSkdrTmxaOEQxMVJRQW5DcUNQaHFYbUcybHMyYUpRcVN2R1F6VVVqUXhWYm1yUVk2RFhtaVA2Zw?oc=5",
-        "source": "商傳媒 - SUN MEDIA",
-        "published": "2027-01-02 07:59 UTC"
       }
     ],
-    "technology_updated_at": "2027-01-02T08:16:02Z",
+    "technology_updated_at": "2027-01-02T08:32:45Z",
     "world_status": {
-      "checked_at": "2027-01-02T08:16:02Z",
-      "updated_at": "2027-01-02T08:16:02Z",
+      "checked_at": "2027-01-02T08:32:45Z",
+      "updated_at": "2027-01-02T08:32:45Z",
       "source": "Google News RSS",
       "stale": false,
       "warning": ""
     },
     "taiwan_status": {
-      "checked_at": "2027-01-02T08:16:02Z",
-      "updated_at": "2027-01-02T08:16:02Z",
+      "checked_at": "2027-01-02T08:32:45Z",
+      "updated_at": "2027-01-02T08:32:45Z",
       "source": "Google News RSS",
       "stale": false,
       "warning": ""
     },
     "technology_status": {
-      "checked_at": "2027-01-02T08:16:02Z",
-      "updated_at": "2027-01-02T08:16:02Z",
+      "checked_at": "2027-01-02T08:32:45Z",
+      "updated_at": "2027-01-02T08:32:45Z",
       "source": "Google News RSS",
       "stale": false,
       "warning": ""
@@ -10287,7 +10287,7 @@
   },
   "schema_version": 2,
   "source_health": {
-    "checked_at": "2027-01-02T08:16:02Z",
+    "checked_at": "2027-01-02T08:32:45Z",
     "successful": [
       "TWSE daily prices",
       "TWSE OHLC history",
