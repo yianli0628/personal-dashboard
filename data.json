@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T09:27:06Z",
+  "generated_at": "2027-01-02T10:06:24Z",
   "status": "部分來源更新異常，已保留可用舊資料；成功 9 項，異常 1 項",
   "market": {
     "watchlist": [
@@ -9706,13 +9706,13 @@
       "change": -240.64,
       "date": "2026-12-31"
     },
-    "updated_at": "2027-01-02T09:27:00Z",
+    "updated_at": "2027-01-02T10:04:37Z",
     "history_updated_at": "2027-01-02T08:32:45Z",
-    "index_updated_at": "2027-01-02T09:27:00Z",
+    "index_updated_at": "2027-01-02T10:04:37Z",
     "live": {
       "phase": "closed",
       "session_date": "2027-01-02",
-      "checked_at": "2027-01-02T17:27:05.834893+08:00",
+      "checked_at": "2027-01-02T18:06:24.065156+08:00",
       "calendar_source": "https://www.twse.com.tw/zh/trading/holiday.html",
       "calendar_verified": true,
       "quotes": [],
@@ -9728,7 +9728,7 @@
       "close_confirmed": false
     },
     "global": {
-      "checked_at": "2027-01-02T17:27:05.834893+08:00",
+      "checked_at": "2027-01-02T18:06:24.065156+08:00",
       "quotes": [
         {
           "code": "TSM",
@@ -9810,9 +9810,9 @@
     "usd_oz": 3577.629883,
     "usd_twd": 33.182384,
     "twd_g": 3816.7530064542843,
-    "updated_at": "2027-01-02T09:27:01Z",
+    "updated_at": "2027-01-02T10:04:31Z",
     "fx_updated_at": "Sat, 02 Jan 2027 00:02:31 +0000",
-    "fx_next_update_at": "Sun, 03 Jan 2027 00:17:01 +0000",
+    "fx_next_update_at": "Sun, 03 Jan 2027 00:18:21 +0000",
     "fx_provider": "https://www.exchangerate-api.com",
     "history": [
       {
@@ -10073,126 +10073,126 @@
       }
     ],
     "history_label": "COMEX 黃金期貨近 3 個月（非現貨）",
-    "history_updated_at": "2027-01-02T09:27:00Z"
+    "history_updated_at": "2027-01-02T10:04:37Z"
   },
   "news": {
     "world": [
       {
-        "title": "美國為何禁止銷售中國汽車？ - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZTG9tTmQzYmVuSVVxT1BhWXFJaExQUmVoOE5NVUxiY0NmR3ZYc1djekVISF9vUkhXc2ZQYS0wei1XS2dwTURGQk9uREZEYlluM3ZpVTgzWHMweXhuQnZua2wyZElMZ1XSAWxBVV95cUxNQkwyU2FzSC0yVkZKeFhESnpPNjZ2VVZTV09reDJna0p2N1lGY3N6RXVPekZObFdmb19OOG9FLTh3WEt0R0Nick1xaWJqRExvUHdhYV9JMDd2eUhhQmc1LWZFQmZCZER4dFg3aHA?oc=5",
-        "source": "BBC",
-        "published": "2027-01-01 06:04 UTC"
+        "title": "中東戰事再起　美國駐沙烏地首都大使館傳遇襲起火",
+        "link": "https://www.cna.com.tw/news/aopl/202701020149.aspx",
+        "source": "中央社國際",
+        "published": "2027-01-02 09:06 UTC"
       },
       {
-        "title": "特朗普簽署法律禁止中國電動車進口美國15年 - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03aG9hd2M2U2FSVTlGU0piTFVTSDZvMEppbVhUdVUtT3J2WDZlLXA4SGVXNzlmV1pRVVhfN1o3a2pkOVllUG9tRDBjZl8tRHk1Qm5sekV6NzctTENTbGdwRGFoVlVNbjDSAWxBVV95cUxOeHowcnNMekJSLU5faWZiVGhjUE05Y0pPQjdydUc0cEQ4dHlIaDFoOHVPdkxRRGYtVzhNZlBTNG8xMlBvbkR4Q1k1djV5ajZmWVg1SFIzVHlzT2o3ZmJ5R0NoVUpyS3ptUjFCcmY?oc=5",
-        "source": "BBC",
-        "published": "2026-12-31 08:39 UTC"
+        "title": "美國以色列再襲伊朗波及鄰國　伊拉克敘利亞暫時關閉空域",
+        "link": "https://www.cna.com.tw/news/aopl/202701020129.aspx",
+        "source": "中央社國際",
+        "published": "2027-01-02 08:34 UTC"
       },
       {
-        "title": "古巴哀號軍工廠被炸成蜂窩 哈瓦那控美國侵略仍願意談 - 中央社 CNA",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90amtiVFh2UDQ5d3NNNjZ0LUgtQTBUS0VKQ3FUUG1JS0FXVzJzYkhpOVBaQmdWQldXM0VDUExSSEtWUkFSNFNFb3JLd3VCcm9DNExv?oc=5",
-        "source": "中央社 CNA",
-        "published": "2027-01-02 09:24 UTC"
+        "title": "輝達風波後新法上路　美限制中國取得AI晶片",
+        "link": "https://www.cna.com.tw/news/aopl/202701020104.aspx",
+        "source": "中央社國際",
+        "published": "2027-01-02 06:59 UTC"
       },
       {
-        "title": "「一旦見光，一定不能成行」！蕭美琴三度秘訪歐洲全程零洩密，4大困難曝光：中共諜報網綿密，連音樂團來台都遭攔阻 - 放言Fount Media",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lQXM4dWZNM2lwZkMxRzZ4ZEU0U0ctbjZhUDI2UVVJMEhCdmQ2cjdYaWhBNkQybm5uWTRGT0pCUERHdzZteGhiTFNPeldJb09TcXc?oc=5",
-        "source": "放言Fount Media",
-        "published": "2027-01-02 09:21 UTC"
+        "title": "核設施疑挨炸　國際原子能總署盼伊朗提供資訊",
+        "link": "https://www.cna.com.tw/news/aopl/202701020102.aspx",
+        "source": "中央社國際",
+        "published": "2027-01-02 06:53 UTC"
       },
       {
-        "title": "快訊／中東戰火升溫台灣可能受影響？中油「下週油價」出爐 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02NldKTTdLVTJXZkFGLXJjN0lnc0VvZERNTDNwb3lDVm90cVJTV081OVR2RDBoSi1VTS1felVOLXdKWjFUX2tWUGI1dw?oc=5",
-        "source": "三立新聞",
-        "published": "2027-01-02 09:13 UTC"
+        "title": "美國和以色列再度攻擊伊朗：中東戰火重燃，目前已知什麼？",
+        "link": "https://www.bbc.com/zhongwen/articles/cmr44zdnqpe2o/trad?at_medium=RSS&at_campaign=rss",
+        "source": "BBC 中文",
+        "published": "2027-01-02 04:26 UTC"
       }
     ],
-    "world_updated_at": "2027-01-02T09:27:00Z",
+    "world_updated_at": "2027-01-02T10:04:37Z",
     "taiwan": [
       {
-        "title": "習近平新年賀詞 冀台灣同胞參與「兩岸和平發展」學者：對台論述轉趨「懷柔」 - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0Y0tTRVpMR1J3RGRnOEppeFF1UmlUM2FwVlpYTDBjZExULUJmTXhzUmcwNXZzT05DeVZiNjFvanB4dWtweldkTHUyMDJBZ3FHRnZFX3cwTW5sN3p2S0xCNkFVLW0yY2fSAWxBVV95cUxPQ0UzSU5wdThaNnBEUUs5NlhiS1VHT0pHbTFyX3RodnYwajAtc1BvLWtMa0g4UHBNMlotSkprZWY3enBhM3cwUU9HZERKdDVOSUFMckwwZDVSN0dvVFp4dFQ4SXVZdWlVS2lkTWI?oc=5",
-        "source": "BBC",
-        "published": "2026-12-31 16:10 UTC"
+        "title": "副總統談對歐音樂外交　南古典劉玄詠、北搖滾林昶佐",
+        "link": "https://www.cna.com.tw/news/aipl/202701020159.aspx",
+        "source": "中央社政治",
+        "published": "2027-01-02 09:32 UTC"
       },
       {
-        "title": "2026台灣年終回顧：安全壓力持續、AI熱潮帶動經濟、九合一選舉 - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6QVdJY29TUXJWRGI5SHZGczQxMjFJZDhzRzJJZEh5YkRUYTZIbWtyaUctTnhRSmV6Y2JRaWIxcjVlQmZma25GcWdmMGI2c0JlNlUtbElsbU4zMmlidElaVGdwTUplbmvSAWxBVV95cUxPbWZjVTdscmluOEhHdm11NXZmWVZKcEE4VEZHMTlBdzZKeVRvcjRfYnozWFBlZk5LWm9BWDhqcEg5OWpmUTFDcFRwdUxaNEptZU1tV3JFbGhlQnZsZF9vN2RCZ2xNelhSTW8yUHk?oc=5",
-        "source": "BBC",
-        "published": "2026-12-29 00:31 UTC"
-      },
-      {
-        "title": "台股2026年太爭氣！外資狂倒3.5兆賣到手軟 謝金河揭全球最強成績單 - Yahoo股市",
-        "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxQTUVUVUNBbFkwa2N2Vjdsckw5R25iZnFwRE5KMHlia0ZMNk9GY2k4ZVBXZHhHT25RQnBrQ1RRNFh1X0k0eUxNVElLVEtTc1RXS3lUcTBfMllHcnI4ZUFLVDVNSm1UZVJ2dVAtampMUU5PbUtvdVg5V1dsYmoyZHcyUnV0M3F3b0lPVW9GbnVtUmI2S3h5R3BMWU5BRU5wX21LZlZlV1BNWFBZQnByQXFNX2hFWVJKWWtKdTlGcm1YVHZCU3p3OGhDVndMZHg3Uld5MUlCdFNlSXVFMC1GZ1l1ZWNwT3NWZnVhdjJnVFVDNDlLMzBQM2RCbmZQTFJQYnFJcjdVZ1ZJVDQ4SGUxSU1Xdi1TQVRrcHVLQ3AxOXhRVG9Ma2xfNUFZd21zbEZPUEZiRENkQjBOMFRoSmdKbTFuLXREbllrUDlpV0Y0Y0tuOXVMRVlobmRrRGREa19hYU52d0hHWEJYVFNDZzVIenc2UlpJaUhqMDdTaDl3YWxpdktONmZ0dG0wVDJSenZMRGFIY3lTelcwTTlfSTBpQmNR?oc=5",
-        "source": "Yahoo股市",
-        "published": "2027-01-02 09:20 UTC"
-      },
-      {
-        "title": "快訊／中東戰火升溫台灣可能受影響？中油「下週油價」出爐 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02NldKTTdLVTJXZkFGLXJjN0lnc0VvZERNTDNwb3lDVm90cVJTV081OVR2RDBoSi1VTS1felVOLXdKWjFUX2tWUGI1dw?oc=5",
-        "source": "三立新聞",
-        "published": "2027-01-02 09:13 UTC"
-      },
-      {
-        "title": "Audi A8與Mercedes-Benz S-Class台灣入門款差37萬元：A8馬力較高，S 350 d勝在軸距與扭力｜CARNEWS - 車訊網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wWEkxcTczS3dqeEFFNHRUZUhjZ0R5dWJjVFRHZGJBQ2tIYVlPY2Y2WWVKWklUUi02SmVObnB6RUczQnZJLXR6SHlROGs4Q0gycmNPWmZwRTdxUDlmbFkzQw?oc=5",
-        "source": "車訊網",
+        "title": "賴總統至嘉義市廟宇參拜　推薦立委補選參選人曾錦源",
+        "link": "https://www.cna.com.tw/news/aipl/202701020152.aspx",
+        "source": "中央社政治",
         "published": "2027-01-02 09:12 UTC"
+      },
+      {
+        "title": "蕭副總統訪奧地利　林佳龍：盼讓台灣存在成為歐洲日常",
+        "link": "https://www.cna.com.tw/news/aipl/202701020137.aspx",
+        "source": "中央社政治",
+        "published": "2027-01-02 09:01 UTC"
+      },
+      {
+        "title": "蕭美琴：豪豬法案反映台美互信　信任成為MIT標章",
+        "link": "https://www.cna.com.tw/news/aipl/202701020131.aspx",
+        "source": "中央社政治",
+        "published": "2027-01-02 08:41 UTC"
+      },
+      {
+        "title": "副總統盼台日建立海事情資分享管道　維持區域穩定",
+        "link": "https://www.cna.com.tw/news/aipl/202701020126.aspx",
+        "source": "中央社政治",
+        "published": "2027-01-02 08:23 UTC"
       }
     ],
-    "taiwan_updated_at": "2027-01-02T09:27:00Z",
+    "taiwan_updated_at": "2027-01-02T10:04:37Z",
     "technology": [
       {
-        "title": "【即時新聞】鎖定AI代理人資安漏洞！摩根大通(JPM)等五大銀行全面封殺防堵財務風險 - CMoney投資網誌",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjJoVjFrdXFVUkdjX3M4TG5ZYjdGbFR5dkRqSkRZS2RhZHhiVTBwQjdqdloyeWRBNjVaLTNSNkh0VENMc0xyck1rR2wzZlZaWU1mTnRHR1VoLWtHU243YUp3cFpYejRNdXpWNXFBVUxmelVvMzduWlBsdU5qbUJnWW13anlaNVJfWmFPblRpejY?oc=5",
-        "source": "CMoney投資網誌",
-        "published": "2027-01-02 09:20 UTC"
+        "title": "美紐約州AI管控新法生效　重大安全事件須在72小時內通報",
+        "link": "https://www.cna.com.tw/news/ait/202701010222.aspx",
+        "source": "中央社科技",
+        "published": "2027-01-01 14:15 UTC"
       },
       {
-        "title": "《金融》華銀研究AI面試 估第一季見成果 - 富聯網",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcGN1SW5rejROTHNKYXJ2dW93dVA1Z2dRZ1pBM2tqOEY2TVdocS0wQTRiVTRKRlAxaVJ2V0paeEtuTE9kOU1CYkdUb285aVhmc2dNaW5QTDZkOWNVOHIzUHYtbVh3RTl3X2pkRzNvcFpxcWRxUFJsWmhqWnJXUkxaUFI4OUFvV3RW?oc=5",
-        "source": "富聯網",
-        "published": "2027-01-02 08:57 UTC"
+        "title": "法國2026年底網攻驟增　專家：AI降低攻擊難度與成本",
+        "link": "https://www.cna.com.tw/news/ait/202701010212.aspx",
+        "source": "中央社科技",
+        "published": "2027-01-01 12:50 UTC"
       },
       {
-        "title": "AI 代理接管日常營運 SaaStr 祭採購「四不原則」淘汰傳統軟體商 - 商傳媒 - SUN MEDIA",
-        "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOaHMwWjlEWFlLakxfbWk2Z3V1Y1FoYWdvODV1OFRoM0lOazhyLWpKRXoyMGFjOVFFVDUyazA1eWlfZGhQYnBYT3BvTHJ5RmFFOG84NWhDb004MUxUZDlLdVZqY2haWC1UbGJGUjNRbUFJMExCQ3JWSWd6d3F3bkJVMy1uLUtWbjJNaG1VNG5MZ1BFV3RwQVVTYV9UMmJXODRDREwyNlYwT1Rhc2NDWHFkc0xFb1dvWGM2ZTA3eEtGLTRjTjhsbW1FTVVHZllYWjJFT3BteG5BQjUzQzd1d29Yck5QdEYyR0NwVEpGZXk0ZDNnaVJGVkR2QjJKYU1kODIwVl9IWkFvdUhTQXd0SXBtOVpUSzl2V0lUQlN1NHVfMDhSTFRqTGNBUy1xZ211U1ZyN1BLdHViaVdzNzQyelhtdUZhVDlmbVlCVU01bVVjV0J3TkwyUTNiUTR4bTAwNl94WlBacFBRUF9KeFJZUTRaTDlPUkZFSXZ5NEY0WWl1eEh4VGVGZTlKR2hoZ2NkNGlDX0kyVWRfejJuUQ?oc=5",
-        "source": "商傳媒 - SUN MEDIA",
-        "published": "2027-01-02 08:51 UTC"
+        "title": "OpenAI晶片主管談垂直整合　不排除自建晶圓廠",
+        "link": "https://www.cna.com.tw/news/ait/202701010032.aspx",
+        "source": "中央社科技",
+        "published": "2027-01-01 01:00 UTC"
       },
       {
-        "title": "AI時代最夯人才變了！電工年收入上看3300萬元 - 壹蘋新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYm8wdjEyeGJTelJGSmNwaU1NTlYzSldPNmlXUWdwV200dGJkMXVfRXB0WC1lczRBcVAxTEEyb2p2M2tISUFFQ0tPOFNHdlVHRXpVM24yODBiTDhnXzYyYzRuSkFoOElfVHhrVE4wdngydXh2NlRNMTh4anlFSElnMlFB?oc=5",
-        "source": "壹蘋新聞網",
-        "published": "2027-01-02 08:36 UTC"
+        "title": "馬斯克：SpaceX資料中心現用120萬顆Blackwell",
+        "link": "https://www.cna.com.tw/news/ait/202612310221.aspx",
+        "source": "中央社科技",
+        "published": "2026-12-31 09:02 UTC"
       },
       {
-        "title": "越南半導體新創攻先進封裝與AI晶片 力克4年研發週期 - 商傳媒 - SUN MEDIA",
-        "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPd3lDNklrTWlhZUVEaE4zZThQRUxyVnhNRWxTWW9VcTMxRGoxRVMyTWgxOHBwS3Y2TU1zV3ZxM04xczZUbHBsR053WHA2Ty1mcDJhRlFzaHIzaXR3bzBOLXZwbDlSd09ZdnNyN1M4TU91UXBhOWRLSm1Mbnk0SWxzdEMwbkROUlBJemdvc1ROVjRSaTJKTy1CSTNLRFhXd2tleHcxbmRrekpwRm5vR0RFa19xcW5iaUZRWjd5WWE3ZWpiQnlkdHVfbHpJYWNXcUVXYTVCMHF5M05TMnh6OVVQUTJMbmVkVl9TR3pjb3JQTFFqNGFuRHRUY2ZUWXFJNm90NTFZS09lUnZTT0oyeEZBajVmckN3RWI1aVU2dzRucUZxZFYtWDJMaWZoVHRsUHdJWXI2c0NFaHhVb1FuckZZQzRpMkZKOEFPeVpOZ2FQamx4c0VLSHgwcDdvZXJYTUN2N25FNU5ndXZCTXhmdVByQjFaMA?oc=5",
-        "source": "商傳媒 - SUN MEDIA",
-        "published": "2027-01-02 08:28 UTC"
+        "title": "微軟人工智慧主管預測：2027年恐發生嚴重AI失控事件",
+        "link": "https://www.cna.com.tw/news/ait/202612310013.aspx",
+        "source": "中央社科技",
+        "published": "2026-12-30 21:32 UTC"
       }
     ],
-    "technology_updated_at": "2027-01-02T09:27:00Z",
+    "technology_updated_at": "2027-01-02T10:04:37Z",
     "world_status": {
-      "checked_at": "2027-01-02T09:27:00Z",
-      "updated_at": "2027-01-02T09:27:00Z",
-      "source": "Google News RSS",
+      "checked_at": "2027-01-02T10:04:37Z",
+      "updated_at": "2027-01-02T10:04:37Z",
+      "source": "BBC 中文、中央社國際",
       "stale": false,
       "warning": ""
     },
     "taiwan_status": {
-      "checked_at": "2027-01-02T09:27:00Z",
-      "updated_at": "2027-01-02T09:27:00Z",
-      "source": "Google News RSS",
+      "checked_at": "2027-01-02T10:04:37Z",
+      "updated_at": "2027-01-02T10:04:37Z",
+      "source": "中央社政治、中央社財經",
       "stale": false,
       "warning": ""
     },
     "technology_status": {
-      "checked_at": "2027-01-02T09:27:00Z",
-      "updated_at": "2027-01-02T09:27:00Z",
-      "source": "Google News RSS",
+      "checked_at": "2027-01-02T10:04:37Z",
+      "updated_at": "2027-01-02T10:04:37Z",
+      "source": "中央社科技",
       "stale": false,
       "warning": ""
     }
@@ -10432,7 +10432,7 @@
   },
   "schema_version": 2,
   "source_health": {
-    "checked_at": "2027-01-02T09:27:06Z",
+    "checked_at": "2027-01-02T10:06:24Z",
     "successful": [
       "TWSE daily prices",
       "TWSE OHLC history",
@@ -10445,7 +10445,10 @@
       "technology news"
     ],
     "warnings": [
-      "部分全球盤前參考來源未更新"
+      "部分全球盤前參考來源未更新",
+      "world news: Google News RSS unavailable (HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E5%9C%8B%E9%9A%9B+OR+%E7%BE%8E%E5%9C%8B+OR+%E6%AD%90%E6%B4%B2+OR+%E4%B8%AD%E6%9D%B1+OR+%E6%97%A5%E6%9C%AC+OR+%E4%B8%AD%E5%9C%8B+OR+%E7%B6%93%E6%BF%9F+OR+%E8%83%BD%E6%BA%90&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by ResponseError('too many 503 error responses'))); fallback used",
+      "taiwan news: Google News RSS unavailable (HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E5%8F%B0%E7%81%A3+OR+%E5%8F%B0%E8%82%A1+OR+%E5%8F%B0%E7%81%A3%E7%B6%93%E6%BF%9F+OR+%E5%8F%B0%E7%81%A3%E7%94%A2%E6%A5%AD&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by ResponseError('too many 503 error responses'))); fallback used",
+      "technology news: Google News RSS unavailable (HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=AI+OR+%E5%8D%8A%E5%B0%8E%E9%AB%94+OR+NVIDIA+OR+%E5%8F%B0%E7%A9%8D%E9%9B%BB&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by ResponseError('too many 503 error responses'))); fallback used"
     ]
   }
 }
