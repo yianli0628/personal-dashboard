@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#171918"><title>LCY金融資訊網</title>
+<meta name="theme-color" content="#f5f3ee"><title>LCY金融資訊網</title>
 <style>
 :root{color-scheme:dark;--bg:#0b1220;--panel:#142137;--line:#293b55;--muted:#9aabc2;--text:#edf3fb;--blue:#72bdff;--green:#57d6a0;--red:#ff8585}
 *{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#09111e,#14233a);color:var(--text);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
@@ -208,42 +208,91 @@ h1{font-size:clamp(25px,5vw,36px);color:#172333;letter-spacing:-.045em}
 @media(max-width:380px){.market-hero{grid-template-columns:1fr 1fr}.market-main .value{font-size:23px}.stock-chart-tab{padding:7px 9px}.stock-chart-ma label{margin-left:3px}}
 
 
-/* LCY champagne gold theme — presentation only */
-:root{color-scheme:dark;--bg:#171918;--panel:#252826;--line:#414640;--muted:#b6bbb5;--text:#f2f1ed;--blue:#e3d4b6;--green:#72cba0;--red:#ff9292}
+/* LCY Japanese warm-white editorial theme — presentation only */
+:root{
+  color-scheme:light;
+  --bg:#f5f3ee;--panel:#fcfbf8;--line:#dedbd2;--muted:#6d6b62;
+  --text:#343832;--blue:#58654f;--green:#27734f;--red:#aa4047;
+  --soft:#eeeee5;--focus:#58654f;
+}
 html,body{background:var(--bg);color:var(--text)}
-h1,.section-head h2{color:#e3d4b6}
+body{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.65}
+header{padding-top:36px;padding-bottom:22px}
+h1{font-weight:650;letter-spacing:-.035em;color:var(--text)}
 header p,#clock,footer,.meta{color:var(--muted)}
-.layer-nav{background:#1d201e;box-shadow:0 3px 12px #0003}
-.layer-nav a{color:var(--muted)}.layer-nav a[aria-current]{color:#e3d4b6;border-color:#b5a07a}
-.card,section.card.wide:last-child{background:var(--panel);border-color:var(--line);box-shadow:none}
-.card:hover{border-color:#686b60}
-.market-main,.metric,.stock-chart-panel,.overview-item,.stock-tile,.stock-chart-stat,.stock-candle-detail,.compare-item{background:#1d201e;border-color:var(--line)}
-.stock-tile.selected{background:#343129;border-color:#b5a07a;box-shadow:inset 0 0 0 1px #b5a07a}
-.stock-tile:hover{border-color:#b5a07a}
-.brief,.ai-summary{background:#292b25;border-color:#514b3d}
-.ai-summary{border-left-color:#b5a07a}
-.brief-head,.brief a,.overview-sources a,.ai-summary-head,.overview-item strong,.candle-detail-date,a{color:#e3d4b6}
+.meta{border-top:1px solid var(--line);padding-top:11px;font-size:12px}
+.layer-nav{background:var(--panel);border-color:var(--line);box-shadow:none}
+.layer-nav a{color:var(--muted);font-weight:550;min-height:46px}
+.layer-nav a[aria-current]{color:var(--blue);border-color:var(--blue);font-weight:650}
+.workspace-section{margin-top:32px}
+.section-head{padding-bottom:9px;border-bottom:1px solid var(--line);margin-bottom:16px;align-items:baseline}
+.section-head h2{color:var(--text);font-size:21px;font-weight:650;letter-spacing:-.015em}
+.dashboard-grid,.news-grid{gap:17px}
+.card,section.card.wide:last-child{background:var(--panel);border:1px solid var(--line);border-radius:5px;box-shadow:none;padding:20px}
+.card:hover{border-color:var(--line)}
+.card h2{color:var(--text);font-weight:650;letter-spacing:0}
+.market-main,.metric,.stock-chart-panel,.overview-item,.stock-tile,.stock-chart-stat,.stock-candle-detail,.compare-item{
+  background:var(--panel);border-color:var(--line);border-radius:4px;box-shadow:none
+}
+.market-main,.metric{background:#f0efe9}
+.market-main .value,.value,.stock-tile .stock-price{color:var(--text);font-weight:640;letter-spacing:-.035em}
+.stock-tile{color:var(--text)}
+.stock-tile.selected{background:#e8ebe1;border-color:#7b8972;box-shadow:inset 0 0 0 1px #7b8972}
+.stock-tile:hover{border-color:#7b8972;transform:none}
+.market-foot span,.tag{background:#efeee6;color:#58654f;border-color:#dedfd3;border-radius:3px}
+.brief,.ai-summary{background:#eeeee6;border:1px solid #d9ddd0;border-radius:4px;box-shadow:none}
+.brief{border-left:3px solid #7b8972;padding:17px 19px}
+.brief-head,.brief a,.overview-sources a,.ai-summary-head,.overview-item strong,.candle-detail-date,a{color:var(--blue)}
+.ai-summary{border-left:3px solid #7b8972}
 .ai-summary p,.overview-item p,.ai-summary strong,.news-title{color:var(--text)}
-.ai-summary .ai-caveat{color:#d6bc8e}
-.news-title:hover{color:#e3d4b6}
+.ai-summary .ai-caveat{color:#765b38}
+.news-title{font-weight:600;line-height:1.7;font-size:14px}
+.news-title:hover{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
 li,#worldUpdated,#twUpdated,#techUpdated{border-color:var(--line)}
-.tag,.market-foot span{background:#343129;color:#e3d4b6;border-color:#514b3d}
-.stock-chart-tab,.btn{background:#252826;color:var(--text);border-color:#555a55}
-.stock-chart-tab.active,.btn.active,.btn:hover{background:#40392d;color:#f2dfb8;border-color:#b5a07a}
-.stock-chart-tab:focus-visible,.btn:focus-visible,a:focus-visible{outline-color:#e3d4b6}
-.stock-chart-ma input{accent-color:#b5a07a}
-#status{background:#23382e;border-color:#416653;color:#a1e1bc}
-#status[data-warning="true"]{background:#403323;border-color:#82643b;color:#f1cc8a}
-#status[data-warning="true"]:before{background:#e7b66a}
-
-
-/* LCY session quotes: preserve champagne gold palette. */
-.quote-panel{margin:0 0 12px}.quote-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.quote-tile{background:#1d201e;border:1px solid var(--line);border-radius:10px;padding:10px;min-width:0;overflow-wrap:anywhere}
-.quote-tile strong{display:block;font-size:21px;color:var(--text);font-variant-numeric:tabular-nums}
-.quote-tile .label{display:block;font-size:12px}.quote-panel a{color:var(--blue)}
-.quote-panel h3{font-size:14px;margin:14px 0 8px;color:var(--blue)}
+.stock-chart-panel{background:#fbfaf6;border-radius:4px}
+.stock-chart-tab,.btn{background:var(--panel);color:var(--text);border-color:#bfbfb4;border-radius:4px;min-height:44px;font-weight:550}
+.stock-chart-tab.active,.btn.active,.btn:hover,.stock-chart-tab:hover{background:#e7eadf;color:#45523c;border-color:#7b8972}
+.stock-chart-tab:focus-visible,.btn:focus-visible,.stock-tile:focus-visible,a:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+.stock-chart-ma input{accent-color:var(--blue)}
+.stock-chart-controls,.neutral{color:var(--muted)}
+#status{background:#e9f1e7;border-color:#c9d8c5;color:#38603e;border-radius:4px}
+#status[data-warning="true"]{background:#f7efdf;border-color:#dfcda7;color:#81541a}
+#status[data-warning="true"]:before{background:#a77736}
+#goldChart{opacity:1}
+.quote-panel{margin:0 0 17px}
+.quote-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.quote-tile{background:#f0efe9;border:1px solid var(--line);border-radius:4px;padding:11px;min-width:0;overflow-wrap:anywhere}
+.quote-tile strong{display:block;font-size:21px;font-weight:640;color:var(--text);font-variant-numeric:tabular-nums}
+.quote-tile .label{display:block;font-size:12px}
+.quote-panel a{color:var(--blue)}
+.quote-panel h3{font-size:14px;margin:17px 0 9px;color:var(--blue)}
+@media(max-width:760px){
+  html{scroll-padding-top:16px;scroll-padding-bottom:calc(75px + env(safe-area-inset-bottom,0px))}
+  body{padding-bottom:calc(75px + env(safe-area-inset-bottom,0px))}
+  header,main,footer{padding-left:16px;padding-right:16px}
+  header{padding-top:26px;padding-bottom:6px}
+  .brand-row{gap:8px}
+  .meta{margin-top:13px;gap:4px 13px}
+  .layer-nav{position:fixed;top:auto;bottom:0;left:0;right:0;z-index:20;padding-bottom:env(safe-area-inset-bottom,0px);border-bottom:0}
+  .layer-nav>div{gap:5px;padding:0 10px}
+  .layer-nav a{padding:12px 3px 11px;border-bottom:0;border-top:3px solid transparent;min-height:52px;font-size:14px}
+  .layer-nav a[aria-current]{background:#eeeee6}
+  .workspace-section{margin-top:25px;scroll-margin-top:8px}
+  .section-head{margin-bottom:13px}
+  .section-head h2{font-size:20px}
+  .dashboard-grid,.news-grid{gap:13px}
+  .card,section.card.wide:last-child{padding:15px;border-radius:4px}
+  .brief{padding:13px 14px}
+  .market-main{padding:12px 10px}
+  .market-main .value{font-size:clamp(20px,5.9vw,30px);overflow-wrap:anywhere}
+  .market-section-title{align-items:flex-start}
+  .stock-chart-panel{padding:10px}
+  .stock-chart-ma label{min-height:44px}
+  .quote-panel{margin-bottom:13px}
+}
 @media(max-width:600px){.quote-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.quote-tile strong{font-size:18px}}
+@media(max-width:350px){.market-hero{grid-template-columns:1fr}.market-main .value{font-size:29px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-G2QJC0583F"></script>
 <script>
@@ -290,7 +339,7 @@ li,#worldUpdated,#twUpdated,#techUpdated{border-color:var(--line)}
 <canvas id="stockCandleChart" height="265" aria-label="個股 K 線圖，可點選查看 OHLC"></canvas>
 <canvas id="stockVolumeChart" height="82" aria-label="成交量圖"></canvas><p id="stockChartMaNote" class="note" style="margin:5px 0 0">均線依目前 K 線週期計算；歷史根數不足時不顯示。</p>
 <p class="note" style="margin-bottom:0">操作提示：點選 K 棒或使用前後按鈕，查看該週期的開盤、最高、最低、收盤與成交量（張；1 張＝1,000 股）。日 K 顯示近 66 個交易日；週 K、月 K 依可取得歷史資料彙整。</p>
-<div class="stock-chart-legend"><span><span style="color:#ff9292">■</span> 上漲（紅）</span><span><span style="color:#72cba0">■</span> 下跌（綠）</span><span>每根代表所選週期</span></div>
+<div class="stock-chart-legend"><span><span style="color:#aa4047">■</span> 上漲（紅）</span><span><span style="color:#27734f">■</span> 下跌（綠）</span><span>每根代表所選週期</span></div>
 <p class="note" style="margin-bottom:0">資料來源：臺灣證券交易所個股日成交資訊。休市日不會產生 K 棒；週／月 K 依實際交易日彙整。</p>
 </div></section>
 <section class="card wide"><div class="bar"><h2>五檔個股相對表現</h2><div class="comparison-controls" aria-label="比較期間"><button class="btn active" data-compare="20" type="button">近20日</button><button class="btn" data-compare="60" type="button">近60日</button><button class="btn" data-compare="240" type="button">近240日</button></div></div><p class="note" id="comparePeriod"></p><canvas id="compareChart" aria-label="五檔股票標準化收盤走勢"></canvas><div id="compareLegend" class="compare-legend"></div><p class="note">起始共同交易日收盤價標準化為 100；比較價格表現，未計入股利、交易費用及公司行動調整，不代表因果關係。來源：臺灣證券交易所。</p></section>
@@ -313,7 +362,7 @@ function setChange(el, val){if(val===null||val===undefined){el.textContent='漲�
 function safeHttpsUrl(value){try{const u=new URL(value,location.href);return u.protocol==='https:'?u.href:null;}catch{return null;}}
 function formatTaipeiTime(value){if(!value)return '暫無紀錄';let raw=String(value).trim();if(/^\d{4}-\d{2}-\d{2} \d{2}:\d{2} UTC$/.test(raw))raw=raw.replace(' ','T').replace(' UTC','Z');const date=new Date(raw);if(!Number.isFinite(date.getTime()))return String(value);return new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).format(date);}
 function newsList(id,items){const el=document.getElementById(id);el.replaceChildren();if(!Array.isArray(items)||!items.length){el.innerHTML='<li class="muted">目前沒有可用新聞，稍後再試。</li>';return;}items.slice().sort((a,b)=>Date.parse(b.published||'')-Date.parse(a.published||'')).slice(0,5).forEach(x=>{const li=document.createElement('li');const url=safeHttpsUrl(x.link);const a=document.createElement(url?'a':'span');a.className='news-title';if(url){a.href=url;a.target='_blank';a.rel='noopener noreferrer';}a.textContent=x.title||'未命名新聞';const m=document.createElement('div');m.className='news-meta';m.textContent=[x.source,x.published?formatTaipeiTime(x.published)+'（台灣時間）':null].filter(Boolean).join('・');li.append(a,m);el.append(li);});}
-function setNewsStatus(id,status,updatedAt){const el=document.getElementById(id);const raw=status?.updated_at||updatedAt;const parsed=raw?Date.parse(raw):NaN;const expired=!Number.isFinite(parsed)||(Date.now()-parsed>6*60*60*1000);const stale=status?.stale===true||expired;const source=status?.source?'｜來源：'+status.source:'';el.textContent='新聞資料更新時間（台灣）：'+formatTaipeiTime(raw)+(stale?'｜⚠ 資料逾期或來源更新失敗，以下沿用舊資料':source);el.style.color=stale?'#f1cc8a':'';}
+function setNewsStatus(id,status,updatedAt){const el=document.getElementById(id);const raw=status?.updated_at||updatedAt;const parsed=raw?Date.parse(raw):NaN;const expired=!Number.isFinite(parsed)||(Date.now()-parsed>6*60*60*1000);const stale=status?.stale===true||expired;const source=status?.source?'｜來源：'+status.source:'';el.textContent='新聞資料更新時間（台灣）：'+formatTaipeiTime(raw)+(stale?'｜⚠ 資料逾期或來源更新失敗，以下沿用舊資料':source);el.style.color=stale?'#81541a':'';}
 
 function drawGold(points){
  const canvas=document.getElementById("goldChart");if(!canvas)return;
@@ -321,7 +370,7 @@ function drawGold(points){
  canvas.width=Math.round(w*ratio);canvas.height=Math.round(h*ratio);canvas.style.height=h+"px";
  const c=canvas.getContext("2d");c.setTransform(ratio,0,0,ratio,0,0);c.clearRect(0,0,w,h);
  const valid=(Array.isArray(points)?points:[]).filter(p=>Number.isFinite(Number(p.price))&&p.date);
- if(valid.length<2){c.fillStyle="#b6bbb5";c.font="12px sans-serif";c.fillText("歷史資料暫時無法取得",10,28);return;}
+ if(valid.length<2){c.fillStyle="#6d6b62";c.font="12px sans-serif";c.fillText("歷史資料暫時無法取得",10,28);return;}
  const vals=valid.map(p=>Number(p.price)),rawMin=Math.min(...vals),rawMax=Math.max(...vals);
  const span=rawMax-rawMin||1,rough=span/4,power=Math.pow(10,Math.floor(Math.log10(rough)));
  const fraction=rough/power,step=(fraction<=1?1:fraction<=2?2:fraction<=2.5?2.5:fraction<=5?5:10)*power;
@@ -329,21 +378,21 @@ function drawGold(points){
  const left=48,right=10,top=12,bottom=30,plotW=w-left-right,plotH=h-top-bottom;
  const x=i=>left+i*plotW/(valid.length-1),y=v=>top+(max-v)/(max-min||1)*plotH;
  c.font="10px -apple-system,BlinkMacSystemFont,sans-serif";
- c.textAlign="right";c.textBaseline="middle";c.fillStyle="#b6bbb5";
- c.strokeStyle="#414640";c.lineWidth=1;
+ c.textAlign="right";c.textBaseline="middle";c.fillStyle="#6d6b62";
+ c.strokeStyle="#dedbd2";c.lineWidth=1;
  for(let v=min;v<=max+step*.001;v+=step){
   const yy=y(v);c.beginPath();c.moveTo(left,yy);c.lineTo(w-right,yy);c.stroke();
   c.fillText(fmt(v,0),left-8,yy);
  }
- c.strokeStyle="#777d73";c.lineWidth=1.2;c.beginPath();c.moveTo(left,top);c.lineTo(left,h-bottom);c.lineTo(w-right,h-bottom);c.stroke();
- c.strokeStyle="#e3d4b6";c.lineWidth=2.5;c.lineJoin="round";c.lineCap="round";c.beginPath();
+ c.strokeStyle="#8c8d82";c.lineWidth=1.2;c.beginPath();c.moveTo(left,top);c.lineTo(left,h-bottom);c.lineTo(w-right,h-bottom);c.stroke();
+ c.strokeStyle="#58654f";c.lineWidth=2.5;c.lineJoin="round";c.lineCap="round";c.beginPath();
  valid.forEach((p,i)=>{const xx=x(i),yy=y(Number(p.price));if(i===0)c.moveTo(xx,yy);else c.lineTo(xx,yy);});c.stroke();
- c.fillStyle="#b6bbb5";c.font="10px -apple-system,BlinkMacSystemFont,sans-serif";c.textAlign="center";c.textBaseline="top";
+ c.fillStyle="#6d6b62";c.font="10px -apple-system,BlinkMacSystemFont,sans-serif";c.textAlign="center";c.textBaseline="top";
  const tickCount=Math.min(4,valid.length);
  for(let j=0;j<tickCount;j++){
   const i=Math.round(j*(valid.length-1)/(tickCount-1||1)),date=String(valid[i].date);
   const label=date.length>=10?date.slice(5,7)+"/"+date.slice(8,10):date;
-  const xx=x(i);c.strokeStyle="#777d73";c.beginPath();c.moveTo(xx,h-bottom);c.lineTo(xx,h-bottom+4);c.stroke();
+  const xx=x(i);c.strokeStyle="#8c8d82";c.beginPath();c.moveTo(xx,h-bottom);c.lineTo(xx,h-bottom+4);c.stroke();
   c.fillText(label,xx,h-bottom+8);
  }
 }
@@ -366,7 +415,7 @@ function showStockCandleDetail(points,index,previousClose){
  const delta=Number.isFinite(prev)?p.close-prev:null,pct=prev?delta/prev*100:null;
  const periodLabel=stockRange==="D"?"當日":stockRange==="W"?"本週":"本月";
  const volume=p.volume==null?null:Number(p.volume);
- const changeColor=delta>=0?"#ff9292":"#72cba0";
+ const changeColor=delta>=0?"#aa4047":"#27734f";
  box.innerHTML='<div class="candle-detail-date">'+(stockRange==="D"?p.date:(periodLabel+"｜"+(p.period_start||p.date)+" ～ "+(p.date)))+'｜'+periodLabel+' K 線數據</div>'+
  [["開盤",p.open],["最高",p.high],["最低",p.low],["收盤",p.close],["漲跌",delta===null?"資料不足":((delta>0?"+":"")+fmt(delta))+"（"+(pct>0?"+":"")+pct.toFixed(2)+"%）"],["成交量",volume!==null?fmt(volume/1000,1)+" 張":"資料不足"]]
  .map((v,i)=>'<div class="candle-detail-item"><span>'+v[0]+'</span><strong style="'+(i===4?'color:'+changeColor:'')+'">'+(i===4||i===5?v[1]:fmt(v[1]))+'</strong></div>').join("");
@@ -392,19 +441,19 @@ function drawStockCandles(code){
  const averages=[5,10,20].flatMap(n=>document.querySelector('[data-ma="'+n+'"]')?.checked?points.map((p,i)=>offset+i>=n-1?all.slice(offset+i-n+1,offset+i+1).reduce((s,v)=>s+v.close,0)/n:null).filter(Number.isFinite):[]);
  const min=Math.min(...points.map(p=>p.low),...averages),max=Math.max(...points.map(p=>p.high),...averages),span=max-min||1;
  const y=v=>top+(max-v)/span*plotH,step=plotW/points.length,candleW=Math.max(1,Math.min(10,step*.64)),x=i=>left+step*(i+.5);
- c.font="10px sans-serif";c.fillStyle="#b6bbb5";c.textAlign="right";c.textBaseline="middle";c.strokeStyle="#414640";c.lineWidth=1;
+ c.font="10px sans-serif";c.fillStyle="#6d6b62";c.textAlign="right";c.textBaseline="middle";c.strokeStyle="#dedbd2";c.lineWidth=1;
  for(let i=0;i<=4;i++){const v=max-span*i/4,yy=y(v);c.beginPath();c.moveTo(left,yy);c.lineTo(w-right,yy);c.stroke();c.fillText(fmt(v,0),left-7,yy);}
- points.forEach((p,i)=>{const xx=x(i),up=p.close>=p.open,color=up?"#ff9292":"#72cba0",yo=y(p.open),yc=y(p.close);
+ points.forEach((p,i)=>{const xx=x(i),up=p.close>=p.open,color=up?"#aa4047":"#27734f",yo=y(p.open),yc=y(p.close);
  c.strokeStyle=color;c.fillStyle=color;c.lineWidth=1.2;c.beginPath();c.moveTo(xx,y(p.high));c.lineTo(xx,y(p.low));c.stroke();c.fillRect(xx-candleW/2,Math.min(yo,yc),candleW,Math.max(1.5,Math.abs(yc-yo)));
  });
- [5,10,20].forEach(n=>{const cb=document.querySelector('[data-ma="'+n+'"]');if(!cb?.checked)return;c.strokeStyle=({5:"#d9a94f",10:"#8ec4e5",20:"#e3d4b6"})[n];c.lineWidth=1.5;c.beginPath();let started=false;
+ [5,10,20].forEach(n=>{const cb=document.querySelector('[data-ma="'+n+'"]');if(!cb?.checked)return;c.strokeStyle=({5:"#93671d",10:"#386d91",20:"#75559d"})[n];c.lineWidth=1.5;c.beginPath();let started=false;
  points.forEach((p,i)=>{if(offset+i<n-1)return;const avg=all.slice(offset+i-n+1,offset+i+1).reduce((sum,v)=>sum+v.close,0)/n;if(!started){c.moveTo(x(i),y(avg));started=true;}else c.lineTo(x(i),y(avg));});if(started)c.stroke();});
  const maMissing=[5,10,20].filter(n=>all.length<n);const maNote=document.getElementById("stockChartMaNote");if(maNote)maNote.textContent=maMissing.length?"目前"+({D:"日",W:"週",M:"月"}[stockRange])+"K 共 "+points.length+" 根，MA"+maMissing.join("/MA")+" 因歷史根數不足暫不顯示。":"均線依目前 K 線週期計算；可勾選 MA5、MA10、MA20。";
  const active=Math.max(0,Math.min(points.length-1,selectedCandleIndex<0?points.length-1:selectedCandleIndex));
- c.strokeStyle="#e3d4b6";c.lineWidth=1;c.setLineDash([3,3]);c.beginPath();c.moveTo(x(active),top);c.lineTo(x(active),h-bottom);c.stroke();c.setLineDash([]);
- c.fillStyle="#b6bbb5";c.font="10px sans-serif";c.textAlign="center";c.textBaseline="top";
+ c.strokeStyle="#58654f";c.lineWidth=1;c.setLineDash([3,3]);c.beginPath();c.moveTo(x(active),top);c.lineTo(x(active),h-bottom);c.stroke();c.setLineDash([]);
+ c.fillStyle="#6d6b62";c.font="10px sans-serif";c.textAlign="center";c.textBaseline="top";
  const tickCount=Math.min(w<400?4:6,points.length);for(let j=0;j<tickCount;j++){const i=Math.round(j*(points.length-1)/(tickCount-1||1)),xx=x(i),label=points[i].date.slice(5).replace("-","/");c.fillText(label,xx,h-bottom+8);}
- const vol=document.getElementById("stockVolumeChart");if(vol){const vh=82;vol.width=Math.round(w*ratio);vol.height=Math.round(vh*ratio);vol.style.height=vh+"px";const vc=vol.getContext("2d");vc.setTransform(ratio,0,0,ratio,0,0);vc.clearRect(0,0,w,vh);const maxVol=Math.max(1,...points.map(p=>p.volume||0));vc.font="10px sans-serif";vc.fillStyle="#b6bbb5";vc.textAlign="left";vc.fillText("成交量（張）",left,11);points.forEach((p,i)=>{const bh=(p.volume||0)/maxVol*52;vc.fillStyle=p.close>=p.open?"#ff9292":"#72cba0";vc.fillRect(x(i)-candleW/2, vh-8-bh,candleW,bh);});}
+ const vol=document.getElementById("stockVolumeChart");if(vol){const vh=82;vol.width=Math.round(w*ratio);vol.height=Math.round(vh*ratio);vol.style.height=vh+"px";const vc=vol.getContext("2d");vc.setTransform(ratio,0,0,ratio,0,0);vc.clearRect(0,0,w,vh);const maxVol=Math.max(1,...points.map(p=>p.volume||0));vc.font="10px sans-serif";vc.fillStyle="#6d6b62";vc.textAlign="left";vc.fillText("成交量（張）",left,11);points.forEach((p,i)=>{const bh=(p.volume||0)/maxVol*52;vc.fillStyle=p.close>=p.open?"#aa4047":"#27734f";vc.fillRect(x(i)-candleW/2, vh-8-bh,candleW,bh);});}
  canvas.onpointerdown=e=>{const rect=canvas.getBoundingClientRect(),px=e.clientX-rect.left,idx=Math.max(0,Math.min(points.length-1,Math.round((px-left)/step-.5)));selectedCandleIndex=idx;drawStockCandles(code);};
  showStockCandleDetail(points,active,offset>0?all[offset-1].close:null);
  const prevButton=document.getElementById("candlePrev"),nextButton=document.getElementById("candleNext");prevButton.disabled=active===0;nextButton.disabled=active===points.length-1;
@@ -502,9 +551,9 @@ function renderBrief(item){
  document.getElementById("briefText").textContent=item?.fact||"尚無 AI 綜合研判，請先參考下方行情與新聞。";
  document.getElementById("briefTime").textContent=time?"分析："+time:"尚無分析";
  document.getElementById("aiFreshness").textContent=stale?"AI 更新逾期或時間未知；沿用既有分析":"AI 分析已更新";
- document.getElementById("aiFreshness").style.color=stale?"#f1cc8a":"#a1e1bc";
+ document.getElementById("aiFreshness").style.color=stale?"#81541a":"#38603e";
 }
-const seriesColors=["#e3d4b6","#f0a66e","#72cba0","#c5a5ed","#f29bb5"];
+const seriesColors=["#58654f","#b2642e","#27734f","#75559d","#a54f78"];
 function drawComparison(){
  const canvas=document.getElementById("compareChart"),legend=document.getElementById("compareLegend"),period=document.getElementById("comparePeriod");
  const w=canvas.clientWidth||320,h=245,r=window.devicePixelRatio||1;canvas.width=Math.round(w*r);canvas.height=Math.round(h*r);
@@ -516,13 +565,13 @@ function drawComparison(){
  period.textContent=dates[0]+" ～ "+dates.at(-1)+"｜"+(dates.length-1)+" 個共同交易日間隔";
  const vals=series.flatMap(s=>s.values),min=Math.min(100,...vals),max=Math.max(100,...vals),span=max-min||1,low=min-span*.08,high=max+span*.08;
  const l=46,t=14,b=30,rr=11,x=i=>l+i*(w-l-rr)/(dates.length-1),y=v=>t+(high-v)/(high-low)*(h-t-b);
- ctx.font="11px sans-serif";ctx.fillStyle="#b6bbb5";ctx.textAlign="right";ctx.textBaseline="middle";
- for(let i=0;i<=4;i++){const v=low+(high-low)*i/4;ctx.strokeStyle="#414640";ctx.beginPath();ctx.moveTo(l,y(v));ctx.lineTo(w-rr,y(v));ctx.stroke();ctx.fillText(v.toFixed(0),l-7,y(v));}
- ctx.setLineDash([4,3]);ctx.strokeStyle="#b6bbb5";ctx.beginPath();ctx.moveTo(l,y(100));ctx.lineTo(w-rr,y(100));ctx.stroke();ctx.setLineDash([]);
+ ctx.font="11px sans-serif";ctx.fillStyle="#6d6b62";ctx.textAlign="right";ctx.textBaseline="middle";
+ for(let i=0;i<=4;i++){const v=low+(high-low)*i/4;ctx.strokeStyle="#dedbd2";ctx.beginPath();ctx.moveTo(l,y(v));ctx.lineTo(w-rr,y(v));ctx.stroke();ctx.fillText(v.toFixed(0),l-7,y(v));}
+ ctx.setLineDash([4,3]);ctx.strokeStyle="#6d6b62";ctx.beginPath();ctx.moveTo(l,y(100));ctx.lineTo(w-rr,y(100));ctx.stroke();ctx.setLineDash([]);
  series.forEach(s=>{ctx.strokeStyle=s.color;ctx.lineWidth=2;ctx.beginPath();s.values.forEach((v,i)=>i?ctx.lineTo(x(i),y(v)):ctx.moveTo(x(i),y(v)));ctx.stroke();
  const item=document.createElement("div");item.className="compare-item";item.style.borderTop="3px solid "+s.color;
  const name=document.createElement("span");name.textContent=s.name+" "+s.code;const value=document.createElement("strong");const delta=s.values.at(-1)-100;value.textContent=(delta>0?"+":"")+delta.toFixed(2)+"%";value.className=delta>0?"up":delta<0?"down":"neutral";item.append(name,value);legend.append(item);});
- ctx.textBaseline="top";ctx.fillStyle="#b6bbb5";ctx.textAlign="left";ctx.fillText(dates[0].slice(5),l,h-b+8);ctx.textAlign="right";ctx.fillText(dates.at(-1).slice(5),w-rr,h-b+8);
+ ctx.textBaseline="top";ctx.fillStyle="#6d6b62";ctx.textAlign="left";ctx.fillText(dates[0].slice(5),l,h-b+8);ctx.textAlign="right";ctx.fillText(dates.at(-1).slice(5),w-rr,h-b+8);
 }
 document.querySelectorAll("[data-compare]").forEach(b=>b.addEventListener("click",()=>{compareRange=Number(b.dataset.compare);document.querySelectorAll("[data-compare]").forEach(x=>x.classList.toggle("active",x===b));drawComparison();}));
 const navLinks=[...document.querySelectorAll(".layer-nav a")];function navActive(){let active=navLinks[0];for(const a of navLinks){if(document.querySelector(a.hash).getBoundingClientRect().top<130)active=a;}navLinks.forEach(a=>{if(a===active)a.setAttribute("aria-current","location");else a.removeAttribute("aria-current");});}window.addEventListener("scroll",navActive,{passive:true});navActive();
