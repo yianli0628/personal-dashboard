@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T08:32:45Z",
-  "status": "資料更新完成；成功 9 項，異常 0 項",
+  "generated_at": "2027-01-02T09:05:03Z",
+  "status": "部分來源更新異常，已保留可用舊資料；成功 9 項，異常 1 項",
   "market": {
     "watchlist": [
       {
@@ -9703,19 +9703,116 @@
     },
     "index": {
       "close": 38835.27,
-      "change": -240.64
+      "change": -240.64,
+      "date": "2026-12-31"
     },
-    "updated_at": "2027-01-02T08:32:45Z",
+    "updated_at": "2027-01-02T09:04:58Z",
     "history_updated_at": "2027-01-02T08:32:45Z",
-    "index_updated_at": "2027-01-02T08:32:45Z"
+    "index_updated_at": "2027-01-02T09:04:58Z",
+    "live": {
+      "phase": "closed",
+      "session_date": "2027-01-02",
+      "checked_at": "2027-01-02T17:05:03.352127+08:00",
+      "calendar_source": "https://www.twse.com.tw/zh/trading/holiday.html",
+      "calendar_verified": true,
+      "quotes": [],
+      "missing": [
+        "2330",
+        "t00",
+        "2454",
+        "2317",
+        "2308",
+        "3711"
+      ],
+      "note": "尚未開盤或休市；盤前參考及最近正式收盤另列。",
+      "close_confirmed": false
+    },
+    "global": {
+      "checked_at": "2027-01-02T17:05:03.352127+08:00",
+      "quotes": [
+        {
+          "code": "TSM",
+          "name": "台積電 ADR",
+          "price": 339.09,
+          "change": -2.29,
+          "change_pct": -0.6708,
+          "quote_at": "2027-01-01T05:00:02+08:00",
+          "kind": "reference",
+          "source": "Yahoo Finance（可能延遲）",
+          "source_url": "https://finance.yahoo.com/quote/TSM/"
+        },
+        {
+          "code": "^SOX",
+          "name": "費城半導體",
+          "price": 9339.921,
+          "change": -151.4286,
+          "change_pct": -1.5954,
+          "quote_at": "2027-01-01T06:15:59+08:00",
+          "kind": "reference",
+          "source": "Yahoo Finance（可能延遲）",
+          "source_url": "https://finance.yahoo.com/quote/%5ESOX/"
+        },
+        {
+          "code": "^GSPC",
+          "name": "標普 500",
+          "price": 7265.61,
+          "change": -65.8299,
+          "change_pct": -0.8979,
+          "quote_at": "2027-01-01T05:30:26+08:00",
+          "kind": "reference",
+          "source": "Yahoo Finance（可能延遲）",
+          "source_url": "https://finance.yahoo.com/quote/%5EGSPC/"
+        },
+        {
+          "code": "^IXIC",
+          "name": "那斯達克",
+          "price": 24493.168,
+          "change": -236.6523,
+          "change_pct": -0.957,
+          "quote_at": "2027-01-01T06:15:59+08:00",
+          "kind": "reference",
+          "source": "Yahoo Finance（可能延遲）",
+          "source_url": "https://finance.yahoo.com/quote/%5EIXIC/"
+        },
+        {
+          "code": "^DJI",
+          "name": "道瓊",
+          "price": 49520.78,
+          "change": -441.7317,
+          "change_pct": -0.8841,
+          "quote_at": "2027-01-01T05:30:41+08:00",
+          "kind": "reference",
+          "source": "Yahoo Finance（可能延遲）",
+          "source_url": "https://finance.yahoo.com/quote/%5EDJI/"
+        },
+        {
+          "code": "TWD=X",
+          "name": "美元／新台幣",
+          "price": 33.114,
+          "change": 0.108,
+          "change_pct": 0.3272,
+          "quote_at": "2027-01-01T07:18:56+08:00",
+          "kind": "reference",
+          "source": "Yahoo Finance（可能延遲）",
+          "source_url": "https://finance.yahoo.com/quote/TWD%3DX/"
+        },
+        {
+          "code": "TX",
+          "name": "台指期（盤後參考）",
+          "kind": "unavailable"
+        }
+      ],
+      "futures_url": "https://mis.taifex.com.tw/futures/",
+      "futures_note": "官方每日行情為盤前參考，非即時期貨報價；交易日期為量歸屬日。"
+    }
   },
   "gold": {
     "usd_oz": 3577.629883,
     "usd_twd": 33.182384,
     "twd_g": 3816.7530064542843,
-    "updated_at": "2027-01-02T08:33:01Z",
+    "updated_at": "2027-01-02T09:05:01Z",
     "fx_updated_at": "Sat, 02 Jan 2027 00:02:31 +0000",
-    "fx_next_update_at": "Sun, 03 Jan 2027 00:15:41 +0000",
+    "fx_next_update_at": "Sun, 03 Jan 2027 00:17:01 +0000",
     "fx_provider": "https://www.exchangerate-api.com",
     "history": [
       {
@@ -9976,16 +10073,10 @@
       }
     ],
     "history_label": "COMEX 黃金期貨近 3 個月（非現貨）",
-    "history_updated_at": "2027-01-02T08:32:45Z"
+    "history_updated_at": "2027-01-02T09:04:58Z"
   },
   "news": {
     "world": [
-      {
-        "title": "美國和以色列再度攻擊伊朗：中東戰火重燃，目前已知什麼？ - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HNFp3QnRWeVh3MVlhbV9LRl96X1poenJpa0xmZDcwVmRvNWxnZ0V0REhkem5xTmNRYk1GbC1vWlZUQWhoTEpXTkdVOWlJVE5oaTE3UG5CR3liaUU2aGZaLTZ1X0hHcE3SAWxBVV95cUxOVTVULUlKVmJROVNfc184X29MbHY5aEMteHRURnUzM3Z6aDJ4dVBSSUlFa2VpbWZQcGlPM0hVZTJ2dnd0b1dONzhmN0VyQVQtSHpHWE9pdXdnbzlsMUtHcEMtTVBKZzBFa1QtZG4?oc=5",
-        "source": "BBC",
-        "published": "2027-01-02 04:40 UTC"
-      },
       {
         "title": "美國以色列大規模攻擊伊朗　哈梅內伊下落未明特朗普稱或已身亡 - BBC",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVRzl3QXJyQVlrdzRoVkloSWpHeE1ERkR3WWg3ZURvQ1F6NlJ0QmRKc0pZNWQxZXdZdktVZXpvNFpTMmlCa20xT25TZElqR0VnZXhuQnFRc2tJUmlPRmoza2phS25ZUHPSAWxBVV95cUxQZzRPSHRfQ0dLZ0lhQTFQRGJkS19leHNGd010SkNCQVJwQmIybVZDN3BHWWNEdjNGWmU0aWRoMG0xbllhVy1mRjVpQ18tSGR5RjFlWXp5ZkRRdXFhRUxHd3VwY3FKVV9WSEJhOTI?oc=5",
@@ -10005,13 +10096,19 @@
         "published": "2026-12-31 08:39 UTC"
       },
       {
-        "title": "美國和以色列再次轟炸伊朗 動用“炸彈之母” - RFI",
-        "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQcXRESWU2RkZlN2lYdUVlMTFMQzhaS0tMWXJST1VfWHBQQjJEeHpJT2RkNjNCTGtuTjhIMHdWbUpZRkhiOHFINEVOdmR2NTRjTktScFdTUkJ2bFQ3dm5zNEJtN29uOV9icGNfaGpDcFNPaWtuTEZObHNoUlcwLVZpcmp0LUJuZnZzR2pvZzc0X3BtNm45dTZBMWxKdDNpdm95QkItOXFVSWJDMjRaU2xWUUFWdTEyc0NwdVhKUk9vbVoxMzFPS0ZsSkZlN1YzRjBGY2tWSmk5ME9sN0Y1TXFGT1o0SHZpTFhDX2s0SExzbDY0dkNVcWxPNVpsaDA4eFpJUXRBMFdZenNNVWdadjJudzV3aW5xZDJtR1VRRlVYWXFhSnItVERmVFVaMGxfSVRUU2lVY3JBalNGdw?oc=5",
-        "source": "RFI",
-        "published": "2027-01-02 08:27 UTC"
+        "title": "美國以色列再襲伊朗波及鄰國伊拉克敘利亞暫時關閉空域| 中東戰火連綿| 全球 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFLWV3YldubkE1WDBxNXZyR2Z2WnBybVo1dUJFOFdOc3RFbzRKdW90dkFkSUotZjhRWUxMMlR4T3htVU8tcThJd1ROdWM0SEVuckVr?oc=5",
+        "source": "UDN",
+        "published": "2027-01-02 08:53 UTC"
+      },
+      {
+        "title": "中國開放台灣民眾低價購藥 健保署強調持續擴大新藥給付 - 自由健康網",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yNGJ4SHhmVUJlYW5mZ204ZjNWTWlkZmljRzcwYlV0cUdMa1hFblJsLS0wbGJBamRIcmw2TkEtNVNOQ1hHSnpUMm05QUIwZm13bGJhY3FKamEtczlIQzlseFVTTnI?oc=5",
+        "source": "自由健康網",
+        "published": "2027-01-02 08:47 UTC"
       }
     ],
-    "world_updated_at": "2027-01-02T08:32:45Z",
+    "world_updated_at": "2027-01-02T09:04:58Z",
     "taiwan": [
       {
         "title": "習近平新年賀詞 冀台灣同胞參與「兩岸和平發展」學者：對台論述轉趨「懷柔」 - BBC",
@@ -10026,31 +10123,31 @@
         "published": "2026-12-29 00:31 UTC"
       },
       {
-        "title": "台積電台股2026年大漲39% 美股ADR受溢價收斂拖累僅漲12% - Yahoo股市",
-        "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQUUxyRk83RUNQTFZmTklTaFJlNUxONnBiR0FmY0hOdGRKQmZHSzVYcXpMV1BRV2RON3loY1RqLTQwdjFrR2dsWUVDOHhkTmZGdzFzNF9vb3NfNlBocHdvblJTVnZZV0tWVzNhV3RUMzZReFo4T28zaERmSG9ncm55Y25Yd0J2TjJnbG1SMlFqZjBoaFZERWdLSFB6V0NWbktOLWY0V3JsajlWVlNlT1JVczcwbVl1a29BNG5oUXhwbk9HRWRQcjlES3lOMC1pU0hNVnhGLXRMYUlQeFJsdG1BNzlBWktSZjdCSlJTWEU1cHJUaXhFZFFDelFReG9HbVJkaDJ1dFMwNkVYaTZQWUZCMkFfc29LakI1VDdDNGdITEVGbVd2N0pjNXJpMGZDbktzT2pBYS14RUNnSktnSjdOSDdjOFUtNnA2Y2R0dVZraw?oc=5",
-        "source": "Yahoo股市",
-        "published": "2027-01-02 08:21 UTC"
+        "title": "台灣也漲價！Google 調漲 Pixel 11 系列售價，Pro 1TB 一口氣貴 1.1 萬元 - INSIDE",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU3pLWEZqZ3NsY18zVDR2UF93MnA1eFFZMXY3SVZBNy1BdG0wYTg5czhXZjcyVXFnM2NTdGRuc1hZS3FlZGotSDNvYVlSNldqTWQ2OGtUUWhyQTd2eWZ4ellpX2NIS3hwLThiNDNiNFhLN0x5NUx4WWRXRXJOZnQ1Vkl1bm5zREZwRGc?oc=5",
+        "source": "INSIDE",
+        "published": "2027-01-02 08:57 UTC"
       },
       {
-        "title": "台股封關全年狂飆33%！僅15.6%個股贏大盤 分析師點名2027年3題材「17檔」個股接棒 - Yahoo股市",
-        "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOY2t4VkZ0M1Q3dG1rSnZ1cGduZFF4OXo0RmtSalBIaTBUdmFhSVJBSlVYeXUySFgtTEp0N1JCWlo4Y0NqQW5jM0phbG1zRVJvSlExMmJ2OWpZOGpCbldwck9CNXc5NmJSZ2VocG5uVG9CT2JTaHd6bGJPZzdpVS03VXpCWTh6T1NpUHRReG5PZ2dZVWxybFFmOWl2NmFqVjBRSmpkLTAtV1k1VnlkN0VEUE1zcHlPc1ZaUXg3RmJQcEJDS3BCNUsxeHVGTTRmUjJoVDhNS1Z2Q1NDSUhWTG5IRGJqWkc0Y0FrbEtaNzVkTzhNa09HQVJFd19NZDV0RTNQY3NTR25tc1JmQ0o3Nld5OFNmSS1mbC02eVB1SUF4a3FUeUYzcG1INlNZOTZjUldqZUpXUEpjcUx1ODRpb1lvRVVKZXdCVHJOZWFOYTc0YVpaMTR1d0ZfdWV1SUZQMF96UVlJNE9ySzFORXhfMF9QXzc1aGZUUQ?oc=5",
-        "source": "Yahoo股市",
-        "published": "2027-01-02 08:15 UTC"
+        "title": "外交突破！蕭美琴訪維也納外交官員：展現台灣文化外交與總合外交成果- 要聞 - 工商時報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13WVA3SGlNZHpubS0tc2d0cFZTQ0Q1QndocjVfek5mcXEtdTB6cGNubTdqY1JDQzJkUjlNa2dhdXpwd1FmVGdfTFZSa0laTl9iWWpsXzRHVDBnc1pMcVRz?oc=5",
+        "source": "工商時報",
+        "published": "2027-01-02 08:49 UTC"
       },
       {
-        "title": "蕭美琴三度訪歐 揭台灣外交新路徑 - Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNcWM5YUFmQTFNZGdVUXFuQXJybXQyTXhBMlluVEoteDZIc2dSTnEyMTFKOXdERTV2Wms5dEswU2N1TUJlb3MwQUN2Z0NwWEZsVlMwTnRCRXpMaFpOZTRJQUV4OFpuWXcwbzRPNkhxSlgtWXVDb0ZQNzJpeHE2Yy1UOFY0aUJxR0hZZjhRWmpBUUwyTmRMSkVtMXVmVHpFR0xMU1B0Rk1BRUNMZ1NFTE8xVl81Skl5eVdLSkVXc2FMMG5ZYjBGNHBKa1R2bjd3TW9fVzNodmhlbko2WkRnTk4xMzZPekJ0RjZzNXgzMDBlb1luWVFaZDAzSUlOVDh1dWhJcXJ2cm5ycUY?oc=5",
-        "source": "Yahoo新聞",
-        "published": "2027-01-02 08:15 UTC"
+        "title": "中國開放台灣民眾低價購藥 健保署強調持續擴大新藥給付 - 自由健康網",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yNGJ4SHhmVUJlYW5mZ204ZjNWTWlkZmljRzcwYlV0cUdMa1hFblJsLS0wbGJBamRIcmw2TkEtNVNOQ1hHSnpUMm05QUIwZm13bGJhY3FKamEtczlIQzlseFVTTnI?oc=5",
+        "source": "自由健康網",
+        "published": "2027-01-02 08:47 UTC"
       }
     ],
-    "taiwan_updated_at": "2027-01-02T08:32:45Z",
+    "taiwan_updated_at": "2027-01-02T09:04:58Z",
     "technology": [
       {
-        "title": "下班國際線》AI狂潮要結束了？大摩估2028雲端資本支出年增70%→7%，陳慧明曝供應鏈老闆「1句話」 | 林庭瑤 | 新聞 - 風傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zVFpVMTJhZzJhODRRaXUzT2VJU1lidUZiRUpMdHp4MlQ1MGQ1NVhYbkR3aFl2LWRSNklDMFkyWkEzWUZVaVkyaDk0VnBfZw?oc=5",
-        "source": "風傳媒",
-        "published": "2027-01-02 08:30 UTC"
+        "title": "AI 代理接管日常營運 SaaStr 祭採購「四不原則」淘汰傳統軟體商 - 商傳媒 - SUN MEDIA",
+        "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOaHMwWjlEWFlLakxfbWk2Z3V1Y1FoYWdvODV1OFRoM0lOazhyLWpKRXoyMGFjOVFFVDUyazA1eWlfZGhQYnBYT3BvTHJ5RmFFOG84NWhDb004MUxUZDlLdVZqY2haWC1UbGJGUjNRbUFJMExCQ3JWSWd6d3F3bkJVMy1uLUtWbjJNaG1VNG5MZ1BFV3RwQVVTYV9UMmJXODRDREwyNlYwT1Rhc2NDWHFkc0xFb1dvWGM2ZTA3eEtGLTRjTjhsbW1FTVVHZllYWjJFT3BteG5BQjUzQzd1d29Yck5QdEYyR0NwVEpGZXk0ZDNnaVJGVkR2QjJKYU1kODIwVl9IWkFvdUhTQXd0SXBtOVpUSzl2V0lUQlN1NHVfMDhSTFRqTGNBUy1xZ211U1ZyN1BLdHViaVdzNzQyelhtdUZhVDlmbVlCVU01bVVjV0J3TkwyUTNiUTR4bTAwNl94WlBacFBRUF9KeFJZUTRaTDlPUkZFSXZ5NEY0WWl1eEh4VGVGZTlKR2hoZ2NkNGlDX0kyVWRfejJuUQ?oc=5",
+        "source": "商傳媒 - SUN MEDIA",
+        "published": "2027-01-02 08:51 UTC"
       },
       {
         "title": "越南半導體新創攻先進封裝與AI晶片 力克4年研發週期 - Yahoo股市",
@@ -10071,30 +10168,30 @@
         "published": "2027-01-02 08:21 UTC"
       },
       {
-        "title": "Franklin Crypto年度預測：AI將揭開中本聰身份，比特幣將啟用可選的抗量子地址 - 鉅亨網",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nQ2lSMlA3bkJWMnNIeUxSV0ZyMXZMLU5HcGFObnVKaVFFblBicms1VEhhbVpHVV9hYzNSWWdDV0hCLVdfVXd0Sld3bkUyTVE?oc=5",
-        "source": "鉅亨網",
-        "published": "2027-01-02 08:05 UTC"
+        "title": "AI資料中心用電暴增衝擊電網 全美家庭面臨電費飆漲壓力 - 商傳媒 - SUN MEDIA",
+        "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQdGdUZjA1azhiZkttN1lTQWo4UE40REpManN2eGI5dDRhUlBxMGhSWk1QQ1RnSHJxbXFYUE9tVTNHT3F5dDQ3RnliR0stMnNZSGE5U1JjWVBWZm9GTU5OaVVWWmpQRzYtUGY1ZDl5d2Mxa1V6ZTB3WkRwWlM5c2FMZ0NwVi11dDN6ekxCM1R0UmJhZjdyLW4yYXUyTlExX2ppS21QNGNjaHF2RkxLQldPMnBIclNRcWJVclZHZzhBTl8teHkySXVJM1podFdSdXpqNm1QMkFVYkxCbDJwNGJrdFYzT2Rra3B0NWZUd2hsNVRESFc5T2hDVXVKb3dUaDE1RC0yUU1aZEQ5SlZLdllDOC1ET3RUV2g3NHl5bUpoVFVpVzdkOVRGNUl5RloyY1BfUVRBRTBMN2NKZFFWdmtVcHJNUTBVWVZ4SUhtRHdpR1R6ZVlmTHRhU25NdE8wV2NEZUV1b2xfNExiWkpZUkRON3F1ckdLbF9ITm00STY4c2xGOEtRZzVKZllpcHZfQ2E1VWZYLTZHWQ?oc=5",
+        "source": "商傳媒 - SUN MEDIA",
+        "published": "2027-01-02 08:21 UTC"
       }
     ],
-    "technology_updated_at": "2027-01-02T08:32:45Z",
+    "technology_updated_at": "2027-01-02T09:04:58Z",
     "world_status": {
-      "checked_at": "2027-01-02T08:32:45Z",
-      "updated_at": "2027-01-02T08:32:45Z",
+      "checked_at": "2027-01-02T09:04:58Z",
+      "updated_at": "2027-01-02T09:04:58Z",
       "source": "Google News RSS",
       "stale": false,
       "warning": ""
     },
     "taiwan_status": {
-      "checked_at": "2027-01-02T08:32:45Z",
-      "updated_at": "2027-01-02T08:32:45Z",
+      "checked_at": "2027-01-02T09:04:58Z",
+      "updated_at": "2027-01-02T09:04:58Z",
       "source": "Google News RSS",
       "stale": false,
       "warning": ""
     },
     "technology_status": {
-      "checked_at": "2027-01-02T08:32:45Z",
-      "updated_at": "2027-01-02T08:32:45Z",
+      "checked_at": "2027-01-02T09:04:58Z",
+      "updated_at": "2027-01-02T09:04:58Z",
       "source": "Google News RSS",
       "stale": false,
       "warning": ""
@@ -10287,7 +10384,7 @@
   },
   "schema_version": 2,
   "source_health": {
-    "checked_at": "2027-01-02T08:32:45Z",
+    "checked_at": "2027-01-02T09:05:03Z",
     "successful": [
       "TWSE daily prices",
       "TWSE OHLC history",
@@ -10299,6 +10396,8 @@
       "taiwan news",
       "technology news"
     ],
-    "warnings": []
+    "warnings": [
+      "部分全球盤前參考來源未更新"
+    ]
   }
 }
