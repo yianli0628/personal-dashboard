@@ -65,6 +65,19 @@ try {
       if (!(await meta.evaluate(el => el.scrollWidth <= el.clientWidth + 1))) throw new Error("Quote source/time label overflows its card");
     }
   };
+  const verifyHotNews = async (target, expectedCount = null) => {
+    await target.locator("#hotNewsSection").waitFor({state:"visible"});
+    const result = await target.locator("#hotNews li[data-category]").evaluateAll(rows => rows.map(row=>({
+      cat:row.dataset.category, published:Number(row.dataset.published),
+      link:row.querySelector("a")?.href, title:row.querySelector("a")?.textContent,
+      meta:row.querySelector(".news-meta")?.textContent
+    })));
+    if(result.length>5 || (expectedCount!==null && result.length!==expectedCount)) throw new Error("Hot news count is wrong: "+result.length);
+    if(new Set(result.map(x=>x.link)).size!==result.length || new Set(result.map(x=>x.title)).size!==result.length) throw new Error("Duplicate hot news");
+    if(result.some((x,i)=>!x.link?.startsWith("https://")||!x.title||!x.meta?.includes("台灣時間")||!Number.isFinite(x.published)||(i>0&&x.published>result[i-1].published))) throw new Error("Hot news source/time/order invalid");
+    return result;
+  };
+  await verifyHotNews(page);
   await verifyQuoteMeta();
   await page.setViewportSize({ width: 390, height: 844 });
   await verifyQuoteMeta();
@@ -93,13 +106,21 @@ try {
   const mobile = await mobileContext.newPage();
   mobile.on("pageerror", error => pageErrors.push(error.message));
   const longWarning = "Google News RSS unavailable: https://news.google.com/rss/search?q=" + "%E5%9C%8B".repeat(300) + " (503); fallback used";
-  const fixture = { ...data, source_health: { ...data.source_health, warnings: [longWarning] } };
+  const sample=(title,path,published)=>({title,source:"測試媒體",link:"https://example.com/"+path,published});
+  const fixtureNews={...data.news,
+    world:[sample("國際焦點","world1","2027-01-02 09:10 UTC"),sample("重複焦點","shared","2027-01-02 09:00 UTC"),sample("國際其他","world2","2027-01-02 08:50 UTC")],
+    taiwan:[sample("重複焦點","shared","2027-01-02 09:00 UTC"),sample("台灣焦點","taiwan1","2027-01-02 08:40 UTC")],
+    technology:[sample("科技焦點","tech1","2027-01-02 09:20 UTC"),sample("科技次焦點","tech2","2027-01-02 09:15 UTC"),sample("科技其他","tech3","2027-01-02 08:30 UTC")]
+  };
+  const fixture = { ...data, news:fixtureNews, source_health: { ...data.source_health, warnings: [longWarning] } };
   await mobile.route(url => url.pathname.endsWith("/data.json"), route => route.fulfill({ json: fixture }));
   await mobile.goto(siteUrl, {waitUntil:"domcontentloaded", timeout:60000});
   await mobile.locator("#sourceDiagnostics").waitFor({state:"visible",timeout:30000});
   const diagnostics = mobile.locator("#sourceDiagnostics");
   if (await diagnostics.evaluate(el => el.open)) throw new Error("Technical diagnostics must be collapsed by default");
   if ((await mobile.locator("#updated").innerText()).includes(longWarning)) throw new Error("Long raw URL leaked into summary");
+  const mobileHot=await verifyHotNews(mobile,5);
+  if(new Set(mobileHot.map(x=>x.cat)).size!==3)throw new Error("Hot news must cover all available categories");
   const mobileDims = await assertNoHorizontalOverflow(mobile, "Mobile collapsed diagnostics");
   await diagnostics.locator("summary").click();
   if (!(await diagnostics.evaluate(el => el.open))) throw new Error("Diagnostic disclosure failed");
@@ -123,6 +144,7 @@ try {
     stock_selection: "passed",
     manual_refresh: "passed",
     quote_source_time_desktop_and_mobile: "passed",
+    hot_news_desktop_and_mobile: "passed",
     full_page_mobile_overflow_long_error_fixture: "passed",
     mobile_viewport: mobileDims,
     browser_page_errors: pageErrors.length

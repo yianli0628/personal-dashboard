@@ -274,6 +274,18 @@ li,#worldUpdated,#twUpdated,#techUpdated{border-color:var(--line)}
 #status[data-warning="true"]{background:#f7efdf;border-color:#dfcda7;color:#81541a}
 #status[data-warning="true"]:before{background:#a77736}
 #goldChart{opacity:1}
+.hot-news-card{margin:0 0 17px}
+.hot-news-card .bar{align-items:baseline;flex-wrap:wrap;margin-bottom:4px}
+.hot-news-card .bar h2{margin:0}
+.hot-news-card .tag{white-space:normal}
+#hotNewsMeta{margin:0 0 8px;overflow-wrap:anywhere}
+.hot-news-list{display:grid;grid-template-columns:minmax(0,1fr);margin:0;padding:0}
+.hot-news-list li{min-width:0;padding:10px 0}
+.hot-news-list .news-title,.hot-news-list .news-meta{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.hot-news-list .news-meta{display:flex;flex-wrap:wrap;align-items:center;gap:3px 7px;margin-top:5px}
+.hot-category{font-size:11px;font-weight:650;color:var(--blue);background:var(--soft);border-radius:3px;padding:1px 5px}
+.hot-news-list .news-title{font-weight:600;font-size:15px;line-height:1.55}
+@media(max-width:760px){.hot-news-card{margin-bottom:13px}.hot-news-list .news-title{font-size:14px}}
 .quote-panel{margin:0 0 17px}
 .quote-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
 .quote-tile{background:#f0efe9;border:1px solid var(--line);border-radius:4px;padding:11px;min-width:0;overflow-wrap:anywhere}
@@ -323,6 +335,11 @@ li,#worldUpdated,#twUpdated,#techUpdated{border-color:var(--line)}
 <section class="workspace-section" id="marketHome" data-page-view aria-labelledby="marketHeading">
 <div class="section-head"><h2 id="marketHeading">快速掌握市場</h2><span id="marketDate" class="label">交易日期待確認</span></div>
 <div class="brief"><div class="brief-head"><strong>今日市場焦點</strong><span id="briefTime" class="label"></span></div><p id="briefText">正在讀取市場研判…</p><a href="#aiAnalysis">查看完整 AI 研判 →</a></div>
+<section class="card hot-news-card" id="hotNewsSection" aria-labelledby="hotNewsHeading">
+<div class="bar"><h2 id="hotNewsHeading">熱點新聞</h2><span class="tag" id="hotNewsCount">跨分類焦點</span></div>
+<p class="note" id="hotNewsMeta">依發布時間整理國際、台灣、科技焦點；非全網熱度排名。</p>
+<ul id="hotNews" class="hot-news-list"><li class="muted">等待新聞資料</li></ul>
+</section>
 <section class="card quote-panel" aria-labelledby="liveHeading">
 <div class="bar"><h2 id="liveHeading">盤前／盤中行情</h2><span class="label" id="sessionPhase">等待資料</span></div>
 <p class="note" id="liveStatus">等待來源更新；正式收盤另列。</p>
@@ -376,6 +393,48 @@ function setChange(el, val){if(val===null||val===undefined){el.textContent='漲�
 function safeHttpsUrl(value){try{const u=new URL(value,location.href);return u.protocol==='https:'?u.href:null;}catch{return null;}}
 function formatTaipeiTime(value){if(!value)return '暫無紀錄';let raw=String(value).trim();if(/^\d{4}-\d{2}-\d{2} \d{2}:\d{2} UTC$/.test(raw))raw=raw.replace(' ','T').replace(' UTC','Z');const date=new Date(raw);if(!Number.isFinite(date.getTime()))return String(value);return new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).format(date);}
 function newsList(id,items){const el=document.getElementById(id);el.replaceChildren();if(!Array.isArray(items)||!items.length){el.innerHTML='<li class="muted">目前沒有可用新聞，稍後再試。</li>';return;}items.slice().sort((a,b)=>Date.parse(b.published||'')-Date.parse(a.published||'')).slice(0,5).forEach(x=>{const li=document.createElement('li');const url=safeHttpsUrl(x.link);const a=document.createElement(url?'a':'span');a.className='news-title';if(url){a.href=url;a.target='_blank';a.rel='noopener noreferrer';}a.textContent=x.title||'未命名新聞';const m=document.createElement('div');m.className='news-meta';m.textContent=[x.source,x.published?formatTaipeiTime(x.published)+'（台灣時間）':null].filter(Boolean).join('・');li.append(a,m);el.append(li);});}
+function parseHotNewsTime(value){
+ const raw=String(value||'').trim().replace(/^(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2}(?::\d{2})?) UTC$/, '$1T$2Z');
+ const time=Date.parse(raw);
+ return Number.isFinite(time)?time:null;
+}
+function renderHotNews(news){
+ const list=document.getElementById('hotNews'),meta=document.getElementById('hotNewsMeta'),badge=document.getElementById('hotNewsCount');
+ const groups=[['world','國際'],['taiwan','台灣'],['technology','科技']];
+ const blockedSources=/^(facebook|instagram|youtube|twitter|x|tiktok|threads|reddit)\s*$/i;
+ const items=groups.flatMap(([key,category])=>(Array.isArray(news?.[key])?news[key]:[]).flatMap(item=>{
+  const link=safeHttpsUrl(item?.link),source=String(item?.source||'').trim();
+  let title=String(item?.title||'').replace(/\s+/g,' ').trim();
+  if(source&&title.endsWith(' - '+source))title=title.slice(0,-source.length-3).trim();
+  const published=parseHotNewsTime(item?.published);
+  if(!link||!title||!source||published===null||blockedSources.test(source))return [];
+  const status=news?.[key+'_status'],updated=parseHotNewsTime(status?.updated_at||news?.[key+'_updated_at']);
+  const stale=status?.stale===true||updated===null||Date.now()-updated>6*60*60*1000;
+  return [{key,category,title,link,source,published,stale}];
+ })).sort((a,b)=>b.published-a.published);
+ const selected=[],seenTitles=new Set(),seenLinks=new Set(),counts=new Map();
+ const choose=item=>{
+  if(!item||selected.length>=5||seenTitles.has(item.title)||seenLinks.has(item.link))return false;
+  selected.push(item);seenTitles.add(item.title);seenLinks.add(item.link);counts.set(item.key,(counts.get(item.key)||0)+1);return true;
+ };
+ // Prefer one item per available category, then the newest remaining items, with a two-per-category cap when possible.
+ for(const [key] of groups){for(const item of items){if(item.key===key&&choose(item))break;}}
+ for(const item of items){if((counts.get(item.key)||0)<2)choose(item);}
+ for(const item of items)choose(item);
+ selected.sort((a,b)=>b.published-a.published);
+ list.replaceChildren();
+ badge.textContent=selected.length?selected.length+' 則焦點':'暫無新聞';
+ meta.textContent='跨分類焦點，依發布時間排列；非全網熱度排名。'+(selected.some(x=>x.stale)?' 部分來源沿用舊資料。':'');
+ if(!selected.length){const empty=document.createElement('li');empty.className='muted';empty.textContent='目前沒有符合條件的新聞，請稍後再試。';list.append(empty);return;}
+ selected.forEach(item=>{
+  const li=document.createElement('li');li.dataset.category=item.key;li.dataset.published=String(item.published);
+  const link=document.createElement('a');link.className='news-title';link.href=item.link;link.target='_blank';link.rel='noopener noreferrer';link.textContent=item.title;
+  const details=document.createElement('div');details.className='news-meta';
+  const category=document.createElement('span');category.className='hot-category';category.textContent=item.category;
+  const time=document.createElement('span');time.textContent=item.source+'・'+formatTaipeiTime(new Date(item.published).toISOString())+'（台灣時間）'+(item.stale?'・沿用':'');
+  details.append(category,time);li.append(link,details);list.append(li);
+ });
+}
 function setNewsStatus(id,status,updatedAt){const el=document.getElementById(id);const raw=status?.updated_at||updatedAt;const parsed=raw?Date.parse(raw):NaN;const expired=!Number.isFinite(parsed)||(Date.now()-parsed>6*60*60*1000);const stale=status?.stale===true||expired;const source=status?.source?'｜來源：'+status.source:'';el.textContent='新聞資料更新時間（台灣）：'+formatTaipeiTime(raw)+(stale?'｜⚠ 資料逾期或來源更新失敗，以下沿用舊資料':source);el.style.color=stale?'#81541a':'';}
 
 function drawGold(points){
@@ -569,6 +628,7 @@ document.getElementById('fxRate').textContent=d.gold?.usd_twd?'USD/TWD '+fmt(d.g
 document.getElementById('fxTime').textContent='匯率更新時間：'+formatTaipeiTime(d.gold?.fx_updated_at)+'（台灣時間）';
 newsList('worldNews',d.news?.world);newsList('twNews',d.news?.taiwan);
 newsList('techNews',d.news?.technology);
+renderHotNews(d.news);
 renderAiOverview(d.ai_summaries?.overview);renderBrief(d.ai_summaries);
 renderAiSummary('aiMarket',d.ai_summaries?.market);renderAiSummary('aiGold',d.ai_summaries?.gold);renderAiSummary('aiWorld',d.ai_summaries?.world);renderAiSummary('aiTaiwan',d.ai_summaries?.taiwan);renderAiSummary('aiTechnology',d.ai_summaries?.technology);
 setNewsStatus('worldUpdated',d.news?.world_status,d.news?.world_updated_at);
