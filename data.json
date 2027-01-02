@@ -10199,11 +10199,29 @@
   },
   "ai_summaries": {
     "market": {
-      "analyzed_at": "2027-01-02 18:52 Asia/Taipei",
-      "fact": "截至本輪，市場正式收盤日 2026-12-31：加權指數 38,835.27 點（-240.64），台積電 2,150 元（-25）；聯發科 3740 元、鴻海 224.5 元、台達電 1115 元、日月光投控 511 元。目前週末休市。",
-      "analysis": "開市後除了觀察原油與運輸成本，也應觀察企業對AI安全與法規新增成本的揭露。若能源風險推升通膨預期，金融環境可能相對緊縮；AI資料中心設備的實質訂單及資本支出則是科技股基本面檢驗指標。",
-      "caveat": "正式收盤資料早於週末新聞，不能歸因於當前衝突或監管；台指期參考暫缺，海外數值是最近可得參考價而非即時。",
+      "analyzed_at": "2027-01-02 19:52 Asia/Taipei",
+      "fact": "12/31台股正式收盤：加權38,835.27點（-240.64）、台積電2,150元（-25）。海外最近參考價：ADR 339.09美元（-0.67%）、費半9,339.92（-1.60%）。央行銀行間美元匯率33.088，與海外參考33.114不同。",
+      "analysis": "聯準會12月會議紀要反映能源與AI需求對物價的壓力，政策利率區間4.00–4.25%；台股新年度首日應分辨匯率、外資流向與產業訂單三個訊號，勿將海外年末下跌直接視為週一結果。",
+      "caveat": "週六休市，台指期自動資料暫缺；12/31台股數值及海外延遲參考均非即時。",
       "sources": [
+        {
+          "name": "美國聯準會",
+          "title": "2026年12月FOMC會議紀要",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+          "published_at": "2026-12-30"
+        },
+        {
+          "name": "中央銀行",
+          "title": "新臺幣/美元銀行間收盤匯率",
+          "url": "https://www.cbc.gov.tw/tw/lp-645-1-1-60.html",
+          "published_at": "2026-12-31"
+        },
+        {
+          "name": "中央社",
+          "title": "2027年首季新台幣難脫偏弱格局　AI前景成升貶關鍵",
+          "url": "https://www.cna.com.tw/news/afe/202701020040.aspx",
+          "published_at": "2027-01-02"
+        },
         {
           "name": "Reuters",
           "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
@@ -10211,37 +10229,31 @@
           "published_at": "2027-01-02"
         },
         {
-          "name": "Associated Press",
-          "title": "US and Israel target Iran's leadership in overnight strikes relaunching unpopular war",
-          "url": "https://apnews.com/article/d9b59bdb470d0c2389b49999b4b51876",
-          "published_at": "2027-01-02"
-        },
-        {
-          "name": "中央銀行",
-          "title": "中央銀行理監事聯席會議決議新聞稿",
-          "url": "https://www.cbc.gov.tw/tw/cp-302-197347-b0c83-1.html",
-          "published_at": "2026-12-17"
-        },
-        {
-          "name": "中央社",
-          "title": "AI續撐2027年經濟成長　投資效益待檢驗與資安風險成變數",
-          "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
-          "published_at": "2027-01-02 09:21，14:16 更新"
-        },
-        {
-          "name": "紐約州政府",
-          "title": "Governor Hochul Signs Nation-Leading Legislation to Require AI Frameworks for AI Frontier Models",
-          "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-require-ai-frameworks-ai-frontier-models",
-          "published_at": "2025-12-19"
+          "name": "臺灣證券交易所",
+          "title": "116年市場開休市日期",
+          "url": "https://www.twse.com.tw/zh/trading/holiday.html",
+          "published_at": "未標示發布日期"
         }
       ]
     },
     "gold": {
-      "analyzed_at": "2027-01-02 18:52 Asia/Taipei",
-      "fact": "金價資料顯示 US$3,577.63/金衡盎司，美元兌新台幣 33.182384，折合 NT$3,816.75/克、NT$14,312.82/錢；2026-12-31 COMEX 期貨為 US$3,596.70/盎司。",
-      "analysis": "Reuters及AP報導能源通航疑慮，WSJ也報導相關威脅。分析：市場重開後若能源流量明顯減少，通膨預期及避險情緒可能同步增加；若實質殖利率上升則可能不利金價。應優先觀察金價與美元、實質利率是否同向。",
-      "caveat": "週末參考值非當下連續成交；現貨、期貨與匯率來源及時間不同。台幣換算不等於實際銀樓牌價。",
+      "analyzed_at": "2027-01-02 19:52 Asia/Taipei",
+      "fact": "本輪資料檔現貨參考US$3,577.63/金衡盎司（19:07擷取），匯率33.182384為每日匯率；折合NT$3,816.75/克、NT$14,312.82/錢。12/31 COMEX期貨US$3,596.70/盎司。",
+      "analysis": "Reuters年末報導指出升息與美元偏強曾壓抑2026金價；新一輪能源不確定性未必只帶來金價上漲，若油價帶動實質利率及美元上升，可能抵銷部分避險需求。新台幣偏弱也可能使台幣金價與美元金價表現分歧。",
+      "caveat": "休市參考、現貨與期貨及銀行間匯率時間不同；換算不是實際銀樓賣價。",
       "sources": [
+        {
+          "name": "Reuters（Fidelity轉載）",
+          "title": "12月31日國際黃金市場報導",
+          "url": "https://www.fidelity.com/news/article/default/202612310027RTRSNEWSCOMBINED_L1N48603V_1",
+          "published_at": "2026-12-31"
+        },
+        {
+          "name": "美國聯準會",
+          "title": "2026年12月FOMC會議紀要",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+          "published_at": "2026-12-30"
+        },
         {
           "name": "Reuters",
           "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
@@ -10249,24 +10261,18 @@
           "published_at": "2027-01-02"
         },
         {
-          "name": "Associated Press",
-          "title": "US and Israel target Iran's leadership in overnight strikes relaunching unpopular war",
-          "url": "https://apnews.com/article/d9b59bdb470d0c2389b49999b4b51876",
-          "published_at": "2027-01-02"
-        },
-        {
-          "name": "Wall Street Journal",
-          "title": "Iran Threatens Mideast Oil Terminals",
-          "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-threatens-mideast-oil-terminals-CwfkhyMJk99CujMQryd7",
-          "published_at": "2027-01-02 14:31 台灣時間"
+          "name": "中央銀行",
+          "title": "新臺幣/美元銀行間收盤匯率",
+          "url": "https://www.cbc.gov.tw/tw/lp-645-1-1-60.html",
+          "published_at": "2026-12-31"
         }
       ]
     },
     "world": {
-      "analyzed_at": "2027-01-02 18:52 Asia/Taipei",
-      "fact": "Reuters與美聯社確認中東局勢再次升溫，WSJ也報導區域能源設施面臨威脅；Reuters另引述Bloomberg指出商業船舶通航保障遇到新限制。",
-      "analysis": "目前風險焦點從新聞事件本身轉向可量化的供應量、船舶實際通過量、保險及運費變化。若產油與轉運維持，風險溢價不必然延續；若流量下滑，影響可能延伸至全球進口能源成本。",
-      "caveat": "通航保障為媒體轉述，尚無本輪獨立船舶流量及供應中斷數據；不將未核實說法視為事實。",
+      "analyzed_at": "2027-01-02 19:52 Asia/Taipei",
+      "fact": "Reuters和AP均確認中東局勢再度升溫，航運與能源供應風險增加。Reuters報導年末國際能源市場已反映部分不確定性。",
+      "analysis": "核心變數是實際供應、庫存及運輸成本，不是單憑事件強度推估油價。聯準會12月紀要已將能源市場尚未正常化列為通膨風險；若供應再受限，全球進口成本及金融條件面臨額外壓力。",
+      "caveat": "目前尚未核實最新實際供應減量；市場休市期間不能將報價預期當作正式成交。",
       "sources": [
         {
           "name": "Reuters",
@@ -10276,91 +10282,109 @@
         },
         {
           "name": "Associated Press",
-          "title": "US and Israel target Iran's leadership in overnight strikes relaunching unpopular war",
+          "title": "報導中東局勢再度升溫",
           "url": "https://apnews.com/article/d9b59bdb470d0c2389b49999b4b51876",
           "published_at": "2027-01-02"
         },
         {
-          "name": "Reuters（引述 Bloomberg）",
-          "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
-          "url": "https://www.reuters.com/world/middle-east/us-military-suspends-hormuz-transit-support-shipping-companies-bloomberg-news-2027-01-02/",
-          "published_at": "2027-01-02 16:21 台灣時間"
-        },
-        {
-          "name": "Wall Street Journal",
-          "title": "Iran Threatens Mideast Oil Terminals",
-          "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-threatens-mideast-oil-terminals-CwfkhyMJk99CujMQryd7",
-          "published_at": "2027-01-02 14:31 台灣時間"
+          "name": "美國聯準會",
+          "title": "2026年12月FOMC會議紀要",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+          "published_at": "2026-12-30"
         }
       ]
     },
     "taiwan": {
-      "analyzed_at": "2027-01-02 18:52 Asia/Taipei",
-      "fact": "央行去年12月預估2027年GDP成長7.08%、CPI成長2.02%。中央社今日更新報導：國發會官員認為2027年AI資料中心相關訂單大致底定，但新申請、雲端業者資本支出及資安仍有變數。",
-      "analysis": "短期既有訂單能見度與長期新增資本支出應分開看。若供電、資料中心建設或使用收益不如預期，新增設備採購可能遞延；外部能源成本上升亦可能使央行通膨情境面臨調整。",
-      "caveat": "上述成長率及訂單展望屬官方預估或受訪者評估，並非企業已實現營收；未取得當前輸油量、台灣企業成本或1月交易日數據。",
+      "analyzed_at": "2027-01-02 19:52 Asia/Taipei",
+      "fact": "央行資料確認12/31銀行間新台幣兌美元收33.088；中央社1/2報導外資流向及AI前景是首季匯市重要變數，另報導主要經濟預測機構對今年成長估5.9%至7.2%。",
+      "analysis": "AI出口增加可能帶來結匯需求，但海外投資、機器設備進口及外資撤出也可能增加美元需求。檢驗重點是外資淨買賣、出口接單與實際匯率是否同方向，而非單看GDP預測。",
+      "caveat": "首季匯率與GDP數字屬預測，不是保證；週末沒有新台股成交。",
       "sources": [
         {
           "name": "中央銀行",
-          "title": "中央銀行理監事聯席會議決議新聞稿",
-          "url": "https://www.cbc.gov.tw/tw/cp-302-197347-b0c83-1.html",
-          "published_at": "2026-12-17"
+          "title": "新臺幣/美元銀行間收盤匯率",
+          "url": "https://www.cbc.gov.tw/tw/lp-645-1-1-60.html",
+          "published_at": "2026-12-31"
+        },
+        {
+          "name": "中央社",
+          "title": "2027年首季新台幣難脫偏弱格局　AI前景成升貶關鍵",
+          "url": "https://www.cna.com.tw/news/afe/202701020040.aspx",
+          "published_at": "2027-01-02"
         },
         {
           "name": "中央社",
           "title": "AI續撐2027年經濟成長　投資效益待檢驗與資安風險成變數",
           "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
-          "published_at": "2027-01-02 09:21，14:16 更新"
+          "published_at": "2027-01-02"
         },
         {
-          "name": "Reuters",
-          "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
-          "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
-          "published_at": "2027-01-02"
+          "name": "臺灣證券交易所",
+          "title": "116年市場開休市日期",
+          "url": "https://www.twse.com.tw/zh/trading/holiday.html",
+          "published_at": "未標示發布日期"
         }
       ]
     },
     "technology": {
-      "analyzed_at": "2027-01-02 18:52 Asia/Taipei",
-      "fact": "中央社報導紐約州RAISE法於1月1日生效；紐約州政府2025年公告確認大型前沿AI開發商須公布安全框架，並在確認事件後72小時內通報。台灣AI投資展望仍受到資安、供電與應用收益影響。",
-      "analysis": "安全測試、監控與合規要求可能增加大型模型開發營運成本，也可能提高對可信AI工具、資安服務和治理能力的需求。晶片與伺服器需求仍取決於雲端資本支出、建置進度及實際應用收入。本輪不把監管趨嚴直接等同需求下降。",
-      "caveat": "紐約州公告針對大型前沿模型開發者，並非涵蓋所有AI應用；特定業者適用性以正式法規與主管機關為準。企業營收及需求影響屬推論。",
+      "analyzed_at": "2027-01-02 19:52 Asia/Taipei",
+      "fact": "中央社與Via Satellite報導，FCC於2026年底核准Starcloud最高8.8萬枚低軌衛星的太空資料中心計畫。Reuters另報導投資者關注太空作為AI基礎設施延伸。",
+      "analysis": "地面資料中心面臨電力與建置限制，太空算力是長期替代或互補方向；短期仍須驗證散熱、傳輸、可靠性與成本。台灣光通訊、半導體及設備可能有長期需求機會，但現有地面訂單與新技術應分開估計。",
+      "caveat": "核准上限不等於已部署數量或採購訂單，未核實任何指定台灣公司新增營收。",
       "sources": [
         {
-          "name": "紐約州政府",
-          "title": "Governor Hochul Signs Nation-Leading Legislation to Require AI Frameworks for AI Frontier Models",
-          "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-require-ai-frameworks-ai-frontier-models",
-          "published_at": "2025-12-19"
+          "name": "中央社",
+          "title": "AI資料中心邁向太空　低軌衛星市場2027年持續擴張",
+          "url": "https://www.cna.com.tw/news/afe/202701020099.aspx",
+          "published_at": "2027-01-02"
         },
         {
-          "name": "中央社",
-          "title": "美紐約州AI管控新法生效　重大安全事件須在72小時內通報",
-          "url": "https://www.cna.com.tw/news/ait/202701010222.aspx",
-          "published_at": "2027-01-01 22:15 台灣時間"
+          "name": "Via Satellite",
+          "title": "FCC approves Starcloud orbital data center constellation",
+          "url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/",
+          "published_at": "2026-12-31"
+        },
+        {
+          "name": "Reuters",
+          "title": "Investors eye space as extension of AI infrastructure bets",
+          "url": "https://www.reuters.com/legal/government/investors-eye-space-extension-ai-infrastructure-bets-2026-12-30/",
+          "published_at": "2026-12-30"
         },
         {
           "name": "中央社",
           "title": "AI續撐2027年經濟成長　投資效益待檢驗與資安風險成變數",
           "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
-          "published_at": "2027-01-02 09:21，14:16 更新"
-        },
-        {
-          "name": "中央銀行",
-          "title": "中央銀行理監事聯席會議決議新聞稿",
-          "url": "https://www.cbc.gov.tw/tw/cp-302-197347-b0c83-1.html",
-          "published_at": "2026-12-17"
+          "published_at": "2027-01-02"
         }
       ]
     },
     "overview": {
-      "analyzed_at": "2027-01-02 18:52 Asia/Taipei",
-      "fact": "台股仍維持 2026-12-31 最近正式收盤，今日休市。中東能源運輸風險仍高；紐約州AI安全法規新近生效，反映模型治理及資安成為產業投資變數。央行2027年成長預測7.08%，尚須後續驗證。",
-      "key_events": "1. Reuters及AP均報導中東局勢升溫；WSJ亦報導能源設施風險。2. Reuters引述Bloomberg稱通航保障受新限制，未確認實際運輸量。3. 中央社報導AI訂單與資本支出、資安等變數。4. 紐約州政府原始公告與中央社報導核對RAISE通報要求。",
-      "cross_market_links": "能源及航運風險可能經過運費、保險與通膨預期影響企業及貨幣政策；台灣進口成本及出口產業需觀察實際曝險。金價的避險需求亦可能與美元、實質利率相互抵銷。另一方面，AI安全規則可能提高治理成本，但是否減緩基礎設施投資須靠實際CSP資本支出及企業訂單驗證。",
-      "market_implications": "若能源供應實際收緊，通膨及成本壓力可能增加；若通航穩定，短期風險溢價可能消退。監管變化影響AI部署節奏與合規投資，不能僅憑法律生效預測台股漲跌。",
-      "watchlist": "1. 週一台股當日盤中六標的及油價。2. 實際油運流量與供應是否受阻。3. 美元指數、實質殖利率、黃金同期行情。4. 首季出口管制細則及紐約州AI安全執行。5. AI資料中心建置、雲端廠商資本支出與資安投入。",
-      "caveat": "台灣時間分析；現有行情為休市前收盤或延遲參考。能源運輸量未核實，GDP與CPI是預測，AI政策影響是推論。非投資建議。",
+      "analyzed_at": "2027-01-02 19:52 Asia/Taipei",
+      "fact": "台股週末休市，最近正式收盤加權38,835.27、台積電2,150元。央行年末銀行間美元匯率33.088。國際能源風險升溫，聯準會維持抗通膨立場；太空資料中心取得新許可，AI算力投資出現長期新方向。",
+      "key_events": "1. Reuters、AP確認中東局勢升溫。2. 聯準會12月紀要指出能源與AI需求等因素可能延續物價壓力，政策利率4.00–4.25%。3. 央行銀行間收盤匯率33.088。4. 中央社與Via Satellite報導Starcloud取得最高8.8萬枚衛星部署許可。",
+      "cross_market_links": "能源供應壓力可能經由通膨及利率影響美元、黃金估值與台灣進口成本；科技出口與外資交易帶來相反的台幣資金流。AI基建電力需求也是能源與科技市場相互關聯的實例，太空算力的許可並不能證明短期地面建置需求改變。",
+      "market_implications": "若能源實際供應下降，關注成本與利率預期，而非逕自推斷股票或金價方向；若外資回流與出口接單改善，台幣匯率壓力可能減輕。太空AI計畫尚屬長期選項，需由實際部署與訂單確認。",
+      "watchlist": "1. 1/4台股開盤後六標的與外資流向。2. 油運、庫存、美元、實質利率與金價。3. 1/26–27聯準會會議。4. 雲端資本支出、資料中心電力及太空算力商用驗證。",
+      "caveat": "股市及全球參考價格均為休市前或延遲行情；台指期自動資料暫缺。AI與能源市場傳導是條件式推論，非投資建議。",
       "sources": [
+        {
+          "name": "美國聯準會",
+          "title": "2026年12月FOMC會議紀要",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+          "published_at": "2026-12-30"
+        },
+        {
+          "name": "中央銀行",
+          "title": "新臺幣/美元銀行間收盤匯率",
+          "url": "https://www.cbc.gov.tw/tw/lp-645-1-1-60.html",
+          "published_at": "2026-12-31"
+        },
+        {
+          "name": "中央社",
+          "title": "2027年首季新台幣難脫偏弱格局　AI前景成升貶關鍵",
+          "url": "https://www.cna.com.tw/news/afe/202701020040.aspx",
+          "published_at": "2027-01-02"
+        },
         {
           "name": "Reuters",
           "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
@@ -10369,45 +10393,33 @@
         },
         {
           "name": "Associated Press",
-          "title": "US and Israel target Iran's leadership in overnight strikes relaunching unpopular war",
+          "title": "報導中東局勢再度升溫",
           "url": "https://apnews.com/article/d9b59bdb470d0c2389b49999b4b51876",
           "published_at": "2027-01-02"
         },
         {
-          "name": "Reuters（引述 Bloomberg）",
-          "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
-          "url": "https://www.reuters.com/world/middle-east/us-military-suspends-hormuz-transit-support-shipping-companies-bloomberg-news-2027-01-02/",
-          "published_at": "2027-01-02 16:21 台灣時間"
-        },
-        {
-          "name": "Wall Street Journal",
-          "title": "Iran Threatens Mideast Oil Terminals",
-          "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-threatens-mideast-oil-terminals-CwfkhyMJk99CujMQryd7",
-          "published_at": "2027-01-02 14:31 台灣時間"
-        },
-        {
-          "name": "中央銀行",
-          "title": "中央銀行理監事聯席會議決議新聞稿",
-          "url": "https://www.cbc.gov.tw/tw/cp-302-197347-b0c83-1.html",
-          "published_at": "2026-12-17"
-        },
-        {
           "name": "中央社",
-          "title": "AI續撐2027年經濟成長　投資效益待檢驗與資安風險成變數",
-          "url": "https://www.cna.com.tw/news/afe/202701020027.aspx",
-          "published_at": "2027-01-02 09:21，14:16 更新"
+          "title": "AI資料中心邁向太空　低軌衛星市場2027年持續擴張",
+          "url": "https://www.cna.com.tw/news/afe/202701020099.aspx",
+          "published_at": "2027-01-02"
         },
         {
-          "name": "紐約州政府",
-          "title": "Governor Hochul Signs Nation-Leading Legislation to Require AI Frameworks for AI Frontier Models",
-          "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-require-ai-frameworks-ai-frontier-models",
-          "published_at": "2025-12-19"
+          "name": "Via Satellite",
+          "title": "FCC approves Starcloud orbital data center constellation",
+          "url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/",
+          "published_at": "2026-12-31"
         },
         {
-          "name": "中央社",
-          "title": "美紐約州AI管控新法生效　重大安全事件須在72小時內通報",
-          "url": "https://www.cna.com.tw/news/ait/202701010222.aspx",
-          "published_at": "2027-01-01 22:15 台灣時間"
+          "name": "Reuters",
+          "title": "Investors eye space as extension of AI infrastructure bets",
+          "url": "https://www.reuters.com/legal/government/investors-eye-space-extension-ai-infrastructure-bets-2026-12-30/",
+          "published_at": "2026-12-30"
+        },
+        {
+          "name": "臺灣證券交易所",
+          "title": "116年市場開休市日期",
+          "url": "https://www.twse.com.tw/zh/trading/holiday.html",
+          "published_at": "未標示發布日期"
         }
       ]
     }
