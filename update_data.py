@@ -78,7 +78,7 @@ def title_similarity(a, b):
     # Character bigrams work for both Chinese and English headlines and help
     # suppress syndicated rewrites of the same event without external packages.
     def grams(value):
-        normalized = re.sub(r"[^a-z0-9\\u4e00-\\u9fff]", "", value.lower())
+        normalized = re.sub(r"[^a-z0-9\u4e00-\u9fff]", "", value.lower())
         if len(normalized) < 2:
             return {normalized} if normalized else set()
         return {normalized[i:i + 2] for i in range(len(normalized) - 1)}
@@ -107,8 +107,8 @@ def parse_rss(url, limit=5, required_any=None, excluded_any=None, source_label="
             continue
         if excluded_any and any(term.casefold() in title.casefold() for term in excluded_any):
             continue
-        clean = re.sub(r"\\s+[-–—|]\\s+[^-–—|]{2,50}$", "", title).strip()
-        key = re.sub(r"[^a-z0-9\\u4e00-\\u9fff]", "", clean.lower())
+        clean = re.sub(r"\s+[-–—|]\s+[^-–—|]{2,50}$", "", title).strip()
+        key = re.sub(r"[^a-z0-9\u4e00-\u9fff]", "", clean.lower())
         if not key or key in exact_seen:
             continue
         try:
@@ -130,7 +130,7 @@ def parse_rss(url, limit=5, required_any=None, excluded_any=None, source_label="
     candidates.sort(key=lambda item: (item["_source_priority"], -item["_published_sort"]))
     deduplicated = []
     for candidate in candidates:
-        clean_title = re.sub(r"\\s+[-–—|]\\s+[^-–—|]{2,50}$", "", candidate["title"]).strip()
+        clean_title = re.sub(r"\s+[-–—|]\s+[^-–—|]{2,50}$", "", candidate["title"]).strip()
         if any(title_similarity(clean_title, prior) >= 0.72 for
                prior in [x["_clean_title"] for x in deduplicated]):
             continue
@@ -378,9 +378,9 @@ for category, feed in feeds.items():
         fallback_items.sort(key=lambda item: item.get("published", ""), reverse=True)
         items = []
         for item in fallback_items:
-            clean_title = re.sub(r"\\s+[-–—|]\\s+[^-–—|]{2,50}$", "", item["title"]).strip()
+            clean_title = re.sub(r"\s+[-–—|]\s+[^-–—|]{2,50}$", "", item["title"]).strip()
             if any(title_similarity(clean_title,
-                                    re.sub(r"\\s+[-–—|]\\s+[^-–—|]{2,50}$", "", prior["title"]).strip()) >= 0.72
+                                    re.sub(r"\s+[-–—|]\s+[^-–—|]{2,50}$", "", prior["title"]).strip()) >= 0.72
                    for prior in items):
                 continue
             items.append(item)
