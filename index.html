@@ -143,7 +143,7 @@ footer{color:#99958b}
 <canvas id="stockCandleChart" height="245"></canvas>
 <div id="stockCandleDetail" class="stock-candle-detail" aria-live="polite"></div>
 <div class="stock-chart-controls"><span>週期</span><button type="button" class="stock-chart-tab active" data-range="D">日K</button><button type="button" class="stock-chart-tab" data-range="W">週K</button><button type="button" class="stock-chart-tab" data-range="M">月K</button><span class="stock-chart-ma">均線 <label><input type="checkbox" data-ma="5" checked> MA5</label> <label><input type="checkbox" data-ma="10" checked> MA10</label> <label><input type="checkbox" data-ma="20" checked> MA20</label></span></div>
-<canvas id="stockVolumeChart" height="82" aria-label="成交量圖"></canvas>
+<canvas id="stockVolumeChart" height="82" aria-label="成交量圖"></canvas><p id="stockChartMaNote" class="note" style="margin:5px 0 0">均線依目前 K 線週期計算；歷史根數不足時不顯示。</p>
 <div class="stock-chart-legend"><span><span style="color:#bd776d">■</span> 上漲（紅）</span><span><span style="color:#668b72">■</span> 下跌（綠）</span><span>每根代表一個交易日</span></div>
 <p class="note" style="margin-bottom:0">資料來源：臺灣證券交易所個股日成交資訊。近一個月以最近約 22 個交易日呈現；休市日不會產生 K 棒。</p>
 </div><div class="market-foot"><span>半導體</span><span>AI 供應鏈</span><span>電子權值</span><span>台股核心</span></div><p class="note" id="marketNote">追蹤台積電、半導體供應鏈、AI 與台股大盤。行情以可取得的最新官方／公開報價為準。</p><div id="aiMarket"></div></section>
@@ -204,7 +204,7 @@ function aggregateStockPoints(points,range){
  const groups=[];
  points.forEach(p=>{
   const d=new Date(p.date+"T00:00:00Z"),key=range==="W"?(()=>{const x=new Date(d);x.setUTCDate(x.getUTCDate()-((x.getUTCDay()+6)%7));return x.toISOString().slice(0,10)})():p.date.slice(0,7);
-  let g=groups[groups.length-1];if(!g||g.key!==key){g={key,date:p.date,open:p.open,high:p.high,low:p.low,close:p.close,volume:p.volume||0};groups.push(g);}else{g.high=Math.max(g.high,p.high);g.low=Math.min(g.low,p.low);g.close=p.close;g.volume+=(p.volume||0);}
+  let g=groups[groups.length-1];if(!g||g.key!==key){g={key,date:p.date,period_start:p.date,open:p.open,high:p.high,low:p.low,close:p.close,volume:p.volume||0};groups.push(g);}else{g.high=Math.max(g.high,p.high);g.low=Math.min(g.low,p.low);g.close=p.close;g.volume+=(p.volume||0);}
  });
  return groups;
 }
@@ -212,13 +212,15 @@ function showStockCandleDetail(points,index){
  const box=document.getElementById("stockCandleDetail");if(!box||!points.length)return;
  const p=points[Math.max(0,Math.min(points.length-1,index))],prev=points[Math.max(0,index-1)];
  const delta=prev?p.close-prev.close:0,pct=prev&&prev.close?delta/prev.close*100:0;
+ const periodLabel=stockRange==="D"?"當日":stockRange==="W"?"本週":"本月";
+ const volume=points.slice(0,index+1).length?Number(p.volume||0):0;
  const changeColor=delta>=0?"#bd776d":"#668b72";
- box.innerHTML='<div class="candle-detail-date">'+p.date+'｜當日 K 線數據</div>'+
- [["開盤",p.open],["最高",p.high],["最低",p.low],["收盤",p.close],["漲跌",((delta>0?"+":"")+fmt(delta))+"（"+(pct>0?"+":"")+pct.toFixed(2)+"%）"]]
- .map((v,i)=>'<div class="candle-detail-item"><span>'+v[0]+'</span><strong style="'+(i===4?'color:'+changeColor:'')+'">'+(i===4?v[1]:fmt(v[1]))+'</strong></div>').join("");
+ box.innerHTML='<div class="candle-detail-date">'+(stockRange==="D"?p.date:(periodLabel+"｜"+(p.period_start||p.date)+" ～ "+(p.date)))+'｜'+periodLabel+' K 線數據</div>'+
+ [["開盤",p.open],["最高",p.high],["最低",p.low],["收盤",p.close],["漲跌",((delta>0?"+":"")+fmt(delta))+"（"+(pct>0?"+":"")+pct.toFixed(2)+"%）"],["成交量",volume?fmt(volume,0)+" 股":"資料不足"]]
+ .map((v,i)=>'<div class="candle-detail-item"><span>'+v[0]+'</span><strong style="'+(i===4?'color:'+changeColor:'')+'">'+(i===4||i===5?v[1]:fmt(v[1]))+'</strong></div>').join("");
 }
 function drawStockCandles(code){
- const entry=stockHistory[code],raw=entry?.data||[],points=aggregateStockPoints(raw,stockRange);
+ const entry=stockHistory[code],raw=entry?.data||[],points=stockRange==="D"?raw.slice(-66):aggregateStockPoints(raw,stockRange).slice(-66);
  const canvas=document.getElementById("stockCandleChart"),stats=document.getElementById("stockChartStats");
  const title=document.getElementById("stockChartTitle"),period=document.getElementById("stockChartPeriod");
  if(!canvas||!stats||!title||!period)return;
@@ -244,6 +246,7 @@ function drawStockCandles(code){
  });
  [5,10,20].forEach(n=>{const cb=document.querySelector('[data-ma="'+n+'"]');if(!cb?.checked)return;c.strokeStyle=({5:"#b18a58",10:"#718b9b",20:"#9a8063"})[n];c.lineWidth=1.5;c.beginPath();let started=false;
  points.forEach((p,i)=>{if(i<n-1)return;const avg=points.slice(i-n+1,i+1).reduce((sum,v)=>sum+v.close,0)/n;if(!started){c.moveTo(x(i),y(avg));started=true;}else c.lineTo(x(i),y(avg));});if(started)c.stroke();});
+ const maMissing=[5,10,20].filter(n=>points.length<n);const maNote=document.getElementById("stockChartMaNote");if(maNote)maNote.textContent=maMissing.length?"目前"+({D:"日",W:"週",M:"月"}[stockRange])+"K 共 "+points.length+" 根，MA"+maMissing.join("/MA")+" 因歷史根數不足暫不顯示。":"均線依目前 K 線週期計算；可勾選 MA5、MA10、MA20。";
  const active=Math.max(0,Math.min(points.length-1,selectedCandleIndex<0?points.length-1:selectedCandleIndex));
  c.strokeStyle="#9a8063";c.lineWidth=1;c.setLineDash([3,3]);c.beginPath();c.moveTo(x(active),top);c.lineTo(x(active),h-bottom);c.stroke();c.setLineDash([]);
  c.fillStyle="#89877f";c.font="10px sans-serif";c.textAlign="center";c.textBaseline="top";
